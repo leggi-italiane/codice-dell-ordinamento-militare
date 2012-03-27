@@ -1,1 +1,1 @@
-## SEZIONE V GIURISDIZIONE E TENTATIVO DI CONCILIAZIONE (non ancora vigente alla data selezionata)
+## SEZIONE IV ATTIVITÀ SINDACALI, FINANZIAMENTO E TRASPARENZA DEI BILANCI (non ancora vigente alla data selezionata)
