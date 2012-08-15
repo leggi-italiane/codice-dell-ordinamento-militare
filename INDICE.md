@@ -364,7 +364,6 @@
 - [Art. 312. · Cessioni di beni mobili a titolo gratuito nell'ambito delle missioni internazionali](art-0312.md)
 - [Art. 313. · Dismissione di beni culturali del Ministero della difesa](art-0313.md)
 - [CAPO II FONDI COMUNI DI INVESTIMENTO IMMOBILIARE PER LA VALORIZZAZIONE E L'ALIENAZIONE DI IMMOBILI MILITARI](altro/chp_LVIII.md)
-- [Art. 314. · Fondi comuni di investimento immobiliare per la valorizzazione e l'alienazione di immobili militari](art-0314.md)
 - [TITOLO V MODI DI ACQUISTO COATTIVO DI BENI E DIRITTI NELL'INTERESSE DELLA DIFESA MILITARE CAPO I AMBITO](altro/chp_LIX.md)
 - [Art. 315. · Ambito](art-0315.md)
 - [CAPO II ESPROPRIAZIONI, REQUISIZIONI, ACQUISTI A SEGUITO DI CONFISCA](altro/chp_LX.md)
