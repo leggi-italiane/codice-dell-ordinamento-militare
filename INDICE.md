@@ -29,7 +29,6 @@
 - [Art. 21. · Servizio di assistenza al volo](art-0021.md)
 - [Art. 22.](art-0022.md)
 - [SEZIONE II ORGANI CONSULTIVI E DI COORDINAMENTO](altro/chp_V.md)
-- [Art. 23. · Consiglio superiore delle Forze armate](art-0023.md)
 - [Art. 24. · Altri organi consultivi e di coordinamento](art-0024.md)
 - [CAPO III AREA TECNICO OPERATIVA SEZIONE I CAPO DI STATO MAGGIORE DELLA DIFESA](altro/chp_VI.md)
 - [Art. 25. · Configurazione della carica di Capo di stato maggiore della difesa](art-0025.md)
