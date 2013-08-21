@@ -621,6 +621,7 @@
 - [Art. 536. · (Programmi).](art-0536.md)
 - [Art. 537. · Programmi con la partecipazione o collaborazione di Paesi esteri](art-0537.md)
 - [art. 537-bis](art-0537-bis.md)
+- [Art. 537-ter. · (Cooperazione con altri Stati per i materiali di armamento prodotti dall'industria nazionale)](art-0537-ter.md)
 - [CAPO III SEMPLIFICAZIONE E ACCELERAZIONE DELLE PROCEDURE CONTRATTUALI](altro/chp_XCIII.md)
 - [Art. 538. · Principi sulle procedure contrattuali](art-0538.md)
 - [Art. 539. · Semplificazione in ordine a determinati pareri](art-0539.md)
