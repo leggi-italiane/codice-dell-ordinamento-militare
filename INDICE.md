@@ -2606,7 +2606,7 @@
 - [Art. 2193. · Porti militari](art-2193.md)
 - [Art. 2194. · Disciplina transitoria in materia di acquisti a seguito di confisca](art-2194.md)
 - [SEZIONE III AMMINISTRAZIONE E CONTABILITA'](altro/chp_CDL.md)
-- [Art. 2195. · Contributi a favore di Associazioni combattentistiche](art-2195.md)
+- [Art. 2195. · (Contributi a favore di Associazioni combattentistiche)](art-2195.md)
 - [Art. 2195-bis. · Finanziamento dello sviluppo tecnologico nel settore aeronautico)](art-2195-bis.md)
 - [SEZIONE IV PERSONALE MILITARE Parte I Reclutamento](altro/chp_CDLI.md)
 - [art. 2196](art-2196.md)
