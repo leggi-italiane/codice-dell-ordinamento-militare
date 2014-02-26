@@ -1,0 +1,3 @@
+## Art. 2209-octies. · (Disposizioni transitorie per la destinazione di quota parte dei risparmi derivanti dalla progressiva riduzione del personale militare).
+
+1. A decorrere dall'anno 2020, quota parte dei risparmi derivanti dalla progressiva riduzione del personale militare, accertati secondo quanto previsto dall'articolo 4, comma 1, lettera d), della legge 31 dicembre 2012, n. 244, e' destinata ad alimentare il fondo per l'efficienza dei servizi istituzionali dell'Esercito italiano, della Marina militare e dell'Aeronautica militare, in misura non inferiore al 2 per cento e non superiore al 5 per cento, informato il Consiglio centrale della rappresentanza militare.

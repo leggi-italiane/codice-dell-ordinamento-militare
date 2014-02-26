@@ -1,1 +1,1 @@
-## SEZIONE III AMMINISTRAZIONE E CONTABILITA'
+## Parte VII Disciplina militare
