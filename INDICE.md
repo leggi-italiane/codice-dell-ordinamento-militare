@@ -1536,7 +1536,7 @@
 - [Art. 1390. · Norme per i militari residenti all'estero](art-1390.md)
 - [Art. 1391. · Procedimenti a carico di militari di diverse categorie](art-1391.md)
 - [Art. 1392. · Termini del procedimento disciplinare di stato](art-1392.md)
-- [Art. 1393. · Sospensione del procedimento disciplinare](art-1393.md)
+- [Art. 1393. · (Rapporti fra procedimento disciplinare e procedimento penale).](art-1393.md)
 - [Art. 1394. · Ricostruzione di carriera](art-1394.md)
 - [Art. 1395. · Disposizioni per il tempo di guerra o di grave crisi internazionale](art-1395.md)
 - [SEZIONE III PROCEDIMENTO DISCIPLINARE DI CORPO](altro/chp_CCLXXXII.md)
