@@ -246,7 +246,7 @@
 - [CAPO IV PERSONALE ADDETTO ALLA SANITA' MILITARE SEZIONE I PERSONALE DEL SERVIZIO SANITARIO MILITARE](altro/chp_XXXII.md)
 - [Art. 208. · (Categorie di personale).](art-0208.md)
 - [Art. 209. · Ufficiali medici](art-0209.md)
-- [Art. 210.](art-0210.md)
+- [Art. 210. · Attivita' libero professionale del personale medico e paramedico](art-0210.md)
 - [SEZIONE II ESERCIZIO DELLE PROFESSIONI SANITARIE](altro/chp_XXXIII.md)
 - [Art. 211. · (Formazione continua).](art-0211.md)
 - [art. 212](art-0212.md)
