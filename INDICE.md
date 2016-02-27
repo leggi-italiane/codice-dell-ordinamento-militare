@@ -2546,7 +2546,7 @@
 - [Art. 2220. · Transito dal ruolo tecnico-operativo al ruolo speciale dell'Arma dei carabinieri](art-2220.md)
 - [Art. 2221. · Transito dai ruoli a esaurimento in servizio permanente nei ruoli speciali](art-2221.md)
 - [Parte IV Stato giuridico](altro/chp_CDXLVII.md)
-- [Art. 2223. · (Regime transitorio per il collocamento in aspettativa per riduzione di quadri).](art-2223.md)
+- [Art. 2223. · Regime transitorio per il collocamento in aspettativa per riduzione di quadri).](art-2223.md)
 - [Art. 2224. · Rafferme dei volontari di truppa](art-2224.md)
 - [Art. 2225. · Ferma obbligatoria per gli ufficiali piloti in servizio permanente](art-2225.md)
 - [Art. 2226. · Requisiti per ricoprire gli incarichi relativi al servizio di stato maggiore](art-2226.md)
