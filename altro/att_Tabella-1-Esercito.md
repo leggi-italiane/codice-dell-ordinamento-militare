@@ -250,7 +250,9 @@ a Nell'organico dei generali di corpo d'armata e' compreso il generale in serviz
 
 b Il Ministro della difesa, con propria determinazione, puo' disporre il passaggio di una unita' del volume organico al corrispondente grado dell'Arma dei trasporti e dei materiali.
 
-c Ciclo di 4 anni: 6 promozioni i primi tre anni; 7 promozioni il quarto anno.
+c Ciclo di 4 anni: 6 promozioni i primi tre anni; 7 promozioni il
+
+quarto anno.
 
 d Ciclo di 5 anni: 13 promozioni il primo, il terzo e il quinto
 
@@ -884,6 +886,8 @@ Quadro IV: Ruolo normale del Corpo sanitario
 
 |rale | 1 a | - | - | - | - | - | - | - |
 
+| |a-bis | | | | | | |
+
 \+-------+-----+------+------+------+---------+-----+--------+------+
 
 |briga- | | | | | | | | |
@@ -1102,15 +1106,15 @@ Volume organico complessivo 596
 
 \------------------
 
-a In caso di nomina del maggiore generale a Direttore generale o incarico corrispondente, in relazione ad esigenze ordinative, si effettua una promozione aggiuntiva nel grado.
+a In caso di nomina del maggiore generale a Direttore generale o incarico corrispondente, in relazione ad esigenze ordinative, si effettua una promozione aggiuntiva nel grado. Il Direttore generale o corrispondente e' posto in sovrannumero rispetto alle dotazioni organiche del grado e tale posizione non rileva ai fini del computo delle eccedenze di cui agli articoli 906 e seguenti del decreto legislativo non 66 del 2010.
+
+a-bis: Il volume organico puo' essere incrementato di una unita' con determinazione del Ministro della difesa all'atto della formazione del quadro di avanzamento. Contestualmente la predetta unita' e' sottratta dal ruolo normale delle armi di fanteria, cavalleria, artiglieria, genio, trasmissioni ed e' a quest'ultimo riportata in incremento, con corrispondente sottrazione dal volume organico del corpo, al 30 dicembre dell'anno successivo a quello di apertura del quadro di avanzamento.
 
 b Salvo il disposto dell'articolo 1072 del d.lgs n. 66 del 2010.
 
 Ciclo di 4 anni: nessuna promozione il primo, secondo e terzo anno; 1 promozione il quarto anno.
 
-c Ciclo di 3 anni: 9 promozioni il primo e secondo anno; 10
-
-promozioni il terzo anno.
+c Ciclo di 3 anni: 9 promozioni il primo e secondo anno; 10 promozioni il terzo anno.
 
 d Il numero annuale delle promozioni al grado di maggiore e' fissato in tante unita' quanti sono i capitani inseriti in aliquota di valutazione e giudicati idonei all'avanzamento.
 
@@ -1167,6 +1171,8 @@ Quadro V: Ruolo normale del Corpo di commissariato
 |maggiore| | | | | | | | |
 
 |generale| 1 a | - | - | - | - | - | - | - |
+
+| |a-bis | | | | | | |
 
 \+--------+-----+------+------+------+---------+-----+--------+------+
 
@@ -1392,7 +1398,11 @@ Volume organico complessivo 353
 
 \------------------
 
-a In caso di nomina del maggiore generale a Direttore generale o incarico corrispondente, in relazione ad esigenze ordinative, si effettua una promozione aggiuntiva nel grado.
+a In caso di nomina del maggiore generale a Direttore generale o incarico corrispondente, in relazione ad esigenze ordinative, si effettua una promozione aggiuntiva nel grado. Il Direttore
+
+generale o corrispondente e' posto in sovrannumero rispetto alle dotazioni organiche del grado e tale posizione non rileva ai fini del computo delle eccedenze di cui agli articoli 906 e seguenti del decreto legislativo non 66 del 2010.
+
+a-bis: Il volume organico puo' essere incrementato di una unita' con determinazione del Ministro della difesa all'atto della formazione del quadro di avanzamento. Contestualmente la predetta unita' e' sottratta dal ruolo normale delle armi di fanteria, cavalleria, artiglieria, genio, trasmissioni ed e' a quest'ultimo riportata in incremento, con corrispondente sottrazione dal volume organico del corpo, al 30 dicembre dell'anno successivo a quello di apertura del quadro di avanzamento.
 
 b Salvo il disposto dell'articolo 1072 del d.lgs n. 66 del 2010.
 

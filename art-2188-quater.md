@@ -4,7 +4,7 @@
 
 a) provvedimenti di soppressione:
 
-1) 50° Stormo con sede a Piacenza, entro il 31 dicembre 2015;
+1) 50° Stormo con sede a Piacenza, entro il 31 dicembre ;
 
 2) Distaccamento Aeroportuale con sede a Elmas (CA), entro il 31 dicembre 2015;
 
@@ -24,6 +24,8 @@ b) provvedimenti di riconfigurazione:
 
 7) la Direzione di Amministrazione con sede a Bari, entro il 31 dicembre 2015, e' riconfigurata in ragione della rideterminazione e razionalizzazione delle relative attribuzioni funzionali al nuovo assetto ordinamentale, ed e' ricollocata a Roma;
 
-8) Scuola Volontari di truppa dell'Aeronautica militare con sede a Taranto, entro il 31 dicembre 2015, e' riconfigurata in ragione della rideterminazione e razionalizzazione delle relative attribuzioni funzionali al nuovo assetto ordinamentale.
+8) Scuola Volontari di truppa dell'Aeronautica militare con sede a Taranto, entro il 31 dicembre 2015, e' riconfigurata in ragione della rideterminazione e razionalizzazione delle relative attribuzioni funzionali al nuovo assetto ordinamentale;
+
+8-bis) Poligono interforze di Salto di Quirra (Ogliastra), entro il 31 maggio 2016 e' riconfigurato e razionalizzato in riduzione nelle strutture e relativi organici.
 
 2. Gli ulteriori provvedimenti ordinativi di soppressione o riconfigurazione di strutture di Forza armata non direttamente disciplinate nel codice o nel regolamento, nonche' le altre soppressioni o riconfigurazioni consequenziali all'attuazione dei provvedimenti di cui al comma 1, lettere a) e b), sono adottati, per quanto di rispettiva competenza e nell'esercizio della propria ordinaria potesta' ordinativa, previa informativa, per le materie di competenza, alle organizzazioni sindacali rappresentative, dal Capo di stato maggiore dell'Aeronautica militare, nell'ambito delle direttive del Capo di Stato maggiore della difesa, e concorrono, unitamente a quelli di cui al comma 1, al conseguimento della contrazione strutturale complessiva non inferiore al 30%.

@@ -268,305 +268,91 @@ TABELLA 3: AERONAUTICA
 
 Quadro II: Ruolo normale delle armi dell'Aeronautica militare
 
-=====================================================================
+====================================================================
 
-| | | | Anni di an- | | | |
+\_ \_ \_ \_ Anni di \_ \_ \_ \_
 
-| | | | zianita' | | | |
+| | | |anzianita'| | | | | | | | minima |Periodi minimi | | | | | | | di grado | richiesti | | | | | | | richiesti| per la | | | | | | | per: | valutazione | | || | | |----------+---------------| | |
 
-| | | | minima di |Periodi minimi | | |
+| | |Forma | |Pro-| | | | |
 
-| | | |grado richie-|richiesti per | | |
+| | | di | |mo- | | | |Promo-|
 
-| | | | sti per: |la valutazione | | |
+| | |avan- | Va- |zio-| | | |zioni |
 
-| | | |-----------------------------| | |
+| | | za- | lu- | ne | | | | a |
 
-| | |Forma | | | | | | Pro- |
+| | |mento | ta- | ad | | | Titoli, |scelta|
 
-| | | di | | | | | | mo- |
+| |Or-| al |zio- |an- | Comando | | esami, | al |
 
-| | |avan- | | | | | |zioni |
+| |ga-|grado |ne a |zia-| o attri- |Im- | corsi |grado |
 
-| | | za- | | Pro- | Comando | | | a |
+| |ni-|supe- |scel-|ni- | buzioni, |bar-| richie- |supe- |
 
-| | |mento |Valu- | mo- |o attri- | |Titoli, |scelta|
+| Grado |co |riore | ta |ta' | servizio | co | sti |riore |
 
-| | | al | ta- |zione | bu- | | esami, | al |
+\+==========+===+======+=====+====+==========+====+==========+======+ \_1 \_ 2 \_ 3 \_ 4 \_ 5 \_6 \_ 7 \_8 \_ 9 \_
 
-| | |grado |zione | ad | zioni, | | corsi |grado |
+\+----------+---+------+-----+----+----------+----+----------+------+
 
-| |Orga-|supe- | a |anzia-| ser- | Im- |richie- |supe- |
+\_generale \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-| Grado |nico |riore |scelta|nita' | vizio |barco| sti |riore |
+|di squadra|- ª| - | - | - |- | - |- | - |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+\+----------+---+------+-----+----+----------+----+----------+------+
 
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+\_generale \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-\+========+=====+======+======+======+=========+=====+========+======+
+|di divi- | | | | | | | | | |sione | 1 | - | - | - |- | - |- | - |
 
-|gene- | | | | | | | | |
+\+----------+---+------+-----+----+----------+----+----------+------+
 
-|rale di | | | | | | | | |
+\_ \_ \_ \_ \_ \_ \_ \_ \_1 ogni\_
 
-|squadra | - a | - | - | - | - | - | - | - |
+|generale | | | | | | | |4 anni| |di brigata| 7 |scelta| - | - |- | - |- | b |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+\+----------+---+------+-----+----+----------+----+----------+------+
 
-|gene- | | | | | | | | |
+\_colon- \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-|rale di | | | | | | | | |
+|nello |79 |scelta| 5 | - |- | - |- | 1 |
 
-|divi- | | | | | | | | |
+\+----------+---+------+-----+----+----------+----+----------+------+
 
-|sione | 1 | - | - | - | - | - | - | - |
+\_ \_ \_ \_ \_ \_3 anni in \_ \_ \_ \_
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+| | | | | |reparti o | | | | | | | | | |enti del- | | | | | | | | | |l'orga- | | | | | | | | | |nizza- | | | | | | | | | |zione | | | | | | | | | |inter- | | | | | | | | | |media o | | | | | | | | | |peri- | | | | | | | | | |ferica, | | | | | | | | | |oppure 2 | | | | | | | | | |anni di | | | | | | | | | |comando di| | | | | | | | | |gruppo o | | | | | | | | | |capo | | | | | | | | | |sezione | | | | | | | | | |dell'or- | | | | | | | | | |ganizza- | | | | | | | | | |zione di | | | | | | | | | |vertice o | | | | | | | | | |ministe- | |Superari | | | | | | | |riale o | |i corsi | | | | | | | |incarico | |previsti | | | | | | | |equipol- | |da appo- | | | | | | | |lente, | |sito D.M. | | | | | | | |anche se | |anche se | | | | | | | |svolti | |svolti | | | | | | | |tutti o in| |tutti o in| | | | | | | |parte nel | |parte nel | | | | | | | |grado | |grado | | | | | | | |immedia- | |immedia- | | |tenente | | | | |tamente | |tamente | | |colon- | | | | |infe- | |infe- | 9 o | |nello |193|scelta| 6 | - |riore. | - |riore. | 10c |
 
-|gene- | | | | | | | |1 ogni|
+\+----------+---+------+-----+----+----------+----+----------+------+
 
-|rale di | | | | | | | |4 anni|
+\_ \_ \_ an- \_ \_ \_ \_ \_ \_ \_
 
-|brigata | 7 |scelta| - | - | - | - | - | b |
+| | | zia- | | | | | | | | | | ni- | | | | | | | |maggiore |64 | ta' | - | 4 |- | - |- | - |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+\+----------+---+------+-----+----+----------+----+----------+------+
 
-|colon- | | | | | | | | |
+\_ \_ \_ \_ \_ \_4 anni di \_ \_ \_ \_
 
-|nello | 77 |scelta| 5 | - | - | - | - | 1 |
+| | | | | |reparti o | | | | | | | | | |enti del- | | | | | | | | | |l'orga- | | | | | | | | | |nizza- | | | | | | | | | |zione | | | | | | | | | |peri- | | | | | | | | | |ferica, | | | | | | | | | |oppure 3 | | | | | | | | | |anni in | | | | | | | | | |reparti o | | | | | | | | | |enti del- | | | | | | | | | |l'orga- | | | | | | | | | |niz- | | | | | | | | | |zazione | | | | | | | | | |inter- | | | | | | | | | |media o | | | | | | | | | |peri- | | | | | | | | | |ferica di | | | | | | | | | |cui 2 anni| | | | | | | | | |di coman- | | | | | | | | | |dante di | | | | | | | | | |squa- | | | | | | | | | |driglia | | | | | | | | | |non di | | | | | | | | | |volo o | | | | | | | | | |capo | | | | | | | | | |sezione | | | | | | | | | |dell'or- | | | | | | | | | |ganizza- | | | | | | | | | |zione | | | | | | | | | |inter- | | | | | | | | | |media o | | | | | | | | | |peri- | | | | | | | | | |ferica, o | |Supe- | | | | | | | |incarico | |rari i | | | | | | | |equipol- | |corsi | | | | | | | |lente, | |previsti | | | | | | | |anche se | |da appo- | | | | | | | |svolti | |sito D.M. | | | | | | | |tutti o in| |e conse- | | | | | | | |parte nel | |guire la | | | | | | | |grado | |laurea | | | | | | | |immedia- | |specia- | | | | | | | |tamente | |listica | | | | | | | |infe- | |pre- | | |capitano |138|scelta| 7 | - |riore. | - |scritta. | d |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+\+----------+---+------+-----+----+----------+----+----------+------+
 
-| | | | | |3 anni in| | | |
+\_ \_ \_ \_ \_ \_4 anni in \_ \_ \_ \_
 
-| | | | | |reparti o| | | |
+| | | | | |reparti o | | | | | | | | | |enti del- | | | | | | | | | |l'or- | | | | | | | | | |ganizza- | | | | | | | | | |zione | | | | | | | | | |peri- | | | | | | | | | |ferica, | | | | | | | | | |compresi i| | | | | | | | | |periodi di| | | | | | | | | |fre- | | | | | | | an- | | |quenza di | | | | | | | zia- | | |even- | | | | | | | ni- | | |tuali | | | | |tenente |108| ta' | - | 6 |corsi. | - |- | - |
 
-| | | | | | enti | | | |
+\+----------+---+------+-----+----+----------+----+----------+------+
 
-| | | | | |dell'or- | | | |
+\_ \_ \_ an- \_ \_ \_ \_ \_Superare \_ \_
 
-| | | | | | ganiz- | | | |
+| | | zia- | | | | |gli esami | | |sotto- | | ni- | | | | |pre- | | |tenente |37 | ta' | - | 2 |- | - |scritti. | - |
 
-| | | | | | zazione | | | |
+\+----------+---+------+-----+----+----------+----+----------+------+
 
-| | | | | | inter- | | | |
+Volume organico complessivo 627
 
-| | | | | | media o | | | |
-
-| | | | | | peri- | | | |
-
-| | | | | | ferica, | | | |
-
-| | | | | |oppure 2 | | | |
-
-| | | | | | anni di | | | |
-
-| | | | | | comando | | | |
-
-| | | | | |di gruppo| | | |
-
-| | | | | | o capo | | | |
-
-| | | | | | sezione | | | |
-
-| | | | | |dell'or- | | | |
-
-| | | | | | ganiz- | | | |
-
-| | | | | | zazione | | | |
-
-| | | | | | di | | | |
-
-| | | | | |vertice o| | | |
-
-| | | | | | mini- | | | |
-
-| | | | | |steriale | | Supe- | |
-
-| | | | | | o | | rare i | |
-
-| | | | | |incarico | | corsi | |
-
-| | | | | |equipol- | |previsti| |
-
-| | | | | | lente, | |anche se| |
-
-| | | | | |anche se | | svolti | |
-
-| | | | | | svolti | |tutti o | |
-
-| | | | | | tutti o | |in parte| |
-
-| | | | | |in parte | | nel | |
-
-| | | | | |nel grado| | grado | |
-
-| | | | | | imme- | | imme- | |
-
-| | | | | | diata- | | diata- | |
-
-|tenente | | | | | mente | | mente | |
-
-|colon- | | | | | infe- | | infe- | |
-
-|nello | 188 |scelta| 6 | - | riore. | - | riore. | 9 |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-| | |anzia-| | | | | | |
-
-|maggiore| 62 |nita' | - | 4 | - | - | - | - |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-| | | | | |4 anni di| | | |
-
-| | | | | |reparti o| | | |
-
-| | | | | | enti | | | |
-
-| | | | | |dell'or- | | | |
-
-| | | | | | ganiz- | | | |
-
-| | | | | | zazione | | | |
-
-| | | | | | peri- | | | |
-
-| | | | | | ferica, | | | |
-
-| | | | | |oppure 3 | | | |
-
-| | | | | | anni in | | | |
-
-| | | | | |reparti o| | | |
-
-| | | | | | enti | | | |
-
-| | | | | |dell'or- | | | |
-
-| | | | | | ganiz- | | | |
-
-| | | | | | zazione | | | |
-
-| | | | | | inter- | | | |
-
-| | | | | | media o | | | |
-
-| | | | | | peri- | | | |
-
-| | | | | |ferica di| | | |
-
-| | | | | | cui 2 | | | |
-
-| | | | | | anni di | | | |
-
-| | | | | | coman- | | | |
-
-| | | | | |dante di | | | |
-
-| | | | | | squa- | | | |
-
-| | | | | | driglia | | | |
-
-| | | | | | non di | | | |
-
-| | | | | | volo o | | | |
-
-| | | | | | capo | | | |
-
-| | | | | | sezione | | | |
-
-| | | | | |dell'or- | | | |
-
-| | | | | | ganiz- | | | |
-
-| | | | | | zazione | | | |
-
-| | | | | | inter- | | | |
-
-| | | | | | media o | | | |
-
-| | | | | | peri- | | | |
-
-| | | | | |ferica, o| | | |
-
-| | | | | |incarico | | | |
-
-| | | | | |equipol- | | | |
-
-| | | | | | lente, | | Supe- | |
-
-| | | | | |anche se | | rare i | |
-
-| | | | | | svolti | | corsi | |
-
-| | | | | | tutti o | |previsti| |
-
-| | | | | |in parte | |e conse-| |
-
-| | | | | |nel grado| |guire la| |
-
-| | | | | | imme- | | laurea | |
-
-| | | | | | diata- | |specia- | |
-
-| | | | | | mente | |listica | |
-
-|capi- | | | | | infe- | | pre- | |
-
-|tano | 135 |scelta| 7 | - | riore. | - |scritta.| - c |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-| | | | | |4 anni in| | | |
-
-| | | | | |reparti o| | | |
-
-| | | | | | enti | | | |
-
-| | | | | |dell'or- | | | |
-
-| | | | | | ganiz- | | | |
-
-| | | | | | zazione | | | |
-
-| | | | | | peri- | | | |
-
-| | | | | | ferica, | | | |
-
-| | | | | |compresi | | | |
-
-| | | | | |i periodi| | | |
-
-| | | | | | di | | | |
-
-| | | | | |frequenza| | | |
-
-| | | | | |di even- | | | |
-
-| | |anzi- | | | tuali | | | |
-
-|tenente | 105 |anita'| - | 6 | corsi. | - | - | - |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-| | | | | | | | Supe- | |
-
-| | | | | | | |rare gli| |
-
-| | | | | | | | esami | |
-
-|sotto- | |anzia-| | | | | pres- | |
-
-|tenente | 36 |nita' | - | 2 | - | - |critti. | - |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-Volume organico complessivo 611
-
-\-----------------------------
+\-----------------
 
 a Il volume organico e' incrementato di una unita' se il Ministro della difesa, con propria determinazione, forma il quadro di avanzamento al grado di generale di squadra. La predetta unita' e' sottratta al ruolo naviganti normale ed e' a quest'ultimo riportata in incremento all'atto della cessazione dal servizio del generale di squadra del ruolo normale delle armi.
 
@@ -574,7 +360,9 @@ b Salvo il disposto dell'articolo 1072 del d.lgs n. 66 del 2010.
 
 Ciclo di 4 anni: 1 promozione il primo anno; nessuna promozione il secondo, terzo e quarto anno.
 
-c Il numero annuale delle promozioni al grado di maggiore e' fissato in tante unita' quanti sono i capitani inseriti in aliquota di valutazione e giudicati idonei all'avanzamento.
+c Ciclo di tre anni: 9 promozioni il primo e secondo anno; 10 promozioni il terzo anno.
+
+d Il numero annuale delle promozioni al grado di maggiore e' fissato in tante unita' quanti sono i capitani inseriti in aliquota di valutazione e giudicati idonei all'avanzamento.
 
 TABELLA 3: AERONAUTICA
 
@@ -1038,6 +826,8 @@ Quadro IV: Ruolo normale del Corpo di commissariato aeronautico
 
 |tore | 1 a | - | - | - | - | - | - | - |
 
+| |a-bis | | | | | | |
+
 \+--------+-----+------+------+------+---------+-----+--------+------+
 
 |briga- | | | | | | | | |
@@ -1276,7 +1066,13 @@ Volume organico complessivo 292
 
 \----------------------------
 
-a In caso di nomina del generale ispettore a Direttore generale o incarico corrispondente si effettua una promozione aggiuntiva nel grado.
+a In caso di nomina del generale ispettore a Direttore generale o incarico corrispondente si effettua una promozione aggiuntiva nel
+
+grado. Il Direttore
+
+generale o corrispondente e' posto in sovrannumero rispetto alle dotazioni organiche del grado e tale posizione non rileva ai fini del computo delle eccedenze di cui agli articoli 906 e seguenti del decreto legislativo non 66 del 2010.
+
+a-bis: Il volume organico puo' essere incrementato di una unita' con determinazione del Ministro della difesa all'atto della formazione del quadro di avanzamento. Contestualmente la predetta unita' e' sottratta dal ruolo naviganti normale ed e' a quest'ultimo riportata in incremento, con corrispondente sottrazione dal volume organico del corpo, al 30 dicembre dell'anno successivo a quello di apertura del quadro di avanzamento.
 
 b Salvo il disposto dell'articolo 1072 del d.lgs n. 66 del 2010.
 
@@ -1351,6 +1147,8 @@ Quadro V: Ruolo normale del Corpo sanitario aeronautico
 |ispet- | | | | | | | | |
 
 |tore | 1 a | - | - | - | - | - | - | - |
+
+| |a-bis | | | | | | |
 
 \+--------+-----+------+------+------+---------+-----+--------+------+
 
@@ -1592,7 +1390,13 @@ Volume organico complessivo 212
 
 \----------------------------
 
-a In caso di nomina del generale ispettore a Direttore generale o incarico corrispondente si effettua una promozione aggiuntiva nel grado.
+a In caso di nomina del generale ispettore a Direttore generale o incarico corrispondente si effettua una promozione aggiuntiva nel
+
+grado.Il Direttore
+
+generale o corrispondente e' posto in sovrannumero rispetto alle dotazioni organiche del grado e tale posizione non rileva ai fini del computo delle eccedenze di cui agli articoli 906 e seguenti del decreto legislativo non 66 del 2010.
+
+a-bis: Il volume organico puo' essere incrementato di una unita' con determinazione del Ministro della difesa all'atto della formazione del quadro di avanzamento. Contestualmente la predetta unita' e' sottratta dal ruolo naviganti normale ed e' a quest'ultimo riportata in incremento, con corrispondente sottrazione dal volume organico del corpo, al 30 dicembre dell'anno successivo a quello di apertura del quadro di avanzamento.
 
 b Salvo il disposto dell'articolo 1072 del d.lgs n. 66 del 2010.
 
@@ -1740,139 +1544,161 @@ Quadro VII: Ruolo speciale delle armi dell'Aeronautica militare
 
 =====================================================================
 
-| | | | Anni di an- | | | |
+| | | | Anni di | | | |
 
-| | | | zianita' | | | |
+| | | | anzianita' | | | |
 
-| | | | minima di |Periodi minimi | | |
+| | | | minima | Periodi minimi | | |
 
-| | | |grado richie-| richiesti per | | |
+| | | | di grado | richiesti | | |
 
-| | | | sti per: |la valutazione | | |
+| | | | richiesti | per la | | |
 
-| | | |-----------------------------| | |
+| | | | per: | valutazione | | |
 
-| | |Forma | | | | | | Pro- |
+| | | |-------------+----------------| | |
 
-| | | di | | | | | | mo- |
+| | |Forma| | | | | | |
 
-| | |avan- | | | | | |zioni |
+| | | di | | | | | |Promo-|
 
-| | | za- | | Pro- | Comando | | | a |
+| | |avan-| | | | | |zioni |
 
-| | |mento |Valu- | mo- |o attri- | |Titoli, |scelta|
+| | | za- | | |Comando | | | a |
 
-| | | al | ta- |zione | bu- | | esami, | al |
+| | |mento| |Promo-|o attri-| | |scelta|
 
-| | |grado |zione | ad | zioni, | | corsi |grado |
+| | | al |Valu- |zione | bu- | | Titoli, | al |
 
-| |Orga-|supe- | a |anzia-| ser- | Im- |richie- |supe- |
+| | |grado|tazio-| ad | zioni, | | esami, |grado |
 
-| Grado |nico |riore |scelta|nita' | vizio |barco| sti |riore |
+| |Orga-|supe-| ne a |anzia-| ser- | |corsi ri- |supe- |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+|Grado |nico |riore|scelta|nita' | vizio |Imbarco| chiesti |riore |
 
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+\+======+=====+=====+======+======+========+=======+==========+======+
 
-\+========+=====+======+======+======+=========+=====+========+======+
+|1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 
-|colon- | | | | | | | | |
+\+------+-----+-----+------+------+--------+-------+----------+------+
 
-|nello | 14 | - | - | - | - | - | - | - |
+|colon-| | | | | | | | |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+|nello | 12 | - | - | - | - | - | - | - |
 
-|tenente | | | | | | | | |
+\+------+-----+-----+------+------+--------+-------+----------+------+
 
-|colon- | | | | | | | | |
+|te- | | | | | | | | |
 
-|nello | 333 |scelta| 7 | - | - | - | - | 3 |
+|nente | | | | | | | | |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+|colon-| |scel-| | | | | | |
 
-|mag- | |anzia-| | | | | | |
+|nello | 330 | ta | 7 | - | - | - | - |2 o 3ª|
 
-|giore | 157 |nita' | - | 5 | - | - | - | - |
+\+------+-----+-----+------+------+--------+-------+----------+------+
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+| | | an- | | | | | | |
 
-| | | | | |3 anni in| | | |
+| | |zia- | | | | | | |
 
-| | | | | | enti o | | | |
+|mag- | | ni- | | | | | | |
 
-| | | | | | reparti | | | |
+|giore | 154 | ta' | - | 5 | - | - | - | - |
 
-| | | | | |dell'or- | | | |
+\+------+-----+-----+------+------+--------+-------+----------+------+
 
-| | | | | | ganiz- | | | |
+| | | | | | 3 anni | | | |
 
-| | | | | | zazione | | | |
+| | | | | |in enti | | | |
 
-| | | | | | inter- | | | |
+| | | | | | o | | | |
 
-| | | | | | media o | | | |
+| | | | | |reparti | | | |
 
-| | | | | | peri- | | | |
+| | | | | | del- | | | |
 
-| | | | | |ferica o | | Supe- | |
+| | | | | |l'orga- | | | |
 
-| | | | | |incarico | |rare gli| |
+| | | | | | nizza- | | | |
 
-|capi- | | | | |equipol- | | esami | |
-
-|tano | 303 |scelta| 8 | - | lente. | - |previsti| - a |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-| | | | | |4 anni in| | | |
-
-| | | | | | enti | | | |
-
-| | | | | |dell'or- | | | |
-
-| | | | | | ganiz- | | | |
-
-| | | | | | zazione | | | |
+| | | | | | zione | | | |
 
 | | | | | | inter- | | | |
 
-| | | | | | media o | | | |
+| | | | | |media o | | | |
 
 | | | | | | peri- | | | |
 
-| | | | | |ferica o | | | |
+| | | | | |ferica o| | | |
 
-| | | | | |incarico | | | |
+| | | | | | inca- | | Superare | |
 
-| | |anzia-| | |equipol- | | | |
+| | | | | | rico | | gli esami| |
 
-|tenente | 212 |nita' | - | 6 | lente. | - | - | - |
+| | | | | | equi- | | previsti | |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+|capi- | |scel-| | | pol- | | da appo- | |
 
-| | | | | | | |Diploma | |
+|tano | 299 | ta | 8 | - | lente. | - |sito D.M. | b |
 
-| | | | | | | | di | |
+\+------+-----+-----+------+------+--------+-------+----------+------+
 
-| | | | | | | |licenza | |
+| | | | | | 4 anni | | | |
 
-| | | | | | | | di | |
+| | | | | |in enti | | | |
 
-| | | | | | | |istituto| |
+| | | | | | del- | | | |
 
-| | | | | | | |medio di| |
+| | | | | |l'orga- | | | |
 
-|sotto- | |anzia-| | | | |secondo | |
+| | | | | | nizza- | | | |
 
-|tenente | 74 |nita' | - | 2 | - | - | grado. | - |
+| | | | | | zione | | | |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+| | | | | | inter- | | | |
 
-Volume organico complessivo 1.093
+| | | | | |media o | | | |
 
-\----------------------------
+| | | | | | peri- | | | |
 
-a Il numero annuale delle promozioni al grado di maggiore e' fissato in tante unita' quanti sono i capitani inseriti in aliquota di valutazione e giudicati idonei all'avanzamento.
+| | | | | |ferica o| | | |
+
+| | | | | | inca- | | | |
+
+| | | an- | | | rico | | | |
+
+| | |zia- | | | equi- | | | |
+
+|te- | | ni- | | | pol- | | | |
+
+|nente | 209 | ta' | - | 6 | lente. | - | - | - |
+
+\+------+-----+-----+------+------+--------+-------+----------+------+
+
+| | | | | | | | Diploma | |
+
+| | | | | | | | di li- | |
+
+| | | | | | | | cenza di | |
+
+| | | an- | | | | | istituto | |
+
+|sotto-| |zia- | | | | | medio di | |
+
+|te- | | ni- | | | | | secondo | |
+
+|nente | 73 | ta' | - | 2 | - | - | grado. | - |
+
+\+------+-----+-----+------+------+--------+-------+----------+------+
+
+Volume organico complessivo 1.077
+
+\-----------------
+
+a Ciclo di due anni: 2 promozioni il primo anno; 3 promozioni il secondo anno.
+
+b Il numero annuale delle promozioni al grado di maggiore e' fissato in tante unita' quanti sono i capitani inseriti in aliquota di valutazione e giudicati idonei all'avanzamento
 
 TABELLA 3: AERONAUTICA
 
@@ -1938,27 +1764,33 @@ Quadro VIII: Ruolo speciale del Corpo genio aeronautico
 
 \+--------+-----+------+------+------+---------+-----+--------+------+
 
-| | | | | | 3 anni | | | |
+| | | | | | 3 anni| | | |
 
-| | | | | | quale | | | |
+| | | | | |in enti | | | |
 
 | | | | | | capo | | | |
 
-| | | | | |servizio | | | |
+| | | | | |o reparti| | | |
 
-| | | | | |o sezione| | | |
+| | | | | |dell'orga| | | |
 
-| | | | | | tecnica | | | |
+| | | | | |-nizza- | | | |
 
-| | | | | | peri- | | | |
+| | | | | |zione | | | |
 
-| | | | | |ferica o | | Supe- | |
+| | | | | |interme- | | Supe- | |
 
-| | | | | |incarico | |rare gli| |
+| | | | | |dia o | |rare gli| |
 
-|capi- | | | | |equipol- | | esami | |
+|capi- | | | | |periferi-| | esami | |
 
-|tano | 216 |scelta| 8 | - | lente. | - |previsti| - b |
+|tano | 216 |scelta| 8 | - |ca o | - |previsti| - b |
+
+| | | | | |incarico | | | |
+
+| | | | | |equipol- | | | |
+
+| | | | | |lente | | | |
 
 \+--------+-----+------+------+------+---------+-----+--------+------+
 

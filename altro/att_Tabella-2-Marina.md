@@ -4,199 +4,259 @@
 
 Quadro I: Ruolo normale del Corpo di Stato Maggiore
 
-=====================================================================
+==================================================================
 
-| | | | Anni di an- | | | |
+| | | | Anni di | | | |
 
-| | | | zianita' | | | |
+| | | | anzianita' | Periodi | | |
 
-| | | | minima di |Periodi minimi | | |
+| | | | minima | minimi | | |
 
-| | | |grado richie-|richiesti per | | |
+| | | | di grado | richiesti | | |
 
-| | | | sti per: |la valutazione | | |
+| | | | richiesti | per la | | |
 
-| | | |-----------------------------| | |
+| | | | per: | valutazione | | |
 
-| | |Forma | | | | | | Pro- |
+| | | |-------------+-------------| | |
 
-| | | di | | | | | | mo- |
+| | | Forma | |Pro- | | | | |
 
-| | |avan- | | | | | |zioni |
+| | | di | | mo- | | | | Promo-|
 
-| | | za- | | Pro- | Comando | | | a |
+| | | avan- | |zio- |Comando | | | zioni |
 
-| | |mento |Valu- | mo- |o attri- | |Titoli, |scelta|
+| | |zamento| |ne ad| o | | Titoli |a scel-|
 
-| | | al | ta- |zione | bu- | | esami, | al |
+| | |al gra-|Valuta-| an- |attribu-| | esami, | ta al |
 
-| | |grado |zione | ad | zioni, | | corsi |grado |
+| |Or- |do su- | zione |zia- | zioni, |Im- | corsi | grado |
 
-| |Orga-|supe- | a |anzia-| ser- | Im- |richie- |supe- |
+| |ga- | pe- |a scel-| ni- | servi- |bar-| richie-| supe- |
 
-| Grado |nico |riore |scelta|nita' | vizio |barco| sti |riore |
+|Grado |nico| riore | ta | ta' | zio | co | sti | riore |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+\+======+====+=======+=======+=====+========+====+========+=======+
 
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 
-\+========+=====+======+======+======+=========+=====+========+======+
+\+------+----+-------+-------+-----+--------+----+--------+-------+
 
-|ammi- | | | | | | | | |
+|am- | | | | | | | | |
 
-|raglio | | | | | | | | |
+|mi- | | | | | | | | |
+
+|ra- | | | | | | | | |
+
+|glio | | | | | | | | |
 
 |di | | | | | | | | |
 
-|squadra | 7 a | - | - | - | - | - | - | - |
+|squa- | | | | | | | | |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+|dra |8 ª | - | - | - |- | - | - | - |
 
-|ammi- | | | | | | | | |
+\+------+----+-------+-------+-----+--------+----+--------+-------+
 
-|raglio | | | | | | | | |
+|am- | | | | | | | | |
 
-|di divi-| | | | | | | |1 o 2 |
+|mi- | | | | | | | | |
 
-|sione | 14 |scelta| 3 | - | - | - | - | b |
+|ra- | | | | | | | | |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+|glio | | | | | | | | |
+
+|di | | | | | | | | |
+
+|divi- | | | | | | | | |
+
+|sio- | | | | | | | | |
+
+|ne | 15 |scelta | 3 | - |- | - | - |1 o 2 b|
+
+\+------+----+-------+-------+-----+--------+----+--------+-------+
 
 |con- | | | | | | | | |
 
-|trammi- | | | | | | | |2 o 3 |
+|tram- | | | | | | | | |
 
-|raglio | 27 |scelta| 2 | - | - | - | - | c |
+|mi- | | | | | | | | |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+|ra- | | | | | | | | |
 
-| | | | | |1 anno in| | | |
+|glio | 28 |scelta | 2 | - |- | - | - |2 o 3 c|
 
-| | | | | | comando | | | |
+\+------+----+-------+-------+-----+--------+----+--------+-------+
 
-| | | | | |di unita'| | | |
+| | | | | |1 anno | | | |
 
-| | | | | |navale o | | | |
+| | | | | |in co- | | | |
 
-| | | | | | di | | | |
+| | | | | |mando | | | |
 
-| | | | | | comando | | | |
+| | | | | |di Uni- | | | |
 
-| | | | | |complesso| | | |
+| | | | | |ta' Na- | | | |
 
-| | | | | |navale o | | | |
+| | | | | |vale o | | | |
 
-| | | | | | inca- | | | |
+| | | | | |di Co- | | | |
 
-|capi- | | | | | rico | | | |
+| | | | | |mando | | | |
 
-|tano di | | | | |equipol- | | |4 o 5 |
+| | | | | |Com- | | | |
 
-|vascello| 185 |scelta| 4 | - | lente. | - | - | d |
+| | | | | |plesso | | | |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+| | | | | |Navale | | | |
 
-| | | | | |1 anno in| | | |
+| | | | | |o in- | | | |
 
-| | | | | | comando | | | |
+|capi- | | | | |cari- | | | |
 
-| | | | | |di unita'| | | |
+|tano | | | | |co equi-| | | |
 
-| | | | | | navale, | | | |
+|di va-| | | | |pol- | | | |
 
-| | | | | |di squa- | | | |
+|scello|198 |scelta | 4 | - |lente. | - | - |5 o 6 d|
 
-| | | | | |driglia, | | | |
+\+------+----+-------+-------+-----+--------+----+--------+-------+
 
-| | | | | |di flot- | | | |
+| | | | | |1 anno | | | |
 
-| | | | | | tiglia, | | | |
+| | | | | |in co- | | | |
 
-| | | | | |anche se | | | |
+| | | | | |mando di| | | |
 
-| | | | | |compiuto | | | |
+| | | | | |unita' | | | |
 
-| | | | | | tutto o | | | |
+| | | | | |navale, | | | |
 
-| | | | | |in parte | | | |
+| | | | | |di squa-| | | |
 
-| | | | | |nel grado| | | |
+| | | | | |dri- | | | |
 
-| | | | | | imme- | | | |
+| | | | | |glia, di| | | |
 
-| | | | | | diata- | | | |
+| | | | | |flot- | | | |
 
-| | | | | | mente | | | |
+| | | | | |tiglia | | | |
 
-| | | | | | infe- | | | |
+| | | | | |anche | | | |
 
-| | | | | |riore, o | | | |
+| | | | | |se com- | | | |
 
-|capi- | | | | |incarico | 2 | | |
+| | | | | |piuto | | | |
 
-|tano di | | | | |equipol- |anni | | 23 o |
+| | | | | |tutto | | | |
 
-|fregata | 302 |scelta| 4 | - | lente. |e, f | - | 24 g |
+| | | | | |o in | | | |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+| | | | | |parte | | | |
+
+| | | | | |nel gra-| | | |
+
+| | | | | |do im- | | | |
+
+| | | | | |media- | | | |
+
+| | | | | |tamen- | | | |
+
+| | | | | |te in- | | | |
+
+| | | | | |ferio- | | | |
+
+| | | | | |re, o | | | |
+
+|capi- | | | | |inca- | | | |
+
+|tano | | | | |rico | | | |
+
+|di | | | | |equi- | 2 | | |
+
+|fre- | | | | |pol- |anni| |25 o 26|
+
+|gata |350 |scelta | 4 | - |lente. |e,f | - | g |
+
+\+------+----+-------+-------+-----+--------+----+--------+-------+
 
 |capi- | | | | | | | | |
 
-|tano di | |anzia-| | | | | | |
+|tano | | | | | | | | |
 
-|corvetta| 127 |nita' | - | 4 | - | - | - | - |
+|di | | | | | | | | |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+|cor- | | anzia-| | | | | | |
 
-| | | | | |1 anno in| | | |
+|vetta |141 | nita' | - | 4 |- | - | - | - |
 
-| | | | | | comando | | Aver | |
+\+------+----+-------+-------+-----+--------+----+--------+-------+
 
-| | | | | |di unita'| | conse- | |
+| | | | | |1 anno | | | |
 
-| | | | | |navale o | |guito la| |
+| | | | | |in co- | | | |
 
-|tenente | | | | |incarico | 4 | laurea | |
+| | | | | |mando | | | |
 
-|di | | | | |equipol- |anni |specia- | |
+| | | | | |di uni- | | | |
 
-|vascello| 279 |scelta| 7 | - | lente. | f |listica.| - h |
+| | | | | |ta' na- | | Aver | |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+| | | | | |vale o | | conse- | |
 
-|sotto- | | | | | | | | |
+| | | | | |inca- | |guito la| |
 
-|tenente | | | | | | 3 | | |
+|tenen-| | | | |rico | | laurea | |
 
-|di | |anzia-| | | |anni | | |
+|te di | | | | |equi- | 4 | spe- | |
 
-|vascello| 180 |nita' | - | 5 | - | e,i | - | - |
+|va- | | | | |pol- |anni| ciali- | |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+|scello|311 |scelta | 7 | - |lente. | f | stica | - h |
 
-|guardia-| |anzia-| | | | | | |
+\+------+----+-------+-------+-----+--------+----+--------+-------+
 
-|marina | 75 |nita' | - | 2 | - | - | - | - |
+|sotto-| | | | | | | | |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+|te- | | | | | | | | |
 
-Volume organico complessivo 1.196
+|nente | | | | | | | | |
+
+|di va-| | | | | | 3 | | |
+
+|scel- | | anzia-| | | - |anni| | |
+
+|lo |201 | nita' | - | 5 | |e,i | - | - |
+
+\+------+----+-------+-------+-----+--------+----+--------+-------+
+
+|guar- | | | | | | | | |
+
+|dia- | | anzia-| | | | | | |
+
+|marina| 83 | nita' | - | 2 | - | - | - | - |
+
+\+------+----+-------+-------+-----+--------+----+--------+-------+
+
+Volume organico complessivo 1.335
 
 \--------------------
 
-a Nell'organico degli ammiragli di squadra e' compreso l'ammiraglio in servizio permanente effettivo, nominato ai sensi dell'articolo 1094 del d.lgs n. 66 del 2010.
+a Nell'organico degli ammiragli di squadra e' compreso l'ammiraglio
 
-b Ciclo di 4 anni: 2 promozioni il primo anno; 1 promozione il
+in servizio permanente effettivo, nominato ai sensi dell' articolo 1094.
 
-secondo, terzo e quarto anno.
-
-c Ciclo di 5 anni: 2 promozioni il primo, terzo e quinto anno; 3
+b Ciclo di 5 anni: 1 promozione il primo, terzo e quinto anno; 2
 
 promozioni il secondo e quarto anno.
 
-d Ciclo di 2 anni: 5 promozioni il primo anno; 4 promozioni il
+c Ciclo di 5 anni: 3 promozioni il primo, secondo, quarto e quinto
 
-secondo anno.
+anno; 2 promozioni il terzo anno.
+
+d Ciclo di 4 anni: 5 promozioni il secondo, terzo, quarto anno; 6
+
+promozioni il primo anno.
 
 e Il periodo puo' essere svolto tutto o in parte nel grado
 
@@ -204,13 +264,17 @@ immediatamente inferiore.
 
 f Compreso il periodo di comando o attribuzioni specifiche.
 
-g Ciclo di 5 anni: 23 promozioni il primo, terzo e quinto anno; 24
+g Ciclo di 5 anni: 25 promozioni il primo, secondo, quarto e quinto
 
-promozioni il secondo e quarto anno.
+anno; 26 promozioni il terzo anno.
 
-h Il numero annuale delle promozioni al grado di capitano di corvetta e' fissato in tante unita' quanti sono i tenenti di vascello inseriti in aliquota di valutazione e giudicati idonei all'avanzamento.
+h Il numero annuale delle promozioni al grado di capitano di
 
-i Il periodo puo' essere ridotto a due anni per gli ufficiali il cui ciclo formativo previsto dall'ordinamento di Forza armata abbia una durata pari o superiore a sei anni.
+corvetta e' fissato in tante unita' quanti sono i tenenti di vascello inseriti in aliquota di valutazione e giudicati idonei all'avanzamento.
+
+i Il periodo puo' essere ridotto a due anni per gli ufficiali il cui
+
+ciclo formativo previsto dall'ordinamento di Forza armata abbia una durata pari o superiore a sei anni.
 
 TABELLA 2: MARINA
 
@@ -218,215 +282,27 @@ TABELLA 2: MARINA
 
 Quadro II: Ruolo normale del Corpo del Genio Navale
 
-=====================================================================
+Parte di provvedimento in formato grafico
 
-| | | | Anni di an- | | | |
+a Ciclo di 4 anni:1 promozione il primo anno; nessuna promozione il secondo, terzo e quarto anno.
 
-| | | | zianita' | | | |
+b Ciclo di 2 anni: 1 promozione il primo anno; nessuna promozione il secondo anno.
 
-| | | | minima di |Periodi minimi | | |
+c Ciclo di 3 anni: 1 promozione il primo anno e terzo anno; nessuna promozione il secondo anno.
 
-| | | |grado richie-|richiesti per | | |
+d Ciclo di 4 anni: 4 promozioni il primo, terzo e quarto anno; 3 promozioni il secondo anno.
 
-| | | | sti per: |la valutazione | | |
+e Compreso il periodo di comando o attribuzioni specifiche.
 
-| | | |-----------------------------| | |
+f Il numero annuale delle promozioni al grado di capitano di corvetta e' fissato in tante unita' quanti sono i tenenti di vascello inseriti in aliquota di valutazione e giudicati idonei all'avanzamento.
 
-| | |Forma | | | | | | Pro- |
+g Il periodo puo' essere svolto tutto o in parte nei gradi inferiori.
 
-| | | di | | | | | | mo- |
+h Per gli ufficiali appartenenti alla specialita' infrastrutture: aver anche conseguito la prescritta abilitazione all'esercizio della professione
 
-| | |avan- | | | | | |zioni |
+i Per l'avanzamento al grado di capitano di vascello le disposizioni di cui all'articolo 1072 del d.lgs n. 66 del 2010 si applicano con riferimento all'organico di ciascuna specialita'.
 
-| | | za- | | Pro- | Comando | | | a |
-
-| | |mento |Valu- | mo- |o attri- | |Titoli, |scelta|
-
-| | | al | ta- |zione | bu- | | esami, | al |
-
-| | |grado |zione | ad | zioni, | | corsi |grado |
-
-| |Orga-|supe- | a |anzia-| ser- | Im- |richie- |supe- |
-
-| Grado |nico |riore |scelta|nita' | vizio |barco| sti |riore |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-
-\+========+=====+======+======+======+=========+=====+========+======+
-
-|ammi- | | | | | | | | |
-
-|raglio | | | | | | | | |
-
-|ispet- | | | | | | | | |
-
-|tore | | | | | | | | |
-
-|capo | 1 | - | - | - | - | - | - | - |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-|ammi- | | | | | | | | |
-
-|raglio | | | | | | | |1 ogni|
-
-|ispet- | | | | | | | |4 anni|
-
-|tore | 2 |scelta| - | - | - | - | - | a |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-|contra- | | | | | | | |1 ogni|
-
-|mmira- | | | | | | | |2 anni|
-
-|glio | 4 |scelta| 2 | - | - | - | - | b |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-| | | | | | 1 anno | | | |
-
-| | | | | | quale | | | |
-
-| | | | | | diret- | | | |
-
-| | | | | | tore di | | | |
-
-| | | | | | un ente | | | |
-
-| | | | | |tecnico o| | | |
-
-| | | | | | stabi- | | | |
-
-| | | | | | limento | | | |
-
-| | | | | |tecnico o| | | |
-
-|capi- | | | | |incarico | | | |
-
-|tano di | | | | |equipol- | | | |
-
-|vascello| 47 |scelta| 5 | - | lente. | - | - | 1 |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-| | | | | | 1 anno | | | |
-
-| | | | | | quale | | | |
-
-| | | | | | vice | | | |
-
-| | | | | | diret- | | | |
-
-| | | | | | tore di | | | |
-
-| | | | | | un ente | | | |
-
-| | | | | |tecnico o| | | |
-
-| | | | | | stabi- | | | |
-
-| | | | | | limento | | | |
-
-| | | | | |tecnico o| | | |
-
-|capi- | | | | |incarico | | | |
-
-|tano di | | | | |equipol- | | |6 o 7 |
-
-|fregata | 115 |scelta| 6 | - | lente. | - | - | c |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-| | | | | | 18 mesi | | | |
-
-| | | | | | quale | | | |
-
-| | | | | | diret- | | | |
-
-| | | | | | tore di | | | |
-
-| | | | | |macchina | | | |
-
-| | | | | |di unita'| | | |
-
-| | | | | |navale o | | | |
-
-|capi- | | | | |incarico | 18 | | |
-
-|tano di | |anzia-| | |equipol- |mesi | | |
-
-|corvetta| 39 |nita' | - | 4 | lente. | d | - | - |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-| | | | | | 1 anno | | | |
-
-| | | | | | quale | | | |
-
-| | | | | | diret- | | | |
-
-| | | | | | tore di | | | |
-
-| | | | | |macchina | | | |
-
-| | | | | |di unita'| | | |
-
-| | | | | |navale o | | | |
-
-|tenente | | | | |incarico | 3 | | |
-
-|di | | | | |equipol- |anni | | |
-
-|vascello| 86 |scelta| 7 | - | lente. | d | - | - e |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-| | | | | | | | Aver | |
-
-| | | | | | | | conse- | |
-
-|sotto- | | | | | | |guito la| |
-
-|tenente | | | | | | 18 | laurea | |
-
-|di | |anzia-| | | |mesi |specia- | |
-
-|vascello| 67 |nita' | - | 6 | - | f |listica.| - |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-|guardia-| |anzia-| | | | | | |
-
-|marina | 23 |nita' | - | 2 | - | - | - | - |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-Volume organico complessivo 384
-
-\------------------------
-
-a Salvo il disposto dell'articolo 1072 del d.lgs n. 66 del 2010.
-
-Ciclo di 4 anni: 1 promozione il primo anno; nessuna promozione il secondo, terzo e quarto anno.
-
-b Salvo il disposto dell'articolo 1072 del d.lgs n. 66 del 2010.
-
-Ciclo di 2 anni: 1 promozione il primo anno; nessuna promozione il secondo anno.
-
-c Ciclo di 3 anni: 6 promozioni il primo e terzo anno; 7 promozioni
-
-il secondo anno.
-
-d Compreso il periodo di comando o attribuzioni specifiche.
-
-e Il numero annuale delle promozioni al grado di capitano di corvetta e' fissato in tante unita' quanti sono i tenenti di vascello inseriti in aliquota di valutazione e giudicati idonei all'avanzamento.
-
-f Il periodo puo' essere svolto tutto o in parte nel grado
-
-inferiore.
+l Per l'avanzamento al grado di contrammiraglio le disposizioni di cui agli articoli 1072 e 1079 del d.lgs n. 66 del 2010 si applicano con riferimento all'organico di ciascuna specialita'.
 
 TABELLA 2: MARINA
 
@@ -804,7 +680,7 @@ Volume organico complessivo 207
 
 a In caso di nomina a Direttore generale o incarico corrispondente,
 
-si effettua una promozione aggiuntiva nel grado.
+si effettua una promozione aggiuntiva nel grado. Il Direttore generale o corrispondente e' posto in sovrannumero rispetto alle dotazioni organiche del grado e tale posizione non rileva ai fini del computo delle eccedenze di cui agli articoli 906 e seguenti del decreto legislativo non 66 del 2010.
 
 b Il periodo puo' essere svolto tutto o in parte nel grado
 
@@ -1000,7 +876,7 @@ Volume organico complessivo 235
 
 a In caso di nomina a Direttore generale o incarico corrispondente,
 
-si effettua una promozione aggiuntiva nel grado.
+si effettua una promozione aggiuntiva nel grado. Il Direttore generale o corrispondente e' posto in sovrannumero rispetto alle dotazioni organiche del grado e tale posizione non rileva ai fini del computo delle eccedenze di cui agli articoli 906 e seguenti del decreto legislativo non 66 del 2010.
 
 b Salvo il disposto dell'articolo 1072 del d.lgs n. 66 del 2010.
 
@@ -1254,103 +1130,101 @@ TABELLA 2: MARINA
 
 Quadro VII: Ruolo speciale del Corpo di Stato Maggiore
 
-=====================================================================
+====================================================================
 
-| | | | Anni di an- | | | |
+| | | | Anni di | | | |
 
-| | | | zianita' | | | |
+| | | | anzianita' | | | |
 
-| | | | minima di |Periodi minimi | | |
+| | | | minima |Periodi minimi | | |
 
-| | | |grado richie-|richiesti per | | |
+| | | | di grado | richiesti | | |
 
-| | | | sti per: |la valutazione | | |
+| | | | richiesti | per la | | |
 
-| | | |-----------------------------| | |
+| | | | per: | valutazione | | |
 
-| | |Forma | | | | | | Pro- |
+| | | |-------------+---------------| | |
 
-| | | di | | | | | | mo- |
+| | |Forma | | | | | | |
 
-| | |avan- | | | | | |zioni |
+| | | di | | | | | |Promo-|
 
-| | | za- | | Pro- | Comando | | | a |
+| | |avan- | | |Comando| | |zioni |
 
-| | |mento |Valu- | mo- |o attri- | |Titoli, |scelta|
+| | | za- | | | o | |Titoli,| a |
 
-| | | al | ta- |zione | bu- | | esami, | al |
+| | |mento | |Promo-|attri- | |esami, |scelta|
 
-| | |grado |zione | ad | zioni, | | corsi |grado |
+| | | al |Valu- |zione | bu- | | corsi | al |
 
-| |Orga-|supe- | a |anzia-| ser- | Im- |richie- |supe- |
+| | |grado |tazio-| ad |zioni, | | ri- |grado |
 
-| Grado |nico |riore |scelta|nita' | vizio |barco| sti |riore |
+| |Orga-|supe- | ne a |anzia-| ser- | | chie- |supe- |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+| Grado |nico |riore |scelta|nita' | vizio |Imbarco| sti |riore |
 
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+\+========+=====+======+======+======+=======+=======+=======+======+
 
-\+========+=====+======+======+======+=========+=====+========+======+
+|1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 
-|capi- | | | | | | | | |
+\+--------+-----+------+------+------+-------+-------+-------+------+
 
-|tano di | | | | | | | | |
+|capitano| | | | | | | | |
 
-|vascello| 10 | - | - | - | - | - | - | - |
+|di | | | | | | | | |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+|vascello| 11 | - | - | - | - | - | - | - |
 
-|capi- | | | | | | | | |
+\+--------+-----+------+------+------+-------+-------+-------+------+
 
-|tano di | | | | | | | |2 o 3 |
+|capitano| | | | | | | | |
 
-|fregata | 257 |scelta| 7 | - | - | - | - | a |
+|di | | | | | | | |2 o 3 |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+|fregata | 292 |scelta| 7 | - | - | - | - | a |
 
-|capi- | | | | | | | | |
+\+--------+-----+------+------+------+-------+-------+-------+------+
 
-|tano di | |anzia-| | | | | | |
+|capitano| | | | | | | | |
 
-|corvetta| 121 |nita' | - | 5 | - | - | - | - |
+|di | |anzia-| | | | | | |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+|corvetta| 137 |nita' | - | 5 | - | - | - | - |
 
-|tenente | | | | | | 4 | | |
+\+--------+-----+------+------+------+-------+-------+-------+------+
 
-|di | | | | | |anni | | |
+|tenente | | | | | | | | |
 
-|vascello| 234 |scelta| 8 | - | - | b | - | - c |
+|di | | | | | |4 anni | | |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+|vascello| 265 |scelta| 8 | - | - | b | - | - c |
+
+\+--------+-----+------+------+------+-------+-------+-------+------+
 
 |sotto- | | | | | | | | |
 
-|tenente | | | | | | 3 | | |
+|tenente | | | | | | | | |
 
-|di | |anzia-| | | |anni | | |
+|di | |anzia-| | | |3 anni | | |
 
-|vascello| 164 |nita' | - | 6 | - | b | - | - |
+|vascello| 186 |nita' | - | 6 | - | b | - | - |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+\+--------+-----+------+------+------+-------+-------+-------+------+
 
 |guardia-| |anzia-| | | | | | |
 
-|marina | 57 |nita' | - | 2 | - | - | - | - |
+|marina | 64 |nita' | - | 2 | - | - | - | - |
 
-\+--------+-----+------+------+------+---------+-----+--------+------+
+\+--------+-----+------+------+------+-------+-------+-------+------+
 
-Volume organico complessivo 843
+Volume organico complessivo 955
 
-\----------------------
+\---------------
 
-a Ciclo di 4 anni: 3 promozioni il primo anno; 2 promozioni il
+a Ciclo di 5 anni: 2 promozioni il primo, secondo, quarto e quinto anno; 3 promozioni il terzo anno.
 
-secondo, terzo e quarto anno.
-
-b Il periodo puo' essere svolto tutto o in parte nel grado
-
-immediatamente inferiore.
+b Il periodo puo' essere svolto tutto o in parte nel grado immediatamente inferiore.
 
 c Il numero annuale delle promozioni al grado di capitano di corvetta e' fissato in tante unita' quanti sono i tenenti di vascello inseriti in aliquota di valutazione e giudicati idonei all'avanzamento.
 
@@ -1358,107 +1232,21 @@ TABELLA 2: MARINA
 
 (art. 1136-bis, comma 1)
 
-Quadro VIII: Ruolo speciale del Corpo del Genio Navale
+Quadro VIII: Ruolo speciale del Corpo del Genio della Marina
 
-=====================================================================
+Parte di provvedimento in formato grafico
 
-| | | | Anni di an- | | | |
+\----------------
 
-| | | | zianita' | | | |
+a Ciclo di 3 anni: 1 promozione il secondo anno; nessuna promozione il primo e terzo anno.
 
-| | | | minima di |Periodi minimi | | |
+b Ciclo di 4 anni: 1 promozione il primo anno; nessuna promozione il secondo, terzo e quarto anno.
 
-| | | |grado richie-|richiesti per | | |
+c Il periodo puo' essere svolto tutto o in parte nei gradi inferiori.
 
-| | | | sti per: |la valutazione | | |
+d Il numero annuale delle promozioni al grado di capitano di corvetta e' fissato in tante unita' quanti sono i tenenti di vascello inseriti in aliquota di valutazione e giudicati idonei all'avanzamento.
 
-| | | |-----------------------------| | |
-
-| | |Forma | | | | | | Pro- |
-
-| | | di | | | | | | mo- |
-
-| | |avan- | | | | | |zioni |
-
-| | | za- | | Pro- | Comando | | | a |
-
-| | |mento |Valu- | mo- |o attri- | |Titoli, |scelta|
-
-| | | al | ta- |zione | bu- | | esami, | al |
-
-| | |grado |zione | ad | zioni, | | corsi |grado |
-
-| |Orga-|supe- | a |anzia-| ser- | Im- |richie- |supe- |
-
-| Grado |nico |riore |scelta|nita' | vizio |barco| sti |riore |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-
-\+========+=====+======+======+======+=========+=====+========+======+
-
-|capi- | | | | | | | | |
-
-|tano di | | | | | | | | |
-
-|vascello| 3 | - | - | - | - | - | - | - |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-|capi- | | | | | | | |2 ogni|
-
-|tano di | | | | | | | |3 anni|
-
-|fregata | 113 |scelta| 7 | - | - | - | - | a |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-|capi- | | | | | | | | |
-
-|tano di | |anzia-| | | | | | |
-
-|corvetta| 53 |nita' | - | 5 | - | - | - | - |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-|tenente | | | | | | 2 | | |
-
-|di | | | | | |anni | | |
-
-|vascello| 102 |scelta| 8 | - | - | b | - | - c |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-|sotto- | | | | | | | | |
-
-|tenente | | | | | | 2 | | |
-
-|di | |anzia-| | | |anni | | |
-
-|vascello| 71 |nita' | - | 6 | - | b | - | - |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-|guardia-| |anzia-| | | | | | |
-
-|marina | 25 |nita' | - | 2 | - | - | - | - |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-Volume organico complessivo 367
-
-\------------------------
-
-a Salvo il disposto dell'articolo 1072 del d.lgs n. 66 del 2010.
-
-Ciclo di 3 anni: 1 promozione il primo e terzo anno; nessuna promozione il secondo anno.
-
-b Il periodo puo' essere svolto tutto o in parte nel grado
-
-immediatamente inferiore.
-
-c Il numero annuale delle promozioni al grado di capitano di corvetta e' fissato in tante unita' quanti sono i tenenti di vascello inseriti in aliquota di valutazione e giudicati idonei all'avanzamento.
+e Per l'avanzamento al grado di capitano di vascello le disposizioni di cui all'articolo 1072 del d.lgs n. 66 del 2010 si applicano con riferimento all'organico di ciascuna specialita'.
 
 TABELLA 2: MARINA
 
