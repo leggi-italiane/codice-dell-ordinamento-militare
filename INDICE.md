@@ -629,6 +629,7 @@
 - [Art. 537-ter. · (Cooperazione con altri Stati per i materiali di armamento prodotti dall'industria nazionale)](art-0537-ter.md)
 - [CAPO III SEMPLIFICAZIONE E ACCELERAZIONE DELLE PROCEDURE CONTRATTUALI](altro/chp_XCIII.md)
 - [Art. 538. · Principi sulle procedure contrattuali](art-0538.md)
+- [Art. 538-bis. · (Contratti di assicurazione e di trasporto relativi alle missioni internazionali).](art-0538-bis.md)
 - [Art. 539. · Semplificazione in ordine a determinati pareri](art-0539.md)
 - [Art. 540. · Poteri di spesa](art-0540.md)
 - [Art. 541. · Termini dei pagamenti e piani di consegna](art-0541.md)
