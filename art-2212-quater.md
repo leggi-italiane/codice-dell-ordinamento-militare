@@ -1,0 +1,3 @@
+## Art. 2212-quater. · (Personale dei ruoli forestali dell'Arma dei carabinieri).
+
+1. In relazione alla costituzione iniziale dei ruoli forestali dell'Arma dei carabinieri, ferme restando le consistenze organiche complessive di cui all'articolo 800, al fine del progressivo riassorbimento e fino al completo avvicendamento del personale dei ruoli forestali degli ispettori, dei periti, dei sovrintendenti, dei revisori, degli appuntati e carabinieri, degli operatori e collaboratori dell'Arma dei carabinieri, ferme restando le disposizioni di cui all'articolo 2214-quater, commi da 15 a 19, le vacanze organiche verificatesi nei predetti ruoli sono progressivamente devolute in aumento alla consistenza dei corrispondenti ed equiparati ruoli dell'Arma dei carabinieri.
