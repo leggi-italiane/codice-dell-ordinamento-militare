@@ -2,593 +2,53 @@
 
 (art. 1226-bis, comma 1)
 
-Quadro I: Ruolo normale
+Quadro I (specchio A - anno 2017)
 
-=====================================================================
+Parte di provvedimento in formato grafico
 
-| | | | Anni di an- | | | |
+Quadro I (specchio B - anno 2022)
 
-| | | | zianita' | | | |
+Parte di provvedimento in formato grafico
 
-| | | | minima di | Periodi minimi| | |
+Quadro I (specchio C - anno 2027)
 
-| | | |grado richie-| richiesti per | | |
-
-| | | | sti per: | la valutazione| | |
-
-| | | |-----------------------------| | |
-
-| | | |Inse- | | | | | |
-
-| | |Forma |rimen-| | | | | |
-
-| | | di | to | | | | |Promo-|
-
-| | |avan- | ali- | | | | |zioni |
-
-| | | za- |quota | Pro- | Comando | | | a |
-
-| | |mento |valu- | mo- |o attri- | |Titoli, |scelta|
-
-| | | al | ta- |zione | bu- | | esami, | al |
-
-| | |grado |zione | ad | zioni, | | corsi |grado |
-
-| |Orga-|supe- | a |anzia-| ser- | Im- |richie- |supe- |
-
-| Grado |nico |riore |scelta|nita' | vizio |barco| sti |riore |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-
-\+========+=====+======+======+======+=========+=====+========+======+
-
-|gene- | | | | | | | | |
-
-|rale di | | | | | | | | |
-
-|corpo | | | | | | | | |
-
-|d'armata| 10 | - | - | - | - | - | - | - |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-|gene- | | | | | | | | |
-
-|rale di | | | | | | | | |
-
-|divi- | | | | | | | |2 o 3 |
-
-|sione | 20 |scelta| 3 | - | - | - | - | a |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-|gene- | | | | | | | | |
-
-|rale di | | | | | | | |3 o 4 |
-
-|brigata | 61 |scelta| 4 | - | - | - | - | b |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-| | | | | |2 anni di| | | |
-
-| | | | | | comando | | | |
-
-| | | | | | provin- | | | |
-
-| | | | | | ciale o | | | |
-
-| | | | | |incarico | | | |
-
-|colon- | | | | |equipol- | | |7 o 8 |
-
-|nello | 321 |scelta| 6 | - | lente d | - | - | c |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-| | | | | |4 anni di| | | |
-
-| | | | | | comando | | | |
-
-| | | | | | terri- | | | |
-
-| | | | | |toriale f| | | |
-
-| | | | | |anche se | | | |
-
-| | | | | |compiuto | | | |
-
-| | | | | |in tutto | | | |
-
-| | | | | | o in | | | |
-
-| | | | | |parte nel| | | |
-
-| | | | | |grado di | | | |
-
-|tenente | | | | |Maggiore | | | |
-
-|colon- | | | | | o | | | 29 o |
-
-|nello | 568 |scelta| 5 | - |Capitano | - | - | 30 e |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-|mag- | |anzia-| | | | | | |
-
-|giore | 245 |nita' | - | 5 | - | - | - | - |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-|capi- | |anzia-| | | | | | |
-
-|tano | 350 |nita' | - | 7 | - | - | - | - |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-| | | | | | | | Aver | |
-
-| | | | | | | | conse- | |
-
-| | | | | | | |guito il| |
-
-| | | | | | | |diploma | |
-
-| | |anzia-| | | | | di | |
-
-|tenente | 204 |nita' | - | 4 | - | - |laurea. | - |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-| | | | | | | |Superare| |
-
-| | | | | | | |corso di| |
-
-|sotto- | |anzia-| | | | | appli- | |
-
-|tenente | 102 |nita' | - | 2 | - | - |cazione.| - |
-
-\+--------+-----+------+------+------+---------+-----+--------+------+
-
-Volume organico complessivo 1.881
-
-a Ciclo di 4 anni a partire dal 2006: 2 promozioni il primo,
-
-secondo e terzo anno; 3 promozioni il quarto anno.
-
-b Ciclo di 3 anni a partire dal 2004: 4 promozioni il primo e il
-
-terzo anno; 3 promozioni il secondo anno.
-
-c Ciclo di 2 anni a partire dal 2005: 8 promozioni il primo anno; 7
-
-promozioni il secondo anno.
-
-d A decorrere dall'aliquota di valutazione formata per l'anno 2007.
-
-e Ciclo di 2 anni a partire dal 2003: 29 promozioni nel primo anno;
-
-30 promozioni nel secondo anno.
-
-f Comando infraprovinciale che abbia alle dipendenze stazioni.
+Parte di provvedimento in formato grafico
 
 TABELLA 4: ARMA DEI CARABINIERI
 
 (art. 1226-bis, comma 1)
 
-Quadro II: Ruolo speciale
+Quadro II (specchio A)
 
-=====================================================================
+Parte di provvedimento in formato grafico
 
-| | | |Anni di an- | | | |
+Quadro II (specchio B - anno 2032)
 
-| | | |zianita' | | | |
-
-| | | |minima di | Periodi minimi| | |
-
-| | | |grado richie-| richiesti per | | |
-
-| | | |sti per: | la valutazione| | |
-
-| | | |-----------------------------| | |
-
-| | | |Inse- | | | | | |
-
-| | |Forma |rimen-| | | | | |
-
-| | | di | to | | | | |Promo-|
-
-| | |avan- | ali- | | | | |zioni |
-
-| | | za- |quota | Pro- | Comando | | | a |
-
-| | |mento |valu- | mo- |o attri- | |Titoli, |scelta|
-
-| | | al | ta- |zione | bu- | | esami, | al |
-
-| | |grado |zione | ad | zioni, | | corsi |grado |
-
-| |Orga-|supe- | a |anzia-| ser- | Im- |richie- |supe- |
-
-| Grado |nico |riore |scelta|nita' | vizio |barco| sti |riore |
-
-\+=======+=====+======+======+======+=========+=====+========+======+
-
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-
-\+=======+=====+======+======+======+=========+=====+========+======+
-
-|colon- | | | | | | | | |
-
-|nello |35 | - | - | - | - | - | - | - |
-
-\+=======+=====+======+======+======+=========+=====+========+======+
-
-|tenente| | | | |2 anni di| | | |
-
-!colon- | | | | |comando | | | |
-
-|nello |475 |scelta| 7 | |territo- | | | 7 |
-
-| | | | | |riale\* o | | | |
-
-| | | | | |di inca- | | | |
-
-| | | | | |rico | | | |
-
-| | | | | |equipol- | | | |
-
-| | | | | |lente, | | | |
-
-| | | | | |anche se | | | |
-
-| | | | | |compiuto | | | |
-
-| | | | | |in tutto | | | |
-
-| | | | | |o in | | | |
-
-| | | | | |parte | | | |
-
-| | | | | |nel ruolo| | | |
-
-| | | | | | | | | |
-
-\+=======+=====+======+======+======+=========+=====+========+======+
-
-|maggio-| | | | | | | | |
-
-|re | 220 |anzia-| - | 5 | - | - | - | - |
-
-| | |nita' | | | | | | |
-
-\+=======+=====+======+======+======+=========+=====+========+======+
-
-|capi- | |anzia-| | | | | | |
-
-|tano | 440 |nita' | - | 10 | - | - | - | - |
-
-\+=======+=====+======+======+======+=========+=====+========+======+
-
-|tenente| |anzia-| | | | | | |
-
-| | 240 |nita' | - | 5 | - | - | - | - |
-
-\+=======+=====+======+======+======+=========+=====+========+======+
-
-|sotto | |anzia-| | | | |superare| |
-
-|tenente| 96 |nita' | - | 2 | - | - |corso | - |
-
-| | | | | | | |applica-| |
-
-| | | | | | | |tivo | |
-
-\+-------+-----+------+------+------+---------+-----+--------+------+
-
-Volume organico complessivo 1.506
-
-a Comando infraprovinciale che abbia alle dipendenze stazioni.
+Parte di provvedimento in formato grafico
 
 TABELLA 4: ARMA DEI CARABINIERI
 
 (art. 1226-bis, comma 1)
 
-Quadro III: Ruolo tecnico-logistico
+Quadro III (specchio A - anno 2017)
 
-=====================================================================
+Parte di provvedimento in formato grafico
 
-| | | |Anni di| | | |
+Quadro III (specchio B - anno 2022)
 
-| | | | anzia-| | | |
+Parte di provvedimento in formato grafico
 
-| | | | nita' |Periodi| | |
+Quadro III (specchio C - anno 2027)
 
-| | | | minima|minimi | | |
-
-| | | |di gra-|richie-| | |
-
-| | | | do ri-|sti per| | |
-
-| | | |chiesti|la valu| | |
-
-| | | | per: |tazione| | |
-
-| | | |---------------| | |
-
-| | | |In-| | | | | |
-
-| | | |se-| | | | | |
-
-| | |For-|ri-| | | | | |
-
-| G | | ma |men| | | | |Pro-|
-
-| r | | di |to | |Co-| | | mo-|
-
-| a | |avan|ali| |man| | |zio-|
-
-| d | | za-|quo| |do | | Ti-|ni a|
-
-| o | Organico |men-|ta |Pro| o | | to-|scel|
-
-| | | to |va-|mo-|at-| |li, | ta |
-
-| | | al |lu-|zio|tri| |esa-| al |
-
-| | |gra-|ta-|ne |bu-| |mi, |gra-|
-
-| | | do |zio|ad |zio| |cor-| do |
-
-| | | su-|ne |an-|ni,| | si | su-|
-
-| | | pe-| a |zia|ser|Im-| ri-| pe-|
-
-| | |rio-|sce|ni-|vi-|bar|chie|rio-|
-
-| | | re |lta|ta'|zio|co |sti | re |
-
-\+====+===============================+====+===+===+===+===+====+====+
-
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-
-\+----+-------------------------------+----+---+---+---+---+----+----+
-
-|ge- | | | | | | | | |
-
-|ne- | | | | | | | | |
-
-|ra- | | | | | | | | |
-
-|le | | | | | | | | |
-
-|di | | | | | | | | |
-
-|di- | | | | | | | | |
-
-|vi- | | | | | | | | |
-
-|sio-| | | | | | | | |
-
-|ne | 1 | - | - | - | - | - | - | - |
-
-\+----+-------------------------------+----+---+---+---+---+----+----+
-
-|ge- | | | | | | | | |
-
-|ne- | | | | | | | | |
-
-|ra- | | | | | | | | |
-
-|le | | | | | | | | 1 |
-
-|di | | | | | | | |ogni|
-
-|bri-| | | | | | | | 3 |
-
-|ga- | |scel| | | | | |anni|
-
-|ta | 3ª | ta | - | - | - | - | - | b |
-
-\+----+-------------------------------+----+---+---+---+---+----+----+
-
-| | | comp. | comparto | | | | | | | |
-
-| |compar-|ammini-|tecnico scienti| | | | | | | |
-
-| |to sani|strati-| fico e psi- | | | | | | | |
-
-| | tario | vo | cologico | | | | | | | |
-
-| |-------+-------+---------------| | | | | | | |
-
-| | | | | |spe| | | | | | | | | | |
-
-| | | | | |cia| | | | | | | | | | |
-
-| | | | | |li-| | | | | | | | | | |
-
-| |spe| | | |ta'| | | | | | | | | | |
-
-| |cia| |spe| |in-| | | | | | | | | | |
-
-| |li-| |cia| |ve-| | | | | | | | | | |
-
-| |ta'|spe|li-|spe|sti|spe| | | | | | | | | |
-
-| |me-|cia|ta'|cia|ga-|cia| |spe| | | | | | | |
-
-| |di-|li-|am-|li-|zio|li-| |cia| | | | | | | |
-
-| |ci-|ta'|mi-|ta'|ni |ta'|spe|li-| | | | | | | |
-
-| |na |ve-|ni-|com|sci|te-|cia|ta'| | | | | | | |
-
-| | e |te-|st |mis|en-|le-|li-|psi| | | | | | | |
-
-| |far|ri-|ra |sa-|ti-|ma-|ta'|co-| | | | | | | |
-
-| |ma-|na-|zio|ria|fi-|ti-|ge-|lo-| | | | | | | |
-
-| |cia|ria|ne |to |che|ca |nio|gia| | | | | | | |
-
-\+----+---+---+---+---+---+---+---+---+----+---+---+---+---+----+----+ |co- | | | | | | | | | | | | | | | | |lon-| | | | | | | | | | | | | | | | |nel-| | | | | | | | |scel| | | | | | | |lo | 9 | 1 | 9 | 1 | 3 | 4 | 2 | 1 | ta | 5 | - | - | - | - |1 c | +----+---+---+---+---+---+---+---+---+----+---+---+---+---+----+----+ |te- | | | | | | | | | |nen-| | | | | | | | | |te | | | | | | | | | |co- | | | | | | | | | |lon-| | | | | | | | | |nel-| |scel| | | | | | | |lo | | ta | 8 | - | - | - | - |- d | |----| |----+---+---+---+---+----+----| | | | an-| | | | | | | |mag-| |zia-| | | | | | | |gio-| | ni-| | | | | | | | re | |ta' | - | 7 | - | - | - | - | |----| 376 |----+---+---+---+---+----+----| |ca- | | an-| | | | | | | |pi- | |zia-| | | | | | | |ta- | | ni-| | | | | | | |no | |ta' | - | 8 | - | - | - | - | |----| |----+---+---+---+---+----+----| | | | | | | | | su-| | | | | | | | | | pe-| | | | | | | | | | ra-| | | | | | | | | | re | | | | | | | | | |cor-| | | | | | | | | | so | | | | | an-| | | | |for-| | |te- | |zia-| | | | | ma-| | |nen-| | ni-| | | | | ti-| | |te | |ta' | - | 1 | - | - | vo | - |+----+-------------------------------+----+---+---+---+---+----+----+
-
-Volume organico complessivo 410
-
-\-----------------------------
-
-a 1 generale di brigata per ciascuno dei comparti in cui e' articolato il ruolo.
-
-b Salvo il disposto dell'articolo 1072 del d.lgs n. 66 del 2010.
-
-c Salvo il disposto dell'articolo 1072 del d.lgs n. 66 del 2010.
-
-Ciclo di 4 anni: 1 promozione attribuita a ufficiali del comparto amministrativo il primo anno; 1 promozione attribuita a ufficiali del comparto sanitario il secondo anno; 1 promozione attribuita a ufficiali del comparto tecnico scientifico e psicologico il terzo anno; nessuna promozione il quarto anno.
-
-d Le promozioni annue, per l'intero ruolo, sono ripartite tra le
-
-specialita', nel numero e secondo l'ordine indicato:
-
-amministrazione: 1 o 2 promozioni con ciclo di 5 anni (1 promozione il primo, il terzo, il quarto e il quinto anno; 2 promozioni il
-
-secondo anno);
-
-commissariato: salvo il disposto dell'articolo 1072 del d.lgs n. 66
-
-del 2010, 1 promozione ogni 8 anni;
-
-medicina/farmacia: 1 o 2 promozioni con ciclo di 4 anni (2 promozioni il primo anno; 1 promozione il secondo, terzo e quarto
-
-anno);
-
-veterinaria: salvo il disposto dell'articolo 1072 del d.lgs n. 66 del 2010, 1 promozione ogni 8 anni;
-
-investigazioni scientifiche: salvo il disposto dell'articolo 1072 del d.lgs n. 66 del 2010, 1 promozione ogni 3 anni con ciclo di 8
-
-anni (1 promozione il primo, quarto e settimo anno);
-
-telematica: salvo il disposto dell'articolo 1072 del d.lgs n. 66 del 2010, 1 o nessuna promozione con ciclo di 4 anni (1 promozione il primo e il terzo anno, nessuna promozione il secondo e quarto anno); genio: salvo il disposto dell'articolo 1072 del d.lgs n. 66 del
-
-2010, 1 promozione ogni 4 anni;
-
-psicologia: salvo il disposto dell'articolo 1072 del d.lgs n. 66
-
-del 2010, 1 promozione ogni 8 anni.
-
-I cicli di promozione partono dal 2007.
+Parte di provvedimento in formato grafico
 
 TABELLA 4: ARMA DEI CARABINIERI
 
-Quadro IV: Ruolo forestale
+Quadro IV
 
 (art. 1226-bis, comma 1)
 
-=====================================================================
-
-| RUOLO FORESTALE DEGLI UFFICIALI DELL'ARMA DEI CARABINIERI |
-
-=====================================================================
-
-| | | |Periodi| | |
-
-| | | |minimi | | |
-
-| | | Anni di |di co- | | |
-
-| | | anzianita' | mando | | |
-
-| | | minima | ri- | | |
-
-| | | di grado | chie- | | |
-
-| | | richiesti per |sti per| | |
-
-| |Forma |-----------------| l'in- | | |
-
-| | di | | pro- | seri- | | |
-
-| |avan- | | mo- | mento | | |
-
-| | za- | Inseri- | zio- |in ali-| | Promo- |
-
-| |mento | mento |ne ad | quota | | zioni a |
-
-| | al | aliquota | an- | di | Titoli, | scelta |
-
-| |grado | valuta- | zia- | valu- | esami, | al gra- |
-
-| |supe- | zione | ni- | ta- | corsi ri- |do supe- |
-
-| Grado (a) |riore | a scelta | ta' | zione | chiesti | riore |
-
-\+===========+======+==========+======+=======+============+=========+
-
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-
-\+-----------+------+----------+------+-------+------------+---------+
-
-|Generale | | | | | | |
-
-|di Divi- | | | | | | |
-
-|sione | - | - | - | - | - | - |
-
-\+-----------+------+----------+------+-------+------------+---------+
-
-|Generale | | | | | |1 o nes- |
-
-|di Brigata |scelta| - | - | - | - |suna (b) |
-
-\+-----------+------+----------+------+-------+------------+---------+
-
-|Colonnello |scelta| 5 | - | - | - |3 o 2 (c)|
-
-\+-----------+------+----------+------+-------+------------+---------+
-
-|Tenente | | | | | | |
-
-|Colonnello |scelta| 8 | - | - | - |6 o 7 (d)|
-
-\+-----------+------+----------+------+-------+------------+---------+
-
-| | an- | | | | | |
-
-| | zia- | | | | | |
-
-|Maggiore |nita' | - | 7 | - | - | - |
-
-\+-----------+------+----------+------+-------+------------+---------+
-
-| | an- | | | | | |
-
-| | zia- | | | | | |
-
-|Capitano |nita' | - | 8 | - | - | - |
-
-\+-----------+------+----------+------+-------+------------+---------+
-
-| | an- | | | | | |
-
-| | zia- | | | | | |
-
-|Tenente |nita' | - | 1 | - | - | - |
-
-\+-----------+------+----------+------+-------+------------+---------+
-
-\---------------------
-
-(a) Le dotazioni organiche di ciascun grado non sono indicate in relazione alle esigenze connesse con l'assorbimento del Corpo forestale dello Stato, la costituzione del ruolo forestale iniziale degli ufficiali dell'Arma dei carabinieri e la progressiva devoluzione delle consistenze organiche del predetto ruolo a quelle del ruolo forestale degli ufficiali dell'Arma dei carabinieri.
-
-(b) Salvo il disposto dell'articolo 1072 del d.lgs. n. 66 del 2010, ciclo di 4 anni: 1 promozione nel 1° anno; 0 promozioni nel 2°, 3° e 4° anno;
-
-(c) Ciclo di 4 anni: 3 promozioni nel 1° anno; 2 promozioni nel 2°,
-
-3° e 4° anno;
-
-(d) Ciclo di 2 anni: 6 promozioni nel 1° anno; 7 promozioni nel 2° anno;
+Parte di provvedimento in formato grafico
 
 Tabella 4
 
@@ -596,135 +56,7 @@ Quadro V
 
 (articolo 2247 bis, comma 1)
 
-====================================================================
-
-|PROGRESSIONE DI CARRIERA DEL PERSONALE DEL CORPO FORESTALE DELLO|
-
-|STATO TRANSITATO NEL RUOLO FORESTALE INIZIALE DEGLI UFFICIALI|
-
-| DELL'ARMA DEI CARABINIERI¹ |
-
-====================================================================
-
-====================================================================
-
-| | | | |Periodi| | |
-
-| | | | | mi- | | |
-
-| | | | |nimi di| | |
-
-| | | | Anni di | co- | | |
-
-| | | | anzianita' | mando | | |
-
-| | | | minima | ri- | | |
-
-| | |Forma | di grado | chie- | | |
-
-| | |di a- | richiesti per |sti per| | |
-
-| | | van- |---------------| l'in- | | |
-
-| | | za- | Inseri-| pro- | seri- | | |
-
-| | | men- | mento | mo- | mento | | Promo- |
-
-| | |to al | ali- | zio- |in ali-| | zioni |
-
-| | Consi- | gra- | quota |ne ad | quota | Titoli, |a scel- |
-
-| | stenze |do su-| valu- | an- | di | esami, | ta al |
-
-| | organi-| pe- | tazio- | zia- | valu- | corsi | grado |
-
-| |che ini-| rio- | ne a | ni- | ta- | richie- | supe- |
-
-|Grado | ziali | re | scelta | ta' | zione | sti | riore |
-
-\+======+========+======+========+======+=======+==========+========+
-
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-
-\+------+--------+------+--------+------+-------+----------+--------+
-
-|Gene- | | | | | | | |
-
-|rale | | | | | | | |
-
-|di Di-| | | | | | | |
-
-|vi- | | | | | | | |
-
-|sione | 1² | - | - | - | - | - | - |
-
-\+------+--------+------+--------+------+-------+----------+--------+
-
-|Gene- | | | | | | | |
-
-|rale | | | | | | | |
-
-|di | | | | | | | |
-
-|Bri- | | | | | | | a va- |
-
-|gata | 16 |scelta| - | - | - | - | canza |
-
-\+------+--------+------+--------+------+-------+----------+--------+
-
-|Co- | | | | | | | |
-
-|lon- | | | | | | | |
-
-|nel- | | | | | | | a va- |
-
-|lo | 79 |scelta| 3 | - | - | - | canza |
-
-\+------+--------+------+--------+------+-------+----------+--------+
-
-|Te- | | | | | | | |
-
-|nen- | | | | | | | |
-
-|te Co-| | | | | | | |
-
-|lon- | | | | | | | |
-
-|nel- | | | | | | | a va- |
-
-|lo | 114 |scelta| - | - | - | - | canza |
-
-\+------+--------+------+--------+------+-------+----------+--------+
-
-| | | an- | | | | | |
-
-| | | zia- | | | | | |
-
-|Mag- | | ni- | | | | | |
-
-|giore | 39 | ta' | - | 2 | - | - | - |
-
-\+------+--------+------+--------+------+-------+----------+--------+
-
-| | | an- | | | | | |
-
-| | | zia- | | | | | |
-
-|Capi- | | ni- | | | | | |
-
-|tano | 142 | ta' | - | 5 | - | - | - |
-
-\+------+--------+------+--------+------+-------+----------+--------+
-
-|Totale| 391 | | | | | | |
-
-\+------+--------+------+--------+------+-------+----------+--------+
-
-\------------------
-
-¹ In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della dotazione organica il presente ruolo e' da ritenersi soppresso
-
-² Corrispondente a 4 facolta' assunzionali del CFS - vacanze 2016
+Parte di provvedimento in formato grafico
 
 Tabella 4
 
@@ -732,67 +64,51 @@ Quadro VI
 
 (articolo 2247 bis, comma 5)
 
-============================================================
+RUOLO FORESTALE DEGLI ISPETTORI DELL'ARMA DEI CARABINIERI1
 
-| RUOLO FORESTALE DEGLI ISPETTORI DELL'ARMA DEI CARABINIERI¹ |
+\+======================+========================+===================+
 
-===========================================================
+| | |Anni di anzianita' |
 
-|===================================================================+
+| | | minima di grado |
 
-| | | Anni di |
+| |Forma di avanzamento al | richiesti per |
 
-| | |anzianita' minima|
+| Grado | grado superiore | avanzamento |
 
-| | | di grado |
-
-| |Forma di avanzamento | richiesti per |
-
-| Grado | al grado superiore | avanzamento |
-
-\+===========================+=====================+=================+
+\+======================+========================+===================+
 
 | 1 | 2 | 3 |
 
-\+---------------------------+---------------------+-----------------+
+\+----------------------+------------------------+-------------------+
 
-|M.A.s.U.P.S. Luogotenente | - | - |
+| Luogotenente | - | - |
 
-\+---------------------------+---------------------+-----------------+
+\+----------------------+------------------------+-------------------+
 
-|Maresciallo Aiutante | | |
+| Maresciallo Maggiore | Scelta(a) | 8 |
 
-|s.U.P.S. |Selezione per titoli | 15(a) |
+\+----------------------+------------------------+-------------------+
 
-\+---------------------------+---------------------+-----------------+
+| Maresciallo Capo | Scelta(b) | 8 |
 
-| | Scelta per esami(b) | - |
-
-|Maresciallo Capo |---------------------+-----------------|
-
-| | Scelta(c) | 8 |
-
-\+---------------------------+---------------------+-----------------+
+\+----------------------+------------------------+-------------------+
 
 |Maresciallo Ordinario | Anzianita' | 7 |
 
-\+---------------------------+---------------------+-----------------+
+\+----------------------+------------------------+-------------------+
 
-|Maresciallo | Anzianita' | 2 |
+| Maresciallo | Anzianita' | 2 |
 
-\+---------------------------+---------------------+-----------------+
+\+----------------------+------------------------+-------------------+
 
-(a) art. 12, comma 5, del D.Lgs. 30.05.2003, n. 193
+(a) secondo le modalita' previste dall'articolo 2247-decies.
 
-(b) fino al 50% delle promozioni disponibili della consistenza organica iniziale di 352 unita', al 31 dicembre dell'anno precedente (c) almeno per il 50% delle promozioni disponibili della consistenza organica iniziale di 352 unita', al 31 dicembre dell'anno
+(b) secondo le modalita' previste dall'articolo 1295.
 
-precedente
+\--------------------
 
-\--------------------------
-
-¹ In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della
-
-dotazione organica il presente ruolo e' da ritenersi soppresso
+1 In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della dotazione organica il presente ruolo e' da ritenersi soppresso
 
 Tabella 4
 
@@ -800,7 +116,7 @@ Quadro VII
 
 (articolo 2247 bis, comma 6)
 
-RUOLO FORESTALE DEI SOVRINTENDENTI DELL'ARMA DEI CARABINIERI¹
+RUOLO FORESTALE DEI SOVRINTENDENTI DELL'ARMA DEI CARABINIERI1
 
 \+===================+==========================+====================+
 
@@ -818,23 +134,21 @@ RUOLO FORESTALE DEI SOVRINTENDENTI DELL'ARMA DEI CARABINIERI¹
 
 \+-------------------+--------------------------+--------------------+
 
-|Brigadiere Capo | - | - |
+| Brigadiere Capo | - | - |
 
 \+-------------------+--------------------------+--------------------+
 
-|Brigadiere | Scelta | 7 |
+| Brigadiere | Anzianita' | 5 |
 
 \+-------------------+--------------------------+--------------------+
 
-|Vice Brigadiere | Anzianita' | 7 |
+| Vice Brigadiere | Anzianita' | 5 |
 
 \+-------------------+--------------------------+--------------------+
 
-\-------------------------
+\----------------
 
-¹ In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della
-
-dotazione organica il presente ruolo e' da ritenersi soppresso
+1 In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della dotazione organica il presente ruolo e' da ritenersi soppresso
 
 Tabella 4
 
@@ -842,7 +156,7 @@ Quadro VIII
 
 (articolo 2247 bis, comma 7)
 
-RUOLO FORESTALE DEGLI APPUNTATI E CARABINIERI DELL'ARMA DEI CARABINIERI¹
+RUOLO FORESTALE DEGLI APPUNTATI E CARABINIERI DELL'ARMA DEI CARABINIERI1
 
 \+====================+==========================+===================+
 
@@ -860,31 +174,27 @@ RUOLO FORESTALE DEGLI APPUNTATI E CARABINIERI DELL'ARMA DEI CARABINIERI¹
 
 \+--------------------+--------------------------+-------------------+
 
-|Appuntato Scelto | - | - |
+| Appuntato Scelto | - | - |
 
 \+--------------------+--------------------------+-------------------+
 
-|Appuntato | Anzianita' | 5 |
+| Appuntato | Anzianita' | 4 |
 
 \+--------------------+--------------------------+-------------------+
 
-|Carabiniere Scelto | Anzianita' | 5 |
+| Carabiniere Scelto | Anzianita' | 5 |
 
 \+--------------------+--------------------------+-------------------+
 
-|Carabiniere | Anzianita' | 5 |
-
-\+--------------------+--------------------------|-------------------|
-
-|Allievo Carabiniere | Nomina a fine corso | 5 |
+| Carabiniere | Anzianita' | 5(a) |
 
 \+--------------------+--------------------------+-------------------+
 
-\------------------------
+(a): da computare quali anni di effettivo servizio, comprensivi del servizio prestato come allievo agente.
 
-¹ In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della
+\--------------------
 
-dotazione organica il presente ruolo e' da ritenersi soppresso
+1 In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della dotazione organica il presente ruolo e' da ritenersi soppresso
 
 Tabella 4
 
@@ -892,11 +202,9 @@ Quadro IX
 
 (articolo 2247 bis, comma 8)
 
-=====================================================================
+RUOLO FORESTALE DEI PERITI DELL'ARMA DEI CARABINIERI1
 
-| RUOLO FORESTALE DEI PERITI DELL'ARMA DEI CARABINIERI¹ |
-
-=====================================================================
+\+==================+==========================+=====================+
 
 | | | Anni di anzianita' |
 
@@ -912,41 +220,35 @@ Quadro IX
 
 \+------------------+--------------------------+---------------------+
 
-|Perito Superiore | | |
+| Perito Superiore | | |
 
-|Scelto | - | - |
-
-\+------------------+--------------------------+---------------------+
-
-|Perito Superiore | Selezione per titoli | 15(a) |
+| Scelto | - | - |
 
 \+------------------+--------------------------+---------------------+
 
-| | Scelta per esami(b) | - |
-
-|Perito Capo |--------------------------+---------------------+
-
-| | Scelta(c) | 8 |
+| Perito Superiore | Scelta(a) | 8 |
 
 \+------------------+--------------------------+---------------------+
 
-|Perito | Anzianita' | 7 |
+| Perito Capo | Scelta(b) | 8 |
 
 \+------------------+--------------------------+---------------------+
 
-|Vice Perito | Anzianita' | 2 |
+| Perito | Anzianita' | 7 |
 
 \+------------------+--------------------------+---------------------+
 
-(a) art. 12, comma 5, del D.Lgs. 30.05.2003, n. 193
+| Vice Perito | Anzianita' | 2 |
 
-(b) fino al 50% delle promozioni disponibili della consistenza
+\+------------------+--------------------------+---------------------+
 
-organica iniziale di 68 unita', al 31 dicembre dell'anno precedente (c) almeno per il 50% delle promozioni disponibili della consistenza organica iniziale di 68 unita', al 31 dicembre dell'anno precedente
+(a) secondo le modalita' previste dall'articolo 2247-undecies.
 
-\-----------------------------
+(b) secondo le modalita' previste dall'articolo 2247-duodecies.
 
-¹ In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della
+\---------------
+
+1 In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della
 
 dotazione organica il presente ruolo e' da ritenersi soppresso
 
@@ -956,7 +258,7 @@ Quadro X
 
 (articolo 2247 bis, comma 9)
 
-RUOLO FORESTALE DEI REVISORI DELL'ARMA DEI CARABINIERI¹
+RUOLO FORESTALE DEI REVISORI DELL'ARMA DEI CARABINIERI1
 
 \+================+============================+=====================+
 
@@ -974,21 +276,21 @@ RUOLO FORESTALE DEI REVISORI DELL'ARMA DEI CARABINIERI¹
 
 \+----------------+----------------------------+---------------------+
 
-|Revisore Capo | - | - |
+| Revisore Capo | - | - |
 
 \+----------------+----------------------------+---------------------+
 
-|Revisore | Scelta | 7 |
+| Revisore | Anzianita' | 5 |
 
 \+----------------+----------------------------+---------------------+
 
-|Vice Revisore | Anzianita' | 7 |
+| Vice Revisore | Anzianita' | 5 |
 
 \+----------------+----------------------------+---------------------+
 
-\-----------------------------
+\-------------
 
-¹ In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della
+1 In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della
 
 dotazione organica il presente ruolo e' da ritenersi soppresso
 
@@ -998,7 +300,7 @@ Quadro XI
 
 (articolo 2247 bis, comma 10)
 
-RUOLO FORESTALE DEGLI OPERATORI E COLLABORATORI DELL'ARMA DEI CARABINIERI¹
+RUOLO FORESTALE DEGLI OPERATORI E COLLABORATORI DELL'ARMA DEI CARABINIERI1
 
 \+=======================+========================+==================+
 
@@ -1012,26 +314,28 @@ RUOLO FORESTALE DEGLI OPERATORI E COLLABORATORI DELL'ARMA DEI CARABINIERI¹
 
 \+=======================+========================+==================+
 
-|1 | 2 | 3 |
+| 1 | 2 | 3 |
 
 \+-----------------------+------------------------+------------------+
 
-|Collaboratore Capo | - | - |
+| Collaboratore Capo | - | - |
 
 \+-----------------------+------------------------+------------------+
 
-|Collaboratore | Anzianita' | 5 |
+| Collaboratore | Anzianita' | 4 |
 
 \+-----------------------+------------------------+------------------+
 
-|Operatore Scelto | Anzianita' | 5 |
+| Operatore Scelto | Anzianita' | 5 |
 
 \+-----------------------+------------------------+------------------+
 
-|Operatore | Anzianita' | 5 |
+| Operatore | Anzianita' | 5(a) |
 
 \+-----------------------+------------------------+------------------+
 
-\-----------------------------
+(a): da computare quali anni di effettivo servizio, comprensivi del periodo di frequenza del corso.
 
-¹ In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della dotazione organica il presente ruolo e' da ritenersi soppresso
+\-------------------
+
+1 In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della dotazione organica il presente ruolo e' da ritenersi soppresso

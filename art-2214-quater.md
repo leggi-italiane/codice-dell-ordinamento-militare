@@ -1,4 +1,4 @@
-## Art. 2214-quater. · Transito del personale appartenente al Corpo forestale dello Stato nell'Arma dei carabinieri.
+## Art. 2214-quater. · Transito del personale appartenente al Corpo forestale dello Stato nell'Arma dei carabinieri
 
 1. Il transito del personale del Corpo forestale dello Stato nell'Arma dei carabinieri avviene secondo la corrispondenza con i gradi militari ai sensi degli articoli 632, 2212-octies e 2212-nonies, con l'anzianita' nella qualifica posseduta e mantenendo l'ordine di ruolo acquisito nel ruolo di provenienza. La qualifica di luogotenente attribuita ai marescialli aiutanti sostituti ufficiali di pubblica sicurezza corrisponde alla denominazione di scelto attribuita agli ispettori superiori.
 
@@ -24,19 +24,25 @@
 
 12. Al personale dei ruoli forestali iniziale degli ufficiali, degli ispettori, dei sovrintendenti e degli appuntati e carabinieri dell'Arma dei carabinieri sono attribuite le qualifiche di polizia giudiziaria e pubblica sicurezza previste per i corrispondenti ruoli e gradi dagli articoli 178 e 179.
 
-13. Al personale dei ruoli forestali dei periti e dei revisori dell'Arma dei carabinieri sono attribuite le qualifiche di ufficiale di polizia giudiziaria e agente di pubblica sicurezza, limitatamente all'esercizio delle funzioni attribuite.
+13. A decorrere dal 1° gennaio 2017, Al personale dei ruoli forestali dei periti e dei revisori dell'Arma dei carabinieri sono attribuite le qualifiche di ufficiale di polizia giudiziaria e agente di pubblica sicurezza ....
 
-14. Al personale dei ruoli forestali degli operatori e collaboratori dell'Arma dei carabinieri sono attribuite le qualifiche di agente di polizia giudiziaria e agente di pubblica sicurezza, limitatamente all' esercizio delle funzioni attribuite.
+14. A decorrere dal 1° gennaio 2017, Al personale dei ruoli forestali degli operatori e collaboratori dell'Arma dei carabinieri sono attribuite le qualifiche di agente di polizia giudiziaria e agente di pubblica sicurezza ....
 
-15. Il personale dei ruoli forestali dei sovrintendenti e degli appuntati e carabinieri in possesso di un'anzianita' di servizio non inferiore a sette anni puo' accedere al ruolo forestale degli ispettori, in misura non inferiore al sessanta per cento dei posti disponibili, mediante concorso interno per titoli ed esami, secondo modalita' stabilite annualmente con decreto del Ministro della difesa, e previo superamento di un corso di formazione specialistica di durata non inferiore a sei mesi.
+15. Al fine di soddisfare le esigenze in materia di sicurezza e tutela ambientale, forestale e agroalimentare, garantendo l'armonico sviluppo dei ruoli forestali dell'Arma dei carabinieri, le riserve di posti di cui agli articoli 683, comma 7, lettera b), e 692 comma 7-bis, sono ripartite tra il personale in possesso della specializzazione ed il personale dei corrispondenti ruoli forestali dell'Arma dei carabinieri dei sovrintendenti, revisori, appuntati e carabinieri e operatori e collaboratori fino al loro completo esaurimento.
 
-16. Il personale del ruolo forestale degli appuntati e carabinieri con almeno quattro anni di servizio effettivo puo' accedere al ruolo forestale dei sovrintendenti, nel limite del quaranta per cento dei posti disponibili, mediante concorso interno per titoli ed esami, secondo modalita' stabilite annualmente con decreto del Ministro della difesa, e previo superamento di un corso di formazione specialistica di durata non inferiore a tre mesi.
+16. La ripartizione dei posti di cui al comma precedente e' stabilita in misura proporzionale, nei relativi bandi, tenuto conto delle rispettive consistenze effettive registrate al 1° gennaio.
 
-17. Gli appuntati scelti del ruolo forestale degli appuntati e carabinieri possono accedere al ruolo forestale dei sovrintendenti, nel limite del sessanta per cento dei posti disponibili, mediante concorso interno per titoli, secondo modalita' stabilite annualmente con decreto del Ministro della difesa, e previo superamento di un corso di formazione specialistica di durata non inferiore a tre mesi.
+17. Per il personale dei ruoli forestali, i requisiti richiesti per la partecipazione ai concorsi di cui al comma 16 sono i medesimi previsti per i corrispondenti ruoli dell'Arma dei carabinieri, ad eccezione di quello di cui all'articolo 692, comma 6 lettera e-bis).
 
-18. Il personale dei ruoli forestali dei revisori e degli operatori e collaboratori in possesso di un'anzianita' di servizio non inferiore a sette anni puo' accedere al ruolo forestale dei periti, in misura non inferiore al sessanta per cento dei posti disponibili, mediante concorso per titoli ed esami, secondo modalita' stabilite annualmente con decreto del Ministro della difesa e previo superamento di un corso tecnico-professionale di durata non inferiore a sei mesi. Un terzo dei posti e' riservato al personale del ruolo forestale dei revisori, anche se privo del titolo di studio previsto.
+18. Il personale dei ruoli forestali vincitore di concorso nei bandi di cui al comma 16 e' immesso al relativo corso dei corrispondenti ruoli dell'Arma dei carabinieri, al termine del quale:
 
-19. Il personale del ruolo forestale degli operatori e collaboratori dei carabinieri con almeno quattro anni di effettivo servizio puo' accedere al ruolo forestale dei revisori, in misura non inferiore al settantacinque per cento dei posti disponibili, mediante concorso interno per titoli ed esami, secondo modalita' stabilite annualmente con decreto del Ministro della difesa, e previo superamento di un corso tecnico-professionale di durata non inferiore a tre mesi. Il trenta per cento dei posti e' riservato ai collaboratori capo.
+a) viene nominato, secondo le modalita' di cui al titolo III, nei rispettivi superiori ruoli forestali con distinta graduatoria di fine corso;
+
+b) avviato ad un corso integrativo specialistico, le cui modalita' di svolgimento e i relativi programmi sono stabiliti con determinazione del Comandante generale;
+
+c) non viene impiegato ai sensi dell'articolo 979.
+
+19. Il personale dei ruoli forestali dei revisori e degli operatori e collaboratori, attese le mansioni svolte, partecipa ai corsi di cui al comma precedente anche con diversi programmi fissati con determinazione del Comandante generale.
 
 20. Il personale del Corpo forestale dello Stato transitato nell'Arma dei carabinieri:
 
@@ -50,4 +56,4 @@ b) all'atto del transito, compatibilmente con il nuovo assetto organizzativo, vi
 
 23. Nelle more del rinnovo degli organi della rappresentanza militare ai sensi dell'articolo 2257, i delegati del consiglio intermedio eletti ai sensi del comma 22 eleggono un rappresentante, il quale partecipa, con diritto di voto, alle riunioni della sezione Carabinieri del consiglio centrale di rappresentanza e alle commissioni interforze di tutte le categorie. Risulta eletto il delegato che ha ottenuto il maggior numero di preferenze dei votanti, il quale e' chiamato a rappresentare unitariamente le categorie del ruolo forestale.
 
-24. Al personale dei ruoli forestali degli ispettori, dei sovrintendenti e degli appuntati e carabinieri e' consentito il transito nei corrispondenti ruoli forestali dei periti, dei revisori e degli operatori e collaboratori dell'Arma dei carabinieri per anzianita', in misura non superiore al dieci per cento delle consistenze organiche del ruolo di destinazione, secondo modalita' stabilite con decreto del Ministro della difesa.
+24. Al personale dei ruoli forestali degli ispettori, dei sovrintendenti e degli appuntati e carabinieri e' consentito il transito nei corrispondenti ruoli forestali dei periti, dei revisori e degli operatori e collaboratori dell'Arma dei carabinieri per anzianita', in misura non superiore al dieci per cento delle consistenze effettive del corrispondente ruolo di destinazione al 1° gennaio dell'anno di riferimento, secondo modalita' stabilite con decreto del Ministro della difesa.
