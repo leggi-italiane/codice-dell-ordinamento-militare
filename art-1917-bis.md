@@ -1,0 +1,3 @@
+## Art. 1917-bis. · (Trattamento previdenziale a seguito del passaggio tra ruoli).
+
+1. A far data dall'entrata in vigore dei decreti legislativi 29 maggio 2017, nn. 94 e 95, il personale militare iscritto ai fondi di cui all'articolo 1913 che transita tra ruoli e' iscritto al nuovo fondo di previdenza con decorrenza dalla data di iscrizione al fondo di provenienza. L'intero importo dei contributi versati e' trasferito al pertinente fondo di destinazione. A tal fine, il diritto alla liquidazione dell'indennita' supplementare e' riconosciuto computando il numero di anni complessivi di servizio prestato nei diversi ruoli
