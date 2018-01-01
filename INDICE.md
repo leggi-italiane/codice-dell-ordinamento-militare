@@ -2043,7 +2043,6 @@
 - [Art. 1800. · Stipendio parametrale](art-1800.md)
 - [CAPO II TRATTAMENTO ECONOMICO STIPENDIALE AGGIUNTIVO](altro/chp_CCCLXVIII.md)
 - [Art. 1801. · Scatti per invalidita' di servizio](art-1801.md)
-- [Art. 1802. · Omogeneizzazione stipendiale](art-1802.md)
 - [Art. 1803. · Incentivi agli ufficiali piloti in servizio permanente effettivo](art-1803.md)
 - [Art. 1804. · Incentivi al personale addetto al controllo del traffico aereo](art-1804.md)
 - [CAPO III TRATTAMENTO ECONOMICO ACCESSORIO](altro/chp_CCCLXIX.md)
