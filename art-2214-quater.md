@@ -6,7 +6,7 @@
 
 3. Al personale del Corpo forestale dello Stato transitato nell'Arma dei carabinieri si applicano i limiti d'eta' per la cessazione dal servizio previsti, alla data di entrata in vigore del presente decreto, per i corrispondenti ruoli e qualifiche del Corpo forestale dello Stato dagli articoli 4 del decreto del Presidente della Repubblica 29 dicembre 1973, n. 1092, e 2 del decreto legislativo 30 aprile 1997, n. 165.
 
-4. Al personale del Corpo forestale dello Stato transitato nell'Arma dei carabinieri non si applicano le disposizioni in materia di ausiliaria di cui all'articolo 886 e al Titolo V, Capo VII, Sezione III.
+4. Al personale del Corpo forestale dello Stato transitato nell'Arma dei carabinieri si applicano le disposizioni in materia di ausiliaria di cui all'articolo 886 e al Titolo V, Capo VII, Sezione III. In deroga all'articolo 992, il predetto personale permane in ausiliaria per un periodo non superiore a 5 anni e comunque non oltre i 65 anni di eta'.
 
 5. Il personale appartenente al ruolo direttivo dei funzionari e al ruolo dei dirigenti del Corpo forestale dello Stato transita nel ruolo forestale iniziale degli ufficiali dell'Arma dei carabinieri di cui all'articolo 2212-bis, comma 1. Per il transito dalla qualifica di vice questore aggiunto forestale al grado di tenente colonnello e' necessario aver maturato un periodo di permanenza effettiva nella qualifica di almeno due anni.
 
@@ -24,9 +24,9 @@
 
 12. Al personale dei ruoli forestali iniziale degli ufficiali, degli ispettori, dei sovrintendenti e degli appuntati e carabinieri dell'Arma dei carabinieri sono attribuite le qualifiche di polizia giudiziaria e pubblica sicurezza previste per i corrispondenti ruoli e gradi dagli articoli 178 e 179.
 
-13. A decorrere dal 1° gennaio 2017, Al personale dei ruoli forestali dei periti e dei revisori dell'Arma dei carabinieri sono attribuite le qualifiche di ufficiale di polizia giudiziaria e agente di pubblica sicurezza ....
+13. A decorrere dal 1° gennaio 2017, al personale dei ruoli forestali dei periti e dei revisori dell'Arma dei carabinieri sono attribuite le qualifiche di ufficiale di polizia giudiziaria e agente di pubblica sicurezza.
 
-14. A decorrere dal 1° gennaio 2017, Al personale dei ruoli forestali degli operatori e collaboratori dell'Arma dei carabinieri sono attribuite le qualifiche di agente di polizia giudiziaria e agente di pubblica sicurezza ....
+14. A decorrere dal 1° gennaio 2017, al personale dei ruoli forestali degli operatori e collaboratori dell'Arma dei carabinieri sono attribuite le qualifiche di agente di polizia giudiziaria e agente di pubblica sicurezza.
 
 15. Al fine di soddisfare le esigenze in materia di sicurezza e tutela ambientale, forestale e agroalimentare, garantendo l'armonico sviluppo dei ruoli forestali dell'Arma dei carabinieri, le riserve di posti di cui agli articoli 683, comma 7, lettera b), e 692 comma 7-bis, sono ripartite tra il personale in possesso della specializzazione ed il personale dei corrispondenti ruoli forestali dell'Arma dei carabinieri dei sovrintendenti, revisori, appuntati e carabinieri e operatori e collaboratori fino al loro completo esaurimento.
 

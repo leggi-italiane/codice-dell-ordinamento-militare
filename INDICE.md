@@ -2637,7 +2637,7 @@
 - [Art. 2246. · Ufficiali del ruolo speciale provenienti dai ruoli a esaurimento dell'Arma dei carabinieri](art-2246.md)
 - [Art. 2247. · Ufficiali del ruolo speciale dell'Arma dei carabinieri provenienti dalla Polizia di Stato](art-2247.md)
 - [art. 2247-bis](art-2247-bis.md)
-- [Art. 2247-ter. · (Elementi di giudizio per l'avanzamento del personale dei ruoli forestali dell'Arma dei carabinieri).](art-2247-ter.md)
+- [Art. 2247-ter. · (Elementi di giudizio per l'avanzamento del personale dei ruoli forestali dell'Arma dei carabinieri)](art-2247-ter.md)
 - [art. 2247-quater](art-2247-quater.md)
 - [art. 2247-quinquies](art-2247-quinquies.md)
 - [Art. 2247-sexies. · (Regime transitorio dell'avanzamento degli ufficiali del ruolo forestale dell'Arma dei carabinieri).](art-2247-sexies.md)

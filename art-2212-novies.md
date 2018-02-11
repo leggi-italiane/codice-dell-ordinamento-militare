@@ -13,3 +13,5 @@ b) operatore scelto: carabiniere scelto;
 c) collaboratore: appuntato;
 
 d) collaboratore capo: appuntato scelto.
+
+1-bis. A decorrere dal 1° gennaio 2018, i gradi dei ruoli forestali degli operatori e collaboratori dell'Arma dei carabinieri assumono la denominazione di quelli previsti per il ruolo degli appuntati e carabinieri, secondo la corrispondenza di cui al comma 1;
