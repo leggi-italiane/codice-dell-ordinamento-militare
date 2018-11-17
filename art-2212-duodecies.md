@@ -1,4 +1,4 @@
-## Art. 2212-duodecies. · (Rideterminazione delle anzianita' degli ufficiali del ruolo speciale dell'Arma dei carabinieri).
+## Art. 2212-duodecies. · (Rideterminazione delle anzianita' degli ufficiali del ruolo speciale dell'Arma dei carabinieri)
 
 1. Gli ufficiali appartenenti al ruolo speciale dell'Arma dei carabinieri in servizio permanente permangono nel ruolo speciale a esaurimento secondo l'ordine di ruolo pregresso, conservando l'anzianita' relativa posseduta.
 
@@ -14,4 +14,4 @@ c) le anzianita' di grado attribuite all'esito dei pregressi giudizi di avanzame
 
 4. Agli ufficiali di cui al comma 1, gia' transitati nel ruolo speciale dal ruolo normale dell'Arma dei carabinieri, non si applicano le rideterminazioni di cui al comma 2, fatto salvo quanto previsto al comma 4 dell'articolo 2214-quinquies.
 
-5. Agli ufficiali di cui al comma 1, gia' transitati nel ruolo speciale dell'Arma dei carabinieri dal ruolo esaurimento degli ufficiali del disciolto Corpo degli Agenti di Custodia, non si applicano le rideterminazioni di cui al comma 2 e l'anzianita' di grado e' rideterminata con l'attribuzione di un aumento di anzianita' assoluta pari a due anni, un mese e ventiquattro giorni.
+5. Agli ufficiali di cui al comma 1, gia' transitati nel ruolo speciale dell'Arma dei carabinieri dal ruolo esaurimento degli ufficiali del disciolto Corpo degli Agenti di Custodia, non si applicano le rideterminazioni di cui al comma 2 e l'anzianita' di grado e' rideterminata con l'attribuzione di un aumento di anzianita' assoluta pari a due annie cinque mesi.

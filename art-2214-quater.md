@@ -28,6 +28,8 @@
 
 14. A decorrere dal 1° gennaio 2017, al personale dei ruoli forestali degli operatori e collaboratori dell'Arma dei carabinieri sono attribuite le qualifiche di agente di polizia giudiziaria e agente di pubblica sicurezza.
 
+14-bis. Le previsioni contenute negli articoli 664 e 664-bis, inerenti ai ruoli degli ispettori, dei sovrintendenti e degli appuntati e carabinieri, si applicano anche ai corrispondenti ruoli forestali dell'Arma dei carabinieri.
+
 15. Al fine di soddisfare le esigenze in materia di sicurezza e tutela ambientale, forestale e agroalimentare, garantendo l'armonico sviluppo dei ruoli forestali dell'Arma dei carabinieri, le riserve di posti di cui agli articoli 683, comma 7, lettera b), e 692 comma 7-bis, sono ripartite tra il personale in possesso della specializzazione ed il personale dei corrispondenti ruoli forestali dell'Arma dei carabinieri dei sovrintendenti, revisori, appuntati e carabinieri e operatori e collaboratori fino al loro completo esaurimento.
 
 16. La ripartizione dei posti di cui al comma precedente e' stabilita in misura proporzionale, nei relativi bandi, tenuto conto delle rispettive consistenze effettive registrate al 1° gennaio.
@@ -56,4 +58,12 @@ b) all'atto del transito, compatibilmente con il nuovo assetto organizzativo, vi
 
 23. Nelle more del rinnovo degli organi della rappresentanza militare ai sensi dell'articolo 2257, i delegati del consiglio intermedio eletti ai sensi del comma 22 eleggono un rappresentante, il quale partecipa, con diritto di voto, alle riunioni della sezione Carabinieri del consiglio centrale di rappresentanza e alle commissioni interforze di tutte le categorie. Risulta eletto il delegato che ha ottenuto il maggior numero di preferenze dei votanti, il quale e' chiamato a rappresentare unitariamente le categorie del ruolo forestale.
 
-24. Al personale dei ruoli forestali degli ispettori, dei sovrintendenti e degli appuntati e carabinieri e' consentito il transito nei corrispondenti ruoli forestali dei periti, dei revisori e degli operatori e collaboratori dell'Arma dei carabinieri per anzianita', in misura non superiore al dieci per cento delle consistenze effettive del corrispondente ruolo di destinazione al 1° gennaio dell'anno di riferimento, secondo modalita' stabilite con decreto del Ministro della difesa.
+24. Per l'anno 2019, il personale dei ruoli forestali dei periti, dei revisori e degli operatori e collaboratori dell'Arma dei carabinieri puo' transitare nei corrispondenti ruoli forestali degli ispettori, dei sovrintendenti e degli appuntati e carabinieri, a domanda e secondo le modalita' stabilite con decreto del Ministro della difesa.
+
+24-bis. Il personale transitato ai sensi del comma 24:
+
+a) e' iscritto nel rispettivo ruolo di destinazione al giorno successivo dell'ultimo dei parigrado gia' presente in ruolo e avente il medesimo anno di decorrenza nel grado, secondo l'ordine di ruolo di provenienza, mantenendo l'anzianita' relativa pregressa;
+
+b) frequenta un apposito corso secondo modalita' stabilite con determinazione del Comandante Generale, il cui mancato superamento comporta la restituzione al ruolo di provenienza;
+
+c) al termine del corso e' assegnato secondo i vigenti profili di impiego del ruolo di destinazione.

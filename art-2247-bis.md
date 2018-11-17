@@ -24,7 +24,7 @@ b) la Commissione ordinaria d'avanzamento dell'Arma dei carabinieri di cui all'a
 
 8. Le progressioni di carriera dei periti transitati nel ruolo forestale dei periti dell'Arma dei carabinieri sono stabilite nella tabella 4, quadro IX, allegata al presente codice.
 
-8-bis. La qualifica di primo perito superiore e' attribuita, previa verifica del possesso dei requisiti da parte dalla commissione di cui all'articolo 1047, ai periti superiori scelti che:
+8-bis. La qualifica di carica speciale e' attribuita, previa verifica del possesso dei requisiti da parte dalla commissione di cui all'articolo 1047, ai luogotenenti del ruolo forestale dei periti dell'Arma dei carabinieri che:
 
 a) hanno maturato 4 anni di anzianita' di grado;
 
@@ -38,7 +38,7 @@ d) nell'ultimo biennio non abbiano riportato alcuna sanzione disciplinare piu' g
 
 9. Le progressioni di carriera dei revisori transitati nel ruolo forestale dei revisori dell'Arma dei carabinieri sono stabilite nella tabella 4, quadro X, allegata al presente codice.
 
-9-bis. La qualifica di qualifica speciale e' attribuita, previa verifica del possesso dei requisiti da parte dalla commissione di cui all'articolo 1047, ai revisori capo che:
+9-bis. La qualifica di qualifica speciale e' attribuita, previa verifica del possesso dei requisiti da parte dalla commissione di cui all'articolo 1047, ai brigadieri capo del ruolo forestale dei revisori dell'Arma dei carabinieri che:
 
 a) hanno maturato 8 anni di anzianita' di grado;
 
@@ -46,13 +46,13 @@ b) non si trovano nelle condizioni di cui all'articolo 1051;
 
 c) nel triennio precedente hanno ottenuto, in sede di valutazione caratteristica, la qualifica di almeno "superiore alla media" o giudizio equivalente;
 
-d) nell'ultimo biennio non abbiano riportato alcuna sanzione disciplinare piu' grave del "rimprovero"
+d) nell'ultimo biennio non abbiano riportato alcuna sanzione disciplinare piu' grave del "rimprovero".
 
 9-ter. La qualifica e' conferita dal giorno successivo a quello del compimento del periodo minimo di anzianita' di grado di permanenza previsto al precedente comma.
 
 10. Le progressioni di carriera degli operatori e collaboratori transitati nel ruolo forestale degli operatori e collaboratori dell'Arma dei carabinieri sono stabilite nella tabella 4, quadro XI, allegata al presente codice.
 
-10-bis. La qualifica di qualifica speciale e' attribuita, previa verifica del possesso dei requisiti da parte dalla commissione di cui all'articolo 1047, ai collaboratori capo che:
+10-bis. La qualifica di qualifica speciale e' attribuita, previa verifica del possesso dei requisiti da parte dalla commissione di cui all'articolo 1047, agli appuntati scelti del ruolo forestale degli operatori e collaboratori dell'Arma dei carabinieri che:
 
 a) hanno maturato 8 anni di anzianita' di grado;
 
@@ -84,6 +84,6 @@ h) un appuntato scelto del ruolo degli appuntati e carabinieri dell'Arma dei car
 
 i) un appuntato scelto del ruolo forestale degli appuntati e carabinieri dell'Arma dei carabinieri, se si tratta di valutazione di personale del ruolo forestale degli appuntati e carabinieri dell'Arma dei carabinieri;
 
-l) un perito superiore o un revisore capo o un collaboratore capo dei ruoli forestali dell'Arma dei carabinieri se si tratta di valutazione di personale, rispettivamente, dei ruoli forestali dei periti, dei revisori o degli operatori e collaboratori dell'Arma dei carabinieri.
+l) un luogotenente o un brigadiere capo o un appuntato scelto dei ruoli forestali dei periti, dei revisori o degli operatori e collaboratori dell'Arma dei carabinieri se si tratta di valutazione di personale dei rispettivi ruoli.
 
 12. Per l'avanzamento del personale del Corpo forestale dello Stato transitato nei ruoli forestali dell'Arma dei carabinieri si applicano, se non diversamente stabilito, le disposizioni di cui al libro quarto, titolo VII, riferite a corrispondenti ruoli e categorie.

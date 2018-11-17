@@ -4,10 +4,10 @@
 
 2. Nell'ambito di direttive di massima ha autonomia operativa e responsabilita' diretta connesse sia con la predisposizione e attuazione delle attivita' che con l'elaborazione degli atti relativi ai compiti affidatigli.
 
-3. Puo' essere preposto ad unita' operative coordinando l'attivita' di piu' persone con piena responsabilita' per l'attivita' svolta e per i risultati conseguiti. Puo' inoltre svolgere, in relazione alla professionalita' posseduta, compiti di formazione e istruzione del personale.
+3. Nell'esercizio delle funzioni proprie del ruolo di appartenenza, puo' coordinare, con piena responsabilita', l'attivita' di piu' persone operanti in strutture organizzative che svolgono compiti riconducibili alla medesima area tecnica di riferimento. Puo' inoltre sostituire il superiore gerarchico appartenente allo stesso ruolo, in caso di impedimento o assenza.
 
-4. Ai periti superiori, oltre ai compiti sopra specificati, sono attribuite funzioni richiedenti una qualificata preparazione professionale nel settore al quale sono adibiti, con conoscenze di elevato contenuto specialistico. Collaborano con i superiori gerarchici in studi, esperimenti e altre attivita' richiedenti qualificata preparazione professionale.
+4. Ai marescialli maggiori del ruolo forestale dei periti, oltre ai compiti sopra specificati, sono attribuite funzioni richiedenti una qualificata preparazione professionale nel settore al quale sono adibiti, con conoscenze di elevato contenuto specialistico. Collaborano con i superiori gerarchici in studi, esperimenti e altre attivita' richiedenti qualificata preparazione professionale.
 
-5. Nell'ambito del ruolo forestale dei periti, il personale appartenente ai gradi di vice perito, perito e perito capo in caso di impedimento o di assenza puo' sostituire il superiore gerarchica.
+5. Il personale del ruolo forestale dei periti puo' svolgere, in relazione alla professionalita' posseduta, compiti di formazione e istruzione del personale.
 
-5-bis. Ai periti superiori scelti dell'Arma dei carabinieri puo' essere attribuita la qualifica di primo perito superiore. I primi periti superiori hanno rango preminente sui pari grado; fra i primi periti superiori si tiene conto della data di conferimento della qualifica, anche nel caso di pari grado con diversa anzianita'.
+5-bis. Ai luogotenenti del ruolo forestale dei periti dell'Arma dei carabinieri puo' essere attribuita la qualifica di carica speciale. I luogotenenti con qualifica di carica speciale hanno rango preminente sui pari grado; fra i luogotenenti con qualifica di carica speciale si tiene conto della data di conferimento della qualifica, anche nel caso di pari grado con diversa anzianita'.

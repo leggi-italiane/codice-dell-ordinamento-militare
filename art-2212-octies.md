@@ -14,8 +14,10 @@ e) perito: maresciallo ordinario;
 
 f) perito capo: maresciallo capo;
 
-g) perito superiore: maresciallo aiutante sostituto ufficiale di pubblica sicurezza.
+g) perito superiore: maresciallo maggiore.
 
-2. La denominazione di perito superiore scelto corrisponde alla qualifica di luogotenente.
+g-bis) perito superiore scelto: luogotenente.
+
+2. La denominazione di primo perito superiore corrisponde al grado di luogotenente con qualifica di carica speciale.
 
 2-bis. A decorrere dal 1° gennaio 2018, i gradi dei ruoli forestali dei periti e dei revisori dell'Arma dei carabinieri assumono la denominazione di quelli previsti per i ruoli degli ispettori e dei sovrintendenti, secondo la corrispondenza di cui al comma 1;
