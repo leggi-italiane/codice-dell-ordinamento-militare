@@ -2526,6 +2526,7 @@
 - [Art. 2195. · (Contributi a favore di Associazioni combattentistiche).](art-2195.md)
 - [Art. 2195-bis. · Finanziamento dello sviluppo tecnologico nel settore aeronautico)](art-2195-bis.md)
 - [Art. 2195-ter. · (Sperimentazione di misure di flessibilita' gestionale della spesa).](art-2195-ter.md)
+- [Art. 2195-quater. · (Contabilita' speciale unica della Difesa).](art-2195-quater.md)
 - [SEZIONE IV PERSONALE MILITARE Parte I Reclutamento](altro/chp_CDXLIV.md)
 - [art. 2196](art-2196.md)
 - [art. 2196-bis](art-2196-bis.md)
