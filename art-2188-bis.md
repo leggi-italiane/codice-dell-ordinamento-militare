@@ -42,35 +42,35 @@ a) provvedimenti di soppressione:
 
 19) Comando Infrastrutture Sud, entro il 31 dicembre 2016;
 
-20) Centro documentale di Ancona, entro il 31 dicembre 2018;
+20) Centro documentale di Ancona, entro il 31 dicembre 2019;
 
-21) Centro documentale di Brescia, entro il 31 dicembre 2018;
+21) Centro documentale di Brescia, entro il 31 dicembre 2019;
 
-22) Centro documentale di Cagliari, entro il 31 dicembre 2018;
+22) Centro documentale di Cagliari, entro il 31 dicembre 2019;
 
-23) Centro documentale di Caserta, entro il 31 dicembre 2018;
+23) Centro documentale di Caserta, entro il 31 dicembre 2019;
 
-24) Centro documentale di Catania, entro il 31 dicembre 2018;
+24) Centro documentale di Catania, entro il 31 dicembre 2019;
 
-25) Centro documentale di Chieti, entro il 31 dicembre 2018;
+25) Centro documentale di Chieti, entro il 31 dicembre 2019;
 
-26) Centro documentale di Como, entro il 31 dicembre 2018;
+26) Centro documentale di Como, entro il 31 dicembre 2019;
 
-27) Centro documentale di Lecce, entro il 31 dicembre 2018;
+27) Centro documentale di Lecce, entro il 31 dicembre 2019;
 
-28) Centro documentale di Milano, entro il 31 dicembre 2018;
+28) Centro documentale di Milano, entro il 31 dicembre 2019;
 
-29) Centro documentale di Palermo, entro il 31 dicembre 2018;
+29) Centro documentale di Palermo, entro il 31 dicembre 2019;
 
-30) Centro documentale di Salerno, entro il 31 dicembre 2018;
+30) Centro documentale di Salerno, entro il 31 dicembre 2019;
 
-31) Centro documentale di Udine, entro il 31 dicembre 2018;
+31) Centro documentale di Udine, entro il 31 dicembre 2019;
 
-32) Centro documentale di Verona, entro il 31 dicembre 2018;
+32) Centro documentale di Verona, entro il 31 dicembre 2019;
 
-33) Centro documentale di Roma, entro il 31 dicembre 2018;
+33) Centro documentale di Roma, entro il 31 dicembre 2019;
 
-34) Comando militare esercito Molise, entro il 31 dicembre 2018;
+34) Comando militare esercito Molise, entro il 31 dicembre 2019;
 
 34-bis) Comando militare esercito Trentino Alto-Adige, entro il 31 maggio 2016;
 
@@ -102,7 +102,7 @@ b) provvedimenti di riconfigurazione:
 
 12) il Comando Militare Esercito Campania, entro il 31 dicembre 2014 e' riconfigurato in Comando Forze di Difesa Interregionale SUD in ragione della rideterminazione e razionalizzazione delle relative attribuzioni conseguenti alla soppressione del Centro documentale di Napoli;
 
-13) il Comando Divisione "Acqui", entro il 31 maggio 2016, e' riconfigurato in ragione della rideterminazione e razionalizzazione delle relative attribuzioni ...;
+13) il Comando Divisione "Acqui", entro il 31 maggio 2016, e' riconfigurato in ragione della rideterminazione e razionalizzazione delle relative attribuzioni;
 
 14) NUMERO SOPPRESSO DAL D.LGS. 26 APRILE 2016, N. 91;
 
@@ -112,7 +112,7 @@ b) provvedimenti di riconfigurazione:
 
 17) il Comando Regione Militare SUD, entro il 31 dicembre 2014, e' riconfigurato in Comando Militare Autonomo della Sicilia;
 
-18) il Comando Divisione "Tridentina", entro il : 31 maggio 2016, e' riconfigurato in ragione della rideterminazione e razionalizzazione delle relative attribuzioni funzionali al nuovo assetto ordinamentale dell'Area operativa dell'Esercito in sistema con la riorganizzazione del Comando Truppe Alpine, di cui al numero 29-ter) ;
+18) il Comando Divisione "Tridentina", entro il : 31 maggio 2016, e' riconfigurato in ragione della rideterminazione e razionalizzazione delle relative attribuzioni funzionali al nuovo assetto ordinamentale dell'Area operativa dell'Esercito in sistema con la riorganizzazione del Comando Truppe Alpine, di cui al numero 29-ter);
 
 19) il Centro Documentale di Torino entro il 31 dicembre 2014, e' riconfigurato in Centro Gestione Archivi in ragione della rideterminazione e razionalizzazione delle relative attribuzioni conseguenti alla soppressione dei Centri documentali dell'Esercito;
 
@@ -120,27 +120,29 @@ b) provvedimenti di riconfigurazione:
 
 21) il Comando Regione Militare NORD, entro il 31 maggio 2016, e' riconfigurato e ridenominato in ragione della rideterminazione delle relative attribuzioni;
 
-22) il Comando Forze Operative Terrestri, attualmente dislocato a Verona, entro il 31 dicembre 2018, e' riconfigurato nella sede di Roma in Comando forze operative terrestri e Comando operativo esercito;
+22) il Comando Forze Operative Terrestri, attualmente dislocato a Verona, entro il 31 dicembre 2019, e' riconfigurato nella sede di Roma in Comando forze operative terrestri e Comando operativo esercito;
 
-23) il Comando militare Esercito Abruzzo, entro il 31 dicembre 2018, e' riconfigurato e ridenominato in ragione della rideterminazione e razionalizzazione delle relative attribuzioni conseguenti alle soppressioni del Comando Militare Esercito Molise e del Centro Documentale di Chieti;
+23) il Comando militare Esercito Abruzzo, entro il 31 dicembre 2019, e' riconfigurato e ridenominato in ragione della rideterminazione e razionalizzazione delle relative attribuzioni conseguenti alle soppressioni del Comando Militare Esercito Molise e del Centro Documentale di Chieti;
 
-24) il Comando militare Esercito Friuli Venezia Giulia, entro il 31 dicembre 2018, e' riconfigurato in ragione della rideterminazione e razionalizzazione delle relative attribuzioni conseguenti alla soppressione del Centro Documentale di Udine;
+24) il Comando militare Esercito Friuli Venezia Giulia, entro il 31 dicembre 2019, e' riconfigurato in ragione della rideterminazione e razionalizzazione delle relative attribuzioni conseguenti alla soppressione del Centro Documentale di Udine;
 
-25) il Comando militare Esercito Lombardia con sede a Milano, entro il 31 dicembre 2018, e' riconfigurato in ragione della rideterminazione e razionalizzazione delle relative attribuzioni conseguenti alla soppressione del Centro Documentale di Milano;
+25) il Comando militare Esercito Lombardia con sede a Milano, entro il 31 dicembre 2019, e' riconfigurato in ragione della rideterminazione e razionalizzazione delle relative attribuzioni conseguenti alla soppressione del Centro Documentale di Milano;
 
-26) il Comando militare Esercito Marche, entro il 31 dicembre 2018, e' riconfigurato e ridenominato in ragione della rideterminazione e razionalizzazione delle relative attribuzioni conseguenti alla soppressione del Centro Documentale di Ancona;
+26) il Comando militare Esercito Marche, entro il 31 dicembre 2019, e' riconfigurato e ridenominato in ragione della rideterminazione e razionalizzazione delle relative attribuzioni conseguenti alla soppressione del Centro Documentale di Ancona;
 
-27) il Comando militare della Capitale, entro il 31 maggio 2016, e' riconfigurato in ragione dei compiti e funzioni da assolvere ed entro il 31 dicembre 2018 acquisisce le relative attribuzioni conseguenti alla soppressione del Centro Documentale di Roma;
+27) il Comando militare della Capitale, entro il 31 maggio 2016, e' riconfigurato in ragione dei compiti e funzioni da assolvere ed entro il 31 dicembre 2019 acquisisce le relative attribuzioni conseguenti alla soppressione del Centro Documentale di Roma;
 
-28) il Comando militare autonomo della Sardegna, entro il 31 maggio 2016, e' riconfigurato e ridenominato in ragione dei compiti/funzioni da assolvere ed entro il 31 dicembre 2018 acquisisce le funzioni del soppresso Centro Documentale di Cagliari;
+28) il Comando militare autonomo della Sardegna, entro il 31 maggio 2016, e' riconfigurato e ridenominato in ragione dei compiti/funzioni da assolvere ed entro il 31 dicembre 2019 acquisisce le funzioni del soppresso Centro Documentale di Cagliari;
 
-29) il Comando militare autonomo della Sicilia, entro il 31 maggio 2016, e' riconfigurato e ridenominato in ragione dei compiti/funzioni da assolvere ed entro il 31 dicembre 2018 acquisisce le funzioni del soppresso Centro Documentale di Palermo; 29-bis) il Comando forze di difesa interregionale Nord, entro il 31 maggio 2016, e' ridenominato e riconfigurato come struttura di comando a valenza interregionale e multifunzione, in ragione della rideterminazione e razionalizzazione delle attribuzioni e della riarticolazione delle relative componenti ordinative;
+29) il Comando militare autonomo della Sicilia, entro il 31 maggio 2016, e' riconfigurato e ridenominato in ragione dei compiti/funzioni da assolvere ed entro il 31 dicembre 2019 acquisisce le funzioni del soppresso Centro Documentale di Palermo;
+
+29-bis) il Comando forze di difesa interregionale Nord, entro il 31 maggio 2016, e' ridenominato e riconfigurato come struttura di comando a valenza interregionale e multifunzione, in ragione della rideterminazione e razionalizzazione delle attribuzioni e della riarticolazione delle relative componenti ordinative;
 
 29-ter) il Comando delle truppe alpine, entro il 31 maggio 2016, e' ridenominato e riconfigurato come struttura di comando a valenza interregionale e multifunzione, in ragione della rideterminazione e razionalizzazione delle attribuzioni e della riarticolazione delle relative componenti ordinative;
 
 29-quater) il Comando forze di difesa interregionale Sud, entro il 31 maggio 2016, e' ridenominato e riconfigurato come struttura di comando a valenza interregionale e multifunzione, in ragione della rideterminazione e razionalizzazione delle attribuzioni e della riarticolazione delle relative componenti ordinative anche conseguenti alla soppressione del 2° FOD;
 
-29-quinquies) il Comando supporti in Verona, entro il 31 dicembre 2018, e' riconfigurato in Comando delle forze operative terrestri di supporto, in ragione della rideterminazione e razionalizzazione delle relative attribuzioni;
+29-quinquies) il Comando supporti in Verona, entro il 31 dicembre 2019, e' riconfigurato in Comando delle forze operative terrestri di supporto, in ragione della rideterminazione e razionalizzazione delle relative attribuzioni;
 
 29-sexies) l'Istituto geografico militare, entro il 31 maggio 2016, e' riconfigurato in ragione della rideterminazione e razionalizzazione delle proprie attribuzioni nel settore territoriale.
 
