@@ -773,7 +773,7 @@
 - [Art. 656. · Posti destinati al personale appartenente al ruolo marescialli](art-0656.md)
 - [Art. 657. · Alimentazione straordinaria del ruolo speciale delle armi dell'Aeronautica militare](art-0657.md)
 - [Art. 658. · Alimentazione straordinaria dei ruoli speciali](art-0658.md)
-- [Art. 659. · Partecipazione degli ufficiali ausiliari ai concorsi per ufficiali dei ruoli speciali](art-0659.md)
+- [Art. 659.](art-0659.md)
 - [Art. 660. · Immissioni in ruolo](art-0660.md)
 - [Art. 661. · Ripartizione in specialita' degli ufficiali della Marina militare e dell'Aeronautica militare](art-0661.md)
 - [SEZIONE III UFFICIALI DELL'ARMA DEI CARABINIERI](altro/chp_CXV.md)
