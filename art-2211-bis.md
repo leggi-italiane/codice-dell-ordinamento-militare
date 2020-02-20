@@ -1,6 +1,8 @@
-## Art. 2211-bis. · (Disposizioni transitorie sulle consistenze organiche dei ruoli degli ufficiali dell'Arma dei carabinieri).
+## Art. 2211-bis. · Disposizioni transitorie sulle consistenze organiche dei ruoli degli ufficiali dell'Arma dei carabinieri).
 
-1. Fino al 31 dicembre 2021 le consistenze organiche dei ruoli degli ufficiali dell'Arma dei carabinieri sono stabilite dalla tabella 4, quadro I (specchio A), quadro II (specchio A), quadro III (specchio A).
+1. Fino al 31 dicembre le consistenze organiche dei ruoli degli ufficiali dell'Arma dei carabinieri sono stabilite dalla tabella 4, quadro I (specchio A), quadro II (specchio A), quadro III (specchio A).
+
+1-bis. A decorrere dal 1° gennaio 2021 e fino al 31 dicembre 2021, le consistenze organiche dei ruoli degli ufficiali dell'Arma dei carabinieri sono stabilite dalla tabella 4, quadro I (specchio A-bis), quadro II (specchio A), quadro III (specchio A).
 
 2. A decorrere dal 1° gennaio 2022 e fino al 31 dicembre 2026, le consistenze organiche dei ruoli degli ufficiali dell'Arma dei carabinieri sono stabilite dalla tabella 4, quadro I (specchio B), quadro II (specchio A), quadro III (specchio B).
 

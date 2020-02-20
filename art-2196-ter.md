@@ -14,7 +14,7 @@ c) qualifica finale non inferiore a «eccellente» nell'ultimo quinquennio.
 
 a) avere almeno cinque anni di servizio e non aver superato il quarantacinquesimo anno di eta';
 
-b) possesso di laurea triennale a indirizzo giuridico definita con determinazione del Comandante generale dell'Arma dei carabinieri;
+b) possesso di laurea triennale ... definita con determinazione del Comandante generale dell'Arma dei carabinieri;
 
 c) qualifica finale non inferiore a «eccellente» nell'ultimo biennio.
 

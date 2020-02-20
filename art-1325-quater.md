@@ -1,14 +1,14 @@
-## Art. 1325-quater. · (Attribuzione della qualifica speciale agli appuntati scelti dell'Arma dei carabinieri).
+## Art. 1325-quater. · (Attribuzione della qualifica speciale agli appuntati scelti dell'Arma dei carabinieri)
 
 1. La qualifica di qualifica speciale e' attribuita, previa verifica del possesso dei requisiti da parte dalla commissione di cui all'articolo 1047, agli appuntati scelti che:
 
-a) hanno maturato 8 anni di anzianita' di grado;
+a) hanno maturato 5 anni di anzianita' di grado;
 
 b) non si trovano nelle condizioni di cui all'articolo 1051;
 
 c) nel triennio precedente hanno ottenuto, in sede di valutazione caratteristica, la qualifica di almeno "superiore alla media" o giudizio equivalente;
 
-d) nell'ultimo biennio non abbiano riportato alcuna sanzione disciplinare piu' grave del "rimprovero".
+d) nell'ultimo biennio non abbiano riportato alcuna sanzione disciplinare piu' grave del "rimprovero";
 
 2. La qualifica e' conferita dal giorno successivo a quello del compimento del periodo minimo di anzianita' di grado di permanenza previsto al comma 1.
 

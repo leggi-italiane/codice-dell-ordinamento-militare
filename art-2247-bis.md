@@ -4,13 +4,9 @@
 
 2. Fino all'anno 2037 compreso, per esprimere i giudizi sull'avanzamento degli ufficiali del ruolo forestale iniziale e del ruolo forestale dell'Arma dei carabinieri:
 
-a) la Commissione superiore d'avanzamento dell'Arma dei carabinieri di cui all'articolo 1040, e' integrata dal generale di divisione del ruolo forestale iniziale dell'Arma dei carabinieri e, con funzioni di segretario senza diritto di voto, dal generale di brigata piu' anziano del medesimo ruolo;
+a) la Commissione superiore d'avanzamento dell'Arma dei carabinieri di cui all'articolo 1040, e' integrata dal generale di divisione del ruolo forestale iniziale dell'Arma dei carabinieri ...;
 
-b) la Commissione ordinaria d'avanzamento dell'Arma dei carabinieri di cui all'articolo 1045, e' integrata da:
-
-1) un generale di brigata del ruolo forestale iniziale dell'Arma dei carabinieri;
-
-2) un colonnello del ruolo forestale iniziale dell'Arma dei carabinieri.
+b) la Commissione ordinaria d'avanzamento dell'Arma dei carabinieri di cui all'articolo 1045, e' integrata da un generale di brigata del ruolo forestale iniziale dell'Arma dei carabinieri.
 
 3. Per i gradi degli ufficiali del ruolo forestale iniziale nei quali le promozioni a scelta si effettuano a vacanza, il Ministro della difesa, per gli anni in cui non sono previste promozioni, approva egualmente la graduatoria, ma il Direttore generale della Direzione generale per il personale militare forma il quadro di avanzamento solo se nel corso dell'anno si verificano una o piu' vacanze nei gradi rispettivamente superiori.
 
@@ -32,7 +28,7 @@ b) non si trovano nelle condizioni di cui all'articolo 1051;
 
 c) nel triennio precedente hanno ottenuto, in sede di valutazione caratteristica, la qualifica di almeno «eccellente» o giudizio equivalente;
 
-d) nell'ultimo biennio non abbiano riportato alcuna sanzione disciplinare piu' grave del "rimprovero".
+d) nell'ultimo biennio non abbiano riportato alcuna sanzione disciplinare piu' grave del "rimprovero";
 
 8-ter. La qualifica e' conferita dal giorno successivo a quello del compimento del periodo minimo di anzianita' di grado di permanenza previsto al precedente comma.
 
@@ -40,13 +36,13 @@ d) nell'ultimo biennio non abbiano riportato alcuna sanzione disciplinare piu' g
 
 9-bis. La qualifica di qualifica speciale e' attribuita, previa verifica del possesso dei requisiti da parte dalla commissione di cui all'articolo 1047, ai brigadieri capo del ruolo forestale dei revisori dell'Arma dei carabinieri che:
 
-a) hanno maturato 8 anni di anzianita' di grado;
+a) hanno maturato 6 anni di anzianita' di grado;
 
 b) non si trovano nelle condizioni di cui all'articolo 1051;
 
 c) nel triennio precedente hanno ottenuto, in sede di valutazione caratteristica, la qualifica di almeno "superiore alla media" o giudizio equivalente;
 
-d) nell'ultimo biennio non abbiano riportato alcuna sanzione disciplinare piu' grave del "rimprovero".
+d) nell'ultimo biennio non abbiano riportato alcuna sanzione disciplinare piu' grave del "rimprovero";
 
 9-ter. La qualifica e' conferita dal giorno successivo a quello del compimento del periodo minimo di anzianita' di grado di permanenza previsto al precedente comma.
 
@@ -54,13 +50,13 @@ d) nell'ultimo biennio non abbiano riportato alcuna sanzione disciplinare piu' g
 
 10-bis. La qualifica di qualifica speciale e' attribuita, previa verifica del possesso dei requisiti da parte dalla commissione di cui all'articolo 1047, agli appuntati scelti del ruolo forestale degli operatori e collaboratori dell'Arma dei carabinieri che:
 
-a) hanno maturato 8 anni di anzianita' di grado;
+a) hanno maturato 5 anni di anzianita' di grado;
 
 b) non si trovano nelle condizioni di cui all'articolo 1051;
 
 c) nel triennio precedente hanno ottenuto, in sede di valutazione caratteristica, la qualifica di almeno "superiore alla media" o giudizio equivalente;
 
-d) nell'ultimo biennio non abbiano riportato alcuna sanzione disciplinare piu' grave del "rimprovero".
+d) nell'ultimo biennio non abbiano riportato alcuna sanzione disciplinare piu' grave del "rimprovero";
 
 10-ter. La qualifica e' conferita dal giorno successivo a quello del compimento del periodo minimo di anzianita' di grado di permanenza previsto al precedente comma.
 

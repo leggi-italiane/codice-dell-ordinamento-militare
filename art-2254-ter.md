@@ -1,27 +1,37 @@
-## Art. 2254-ter. · (Disposizioni transitorie per il conferimento della qualifica speciale ai sergenti maggiore capo e gradi corrispondenti dell'Esercito italiano, della Marina militare e dell'Aeronautica militare).
+## Art. 2254-ter. · (Disposizioni transitorie per il conferimento della qualifica speciale ai sergenti maggiore capo e gradi corrispondenti dell'Esercito italiano, della Marina militare e dell'Aeronautica militare)
 
-1. I sergenti maggiori capi e gradi corrispondenti, che alla data di entrata in vigore del presente articolo sono in possesso dei requisiti previsti dall'articolo 1323-bis, con anzianita' nel grado fino al 2014, sono inclusi in un'aliquota straordinaria di valutazione formata al 1° ottobre 2017 e conseguono l'attribuzione della qualifica speciale con decorrenza dal 1° ottobre 2017.
+1. I sergenti maggiori capi e gradi corrispondenti, che alla data di entrata in vigore del presente articolo sono in possesso dei requisiti previsti dall'articolo 1323-bis, commi 1, lettere b), c) e d) con anzianita' nel grado fino al 31 dicembre 2014, sono inclusi in un'aliquota straordinaria di valutazione formata al 1° ottobre 2017 e conseguono l'attribuzione della qualifica speciale con decorrenza dal 1° ottobre 2017.
 
-2. Dal 1° gennaio 2017, ai fini dell'attribuzione della qualifica speciale, fermi restando gli altri requisiti previsti dall'articolo 1323-bis, sono richiesti i periodi di permanenza nel grado di sergente maggiore capo e gradi corrispondenti di seguito indicati:
+2. Per la composizione delle aliquote di valutazione degli anni dal 2017 al 2031, in deroga all'articolo 1323-bis, comma 1, lettera a), i requisiti di anzianita' richiesti per l'inserimento in aliquota per l'attribuzione della qualifica speciale sono rispettivamente:
 
-a) tre anni, per i sergenti maggiori capi e gradi corrispondenti con anzianita' di grado dal 1° gennaio 2015 al 31 marzo 2017;
+a) 3 anni per i sergenti maggiori capi con anzianita' di grado tra il 1° gennaio 2015 e il 31 dicembre 2016;
 
-b) quattro anni, per i sergenti maggiori capi e gradi corrispondenti con anzianita' di grado compresa tra il 1° aprile 2017 e il 30 giugno 2017;
+b) 3 anni per i sergenti maggiori capi con anzianita' di grado tra il 1° gennaio 2017 e 30 marzo 2017;
 
-c) cinque anni, per i sergenti maggiori capi e gradi corrispondenti con anzianita' di grado compresa tra il 1° luglio 2017 e il 30 settembre 2017;
+c) 3 anni per i sergenti maggiori capi con anzianita' di grado tra il 1° aprile 2017 e il 30 giugno 2017;
 
-d) sei anni per i sergenti maggiori capi e gradi corrispondenti che hanno almeno una delle seguenti condizioni:
+d) 3 anni per i sergenti maggiori capi con anzianita' di grado tra il 1° luglio 2017 e il 30 settembre 2017;
 
-1) con anzianita' di grado compresa tra il 1° ottobre 2017 e il 31 dicembre 2020;
+e) 3 anni per i sergenti maggiori capi con anzianita' di grado tra il 1° ottobre 2017 e il 31 dicembre 2017;
 
-2) che hanno rivestito il grado nell'anno 2021 e quello di sergente fino all'anno 2010;
+f) 3 anni per i sergenti maggiori capi con anzianita' di grado tra il 1° gennaio 2018 e il 31 dicembre 2020;
 
-e) sette anni, per i sergenti maggiori capi e gradi corrispondenti che hanno rivestito il grado nell'anno 2021 e sono stati nominati sergente nell'anno 2011.
+g) 3 anni per i sergenti maggiori capi con anzianita' di grado tra il 1° gennaio 2021 e il 31 dicembre 2021;
 
-3. La qualifica speciale e' attribuita:
+h) 3 anni per i sergenti maggiori capi con anzianita' di grado tra il 1° gennaio 2022 e il 31 dicembre 2022, di cui all'articolo 2254-bis, comma 2-quater, lettera a);
 
-a) per coloro che sono stati promossi al grado di sergente maggiore capo in prima valutazione: a decorrere dal giorno successivo al compimento dei periodi di permanenza nel grado di cui al comma 2;
+i) 4 anni per i sergenti maggiori capi con anzianita' di grado tra il 1° gennaio 2022 e il 31 dicembre 2022, di cui all'articolo 2254-bis, comma 2-quater, lettera b);
 
-b) per coloro che sono stati promossi al grado di sergente maggiore capo in seconda valutazione, un anno dopo il personale di cui alla lettera a);
+l) 5 anni per i sergenti maggiori capi con anzianita' di grado tra il 1° gennaio 2022 e il 31 dicembre 2022, di cui all'articolo 2254-bis, comma 2-quater, lettera c);
 
-c) per coloro che sono stati promossi al grado di sergente maggiore capo in terza valutazione, un anno dopo il personale di cui alla lettera b).
+m) 5 anni per i sergenti maggiori capi con anzianita' di grado tra il 1° gennaio 2023 e il 31 dicembre 2024;
+
+n) 5 anni per i sergenti maggiori capi con anzianita' di grado tra il 1° gennaio 2025 e il 31 dicembre 2025, precedentemente sergenti maggiori di cui all'articolo 2254-bis, comma 4-bis, lettera a);
+
+o) 6 anni per i sergenti maggiori capi con anzianita' di grado tra il 1° gennaio 2025 e il 31 dicembre 2025, precedentemente sergenti maggiori di cui all'articolo 2254-bis, comma 4-bis, lettera b).
+
+2-bis. Ai sergenti maggiori capi esclusi dalle aliquote di cui ai commi 1 e 2 per i motivi di cui all'articolo 1051, si applicano, in quanto compatibili, le disposizioni di cui al capo V del titolo VII, in materia di rinnovazione dei giudizi di avanzamento.
+
+2-ter. I sergenti maggiori capi esclusi dalle aliquote di cui ai commi 1, e 2 per mancanza dei requisiti di cui all'articolo 1323-bis, comma 1, lettere c) e d), sono inseriti nella prima aliquota successiva alla data di maturazione di tali requisiti e la qualifica speciale e' conferita a decorrere dal giorno successivo a tale data.
+
+COMMA ABROGATO DAL D.LGS. 27 DICEMBRE 2019, N. 173

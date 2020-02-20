@@ -1,4 +1,4 @@
-## Art. 2197-ter. · (Concorso straordinario per il ruolo dei Marescialli).
+## Art. 2197-ter. · (Concorso straordinario per il ruolo dei Marescialli)
 
 1. In deroga a quanto previsto dall'articolo 682, per il solo anno 2018 e' bandito un concorso straordinario per titoli ed esami per il reclutamento nei ruoli dei Marescialli dell'Esercito italiano, della Marina militare e dell'Aeronautica militare.
 
@@ -20,4 +20,4 @@ a) i vincitori sono immessi nel ruolo dei marescialli con il grado di maresciall
 
 b) i vincitori del concorso sono tenuti a frequentare un corso di formazione della durata massima di tre mesi, qualora ritenuto indispensabile dalla Forza armata di appartenenza nel grado di maresciallo;
 
-c) ai vincitori del concorso e' assicurata la permanenza, almeno biennale, nella propria sede di servizio.
+c) ai vincitori del concorso e' assicurata la permanenza, almeno biennale, nella propria sede di servizio ; se impiegati in ambito internazionale, all'estero e in Italia, e' assicurata la permanenza nella sede fino al termine del mandato.

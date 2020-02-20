@@ -6,6 +6,10 @@ Quadro I (specchio A - anno 2017)
 
 Parte di provvedimento in formato grafico
 
+Quadro I (specchio A-bis)
+
+Parte di provvedimento in formato grafico
+
 Quadro I (specchio B - anno 2022)
 
 Parte di provvedimento in formato grafico
@@ -64,57 +68,61 @@ Quadro VI
 
 (articolo 2247 bis, comma 5)
 
-RUOLO FORESTALE DEGLI ISPETTORI DELL'ARMA DEI CARABINIERI1
+RUOLO FORESTALE DEGLI ISPETTORI DELL'ARMA DEI CARABINIERI¹
 
-Grado
+\+=======================+=====================+=====================+====
 
-Forma di avanzamento al grado superiore
+| | | Anni di anzianita' |
 
-Anni di anzianita' minima di grado richiesti per avanzamento
+| | | minima di grado |
 
-1
+| |Forma di avanzamento | richiesti per |
 
-2
+| Grado | al grado superiore | avanzamento |
 
-3
+\+=======================+=====================+=====================+
 
-Luogotenente
+| 1 | 2 | 3 |
 
-\-
+\+-----------------------+---------------------+---------------------+
 
-\-
+|Luogotenente | - | - |
 
-Maresciallo Maggiore
+\+-----------------------+---------------------+---------------------+
 
-Scelta(a)
+|Maresciallo Maggiore | Scelta (a) | 8 |
 
-8
+\+-----------------------+---------------------+---------------------+
 
-Maresciallo Capo
+|Maresciallo Capo | Scelta (b) | 7 |
 
-Scelta(b)
+\+-----------------------+---------------------+---------------------+
 
-8
+|Maresciallo Ordinario | Anzianita' | 6 |
 
-Maresciallo Ordinario
+\+-----------------------+---------------------+---------------------+
 
-Anzianita'
+|Maresciallo | Anzianita' | 2 |
 
-7
+\+-----------------------+---------------------+---------------------+
 
-Maresciallo
+\+-------------------------------------------------------------------+
 
-Anzianita'
+|(a) secondo le modalita' previste dall'articolo 2247-decies. |
 
-2
+|(b) secondo le modalita' previste dall'articolo 1295. |
 
-(a) secondo le modalita' previste dall'articolo 2247-decies.
+\+-------------------------------------------------------------------+
 
-(b) secondo le modalita' previste dall'articolo 1295.
+|¹ In ragione della progressiva devoluzione di posizioni organiche |
 
-\--------------------
+|ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi |
 
-1 In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della dotazione organica il presente ruolo e' da ritenersi soppresso
+|della dotazione organica il presente ruolo e' da ritenersi |
+
+|soppresso |
+
+\+-------------------------------------------------------------------+\]
 
 Tabella 4
 
@@ -122,41 +130,47 @@ Quadro VII
 
 (articolo 2247 bis, comma 6)
 
-RUOLO FORESTALE DEI SOVRINTENDENTI DELL'ARMA DEI CARABINIERI1
+RUOLO FORESTALE DEI SOVRINTENDENTI DELL'ARMA DEI CARABINIERI¹
 
-Grado
+\+=======================+=====================+=====================+
 
-Forma di avanzamento al grado superiore
+| | | Anni di anzianita' |
 
-Anni di anzianita' minima di grado richiesti per avanzamento
+| | | minima di grado |
 
-1
+| |Forma di avanzamento | richiesti per |
 
-2
+| Grado | al grado superiore | avanzamento |
 
-3
+\+=======================+=====================+=====================+
 
-Brigadiere Capo
+| 1 | 2 | 3 |
 
-\-
+\+-----------------------+---------------------+---------------------+
 
-\-
+|Brigadiere Capo | - | - |
 
-Brigadiere
+\+-----------------------+---------------------+---------------------+
 
-Anzianita'
+|Brigadiere | Anzianita' | 5 |
 
-5
+\+-----------------------+---------------------+---------------------+
 
-Vice Brigadiere
+|Vice Brigadiere | Anzianita' | 4 |
 
-Anzianita'
+\+-----------------------+---------------------+---------------------+
 
-5
+\+-------------------------------------------------------------------+
 
-\----------------
+|¹ In ragione della progressiva devoluzione di posizioni organiche |
 
-1 In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della dotazione organica il presente ruolo e' da ritenersi soppresso
+|ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi |
+
+|della dotazione organica il presente ruolo e' da ritenersi |
+
+|soppresso. |
+
+\+-------------------------------------------------------------------+
 
 Tabella 4
 
@@ -214,7 +228,61 @@ Quadro IX
 
 (articolo 2247 bis, comma 8)
 
-Parte di provvedimento in formato grafico
+RUOLO FORESTALE DEI PERITI DELL'ARMA DEI CARABINIERI¹
+
+\+=======================+=====================+======================
+
+| | | Anni di anzianita' |
+
+| | | minima di grado |
+
+| |Forma di avanzamento | richiesti per |
+
+| Grado | al grado superiore | avanzamento |
+
+\+=======================+=====================+=====================+
+
+| 1 | 2 | 3 |
+
+\+-----------------------+---------------------+---------------------+
+
+|Luogotenente | - | - |
+
+\+-----------------------+---------------------+---------------------+
+
+|Maresciallo Maggiore | Scelta (a) | 8 |
+
+\+-----------------------+---------------------+---------------------+
+
+|Maresciallo Capo | Scelta (b) | 7 |
+
+\+-----------------------+---------------------+---------------------+
+
+|Maresciallo Ordinario | Anzianita' | 6 |
+
+\+-----------------------+---------------------+---------------------+
+
+|Maresciallo | Anzianita' | 2 |
+
+\+-----------------------+---------------------+---------------------+
+
+\+-------------------------------------------------------------------+
+
+|(a) secondo le modalita' previste dall'articolo 2247-undecies. |
+
+|(b) secondo le modalita' previste dall'articolo 2247-duodecies. |
+
+|-------------------------------------------------------------------+
+
+|¹ In ragione della progressiva devoluzione di posizioni organiche |
+
+|ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi |
+
+|della dotazione organica il presente ruolo e' da ritenersi |
+
+|soppresso |
+
+\+-------------------------------------------------------------------+
 
 Tabella 4
 
@@ -222,7 +290,47 @@ Quadro X
 
 (articolo 2247 bis, comma 9)
 
-Parte di provvedimento in formato grafico
+RUOLO FORESTALE DEI REVISORI DELL'ARMA DEI CARABINIERI¹
+
+\+=======================+=====================+=====================+
+
+| | | Anni di anzianita' |
+
+| | | minima di grado |
+
+| |Forma di avanzamento | richiesti per |
+
+| Grado | al grado superiore | avanzamento |
+
+\+=======================+=====================+=====================+
+
+| 1 | 2 | 3 |
+
+\+-----------------------+---------------------+---------------------+
+
+|Brigadiere Capo | - | - |
+
+\+-----------------------+---------------------+---------------------+
+
+|Brigadiere | Anzianita' | 5 |
+
+\+-----------------------+---------------------+---------------------+
+
+|Vice Brigadiere | Anzianita' | 4 |
+
+\+-----------------------+---------------------+---------------------+
+
+\+-------------------------------------------------------------------+
+
+|¹ In ragione della progressiva devoluzione di posizioni organiche |
+
+|ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi |
+
+|della dotazione organica il presente ruolo e' da ritenersi |
+
+|soppresso. |
+
+\+-------------------------------------------------------------------+
 
 Tabella 4
 

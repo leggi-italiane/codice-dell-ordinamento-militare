@@ -8,10 +8,12 @@
 
 a) nominati sottotenenti con anzianita' relativa stabilita in base all'ordine della graduatoria di merito;
 
-b) ammessi a frequentare un corso informativo non superiore a tre mesi.
+b) ammessi a frequentare un corso ... non superiore a tre mesi.
 
 3. COMMA ABROGATO DAL D.LGS. 5 OTTOBRE 2018, N. 126.
 
-4. I sottotenenti di cui ai commi 1 e 2 che superano il corso informativo per essi previsto con ritardo per motivi di servizio riconosciuti con determinazione ministeriale, ovvero per motivi di salute, sono iscritti in ruolo al posto che a essi sarebbe spettato se avessero superato il corso al loro turno.
+4. I sottotenenti di cui ai commi 1 e 2 che superano il corso ... per essi previsto con ritardo per motivi di servizio riconosciuti con determinazione ministeriale, ovvero per motivi di salute, sono iscritti in ruolo al posto che a essi sarebbe spettato se avessero superato il corso al loro turno.
 
-5. I sottotenenti di cui ai commi 1 e 2 che non superano il corso informativo per essi previsto rientrano nella categoria di provenienza. Il periodo di durata del corso e' in tali casi computato per intero ai fini dell'anzianita' di servizio.
+5. I sottotenenti di cui ai commi 1 e 2 che non superano il corso ... per essi previsto rientrano nella categoria di provenienza.
+
+Il periodo di durata del corso e' in tali casi computato per intero ai fini dell'anzianita' di servizio.

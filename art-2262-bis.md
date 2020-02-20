@@ -4,7 +4,7 @@
 
 2. Ai fini del comma 1 si intende per «trattamento fisso e continuativo» quello composto, a seconda dei ruoli di appartenenza, da: stipendio, indennita' integrativa speciale, assegno pensionabile, indennita' di impiego operativo di base, indennita' dirigenziale, importo aggiuntivo pensionabile, assegno funzionale, assegno di valorizzazione dirigenziale, indennita' perequativa.
 
-3. Agli ufficiali in servizio alla data del 1° gennaio 2018 e che non abbiano maturato a tale data un'anzianita' pari a tredici anni di servizio dal conseguimento della nomina ad ufficiale o dalla qualifica di aspirante, e' corrisposto un assegno personale di riordino, di importo lordo mensile pari a euro 650,00, per tredici mensilita' dal compimento del tredicesimo anno di servizio dalla nomina ad ufficiale o dalla qualifica di aspirante fino al conseguimento del grado di maggiore e gradi corrispondenti. Il predetto assegno non e' cumulabile con l'assegno funzionale di cui all'articolo 8, comma 3, del decreto del Presidente della Repubblica.
+3. Agli ufficiali in servizio alla data del 1° gennaio 2018 e a decorrere da tale data, e' corrisposto un assegno personale di riordino, di importo lordo mensile pari a euro 650,00, per tredici mensilita' dal compimento del tredicesimo anno di servizio dalla nomina ad ufficiale o dalla qualifica di aspirante fino al conseguimento del grado di maggiore e gradi corrispondenti. Il predetto assegno non e' cumulabile con l'assegno funzionale di cui all'articolo 8, comma 3, del decreto del Presidente della Repubblica.
 
 n. 52 del 2009, ma e' cumulabile con l'assegno funzionale di cui all'articolo 10, comma 11 del decreto legislativo di cui al comma 1, primo periodo.
 
@@ -16,4 +16,30 @@ n. 52 del 2009, ma e' cumulabile con l'assegno funzionale di cui all'articolo 10
 
 7. Il personale ufficiale fino al grado di capitano che alla data del 31 dicembre 2017 abbia maturato un'anzianita' pari a 15 anni dalla nomina ad ufficiale con attribuzione del relativo trattamento economico, mantiene l'indennita' di impiego operativo di base in godimento a tale data fino al raggiungimento del grado di maggiore.
 
-8. Agli ufficiali appartenenti ai ruoli del servizio permanente per i quali e' previsto il diretto conseguimento del grado di tenente o corrispondente che alla data del 1° gennaio 2018 rivestono il grado di maggiore e gradi corrispondenti, o gradi superiori, la determinazione dello stipendio, in deroga al comma 3 dell'articolo 1811, e' effettuata alla maturazione del ventitreesimo anno dal conseguimento della nomina diretta a tenente.
+8. Agli ufficiali appartenenti ai ruoli del servizio permanente per i quali e' previsto il diretto conseguimento del grado di tenente o corrispondente che alla data del 1° gennaio 2018 rivestono il grado di maggiore e gradi corrispondenti, o gradi superiori, la determinazione dello stipendioe la relativa progressione economica, in deroga agli articoli 1811, comma 3, e 1811-bis, comma 2, decorrono dalla maturazione del ventitreesimo anno dal conseguimento della nomina diretta a tenente o corrispondente, ove piu' favorevole.
+
+8-bis. Ai caporal maggiori capi scelti qualifica speciale, ai sergenti maggiori capo qualifica speciale e ai primi luogotenenti e gradi corrispondenti, con anzianita' di qualifica non successiva al 31 dicembre 2019, e' corrisposto un assegno lordo una tantum negli importi di seguito stabiliti:
+
+a) euro 250,00 ai caporal maggiori capi scelti con qualifica speciale e gradi corrispondenti;
+
+b) euro 350,00 ai sergenti maggiori capi con qualifica speciale e corrispondenti;
+
+c) euro 450,00 ai primi luogotenenti.
+
+8-ter. L'assegno di cui al comma 8-bis e' altresi' corrisposto al personale che consegue la qualifica speciale ovvero la qualifica di primo luogotenente nell'anno 2020, negli importi di seguito specificati:
+
+a) euro 250,00 ai caporal maggiori capi scelti e gradi corrispondenti, con decorrenza nel grado non successiva al 31 dicembre 2013;
+
+b) euro 350,00 ai sergenti maggiori capi e corrispondenti con decorrenza nel grado di sergente maggiore non successiva al 31 dicembre 2010;
+
+c) euro 450,00 ai luogotenenti con decorrenza nel grado di primo maresciallo e gradi corrispondenti non successiva al 31 dicembre 2008.
+
+8-quater. Ai sergenti maggiori e gradi corrispondenti promossi al grado di sergente maggiore capo ai sensi dell'articolo 1273, comma 2, lettera b), numeri 1 e 2, vigente anteriormente all'entrata in vigore del presente comma e' corrisposto un assegno una tantum pari a euro 250,00.
+
+8-quinquies. Al personale di cui ai commi 8-bis e 8-ter e' corrisposto un ulteriore assegno lordo una tantum negli importi di seguito stabiliti:
+
+a) al personale di cui alla lettera a), euro 65,00 nell'anno 2020;
+
+b) al personale di cui alla lettera b), euro 80,00 nell'anno 2020;
+
+c) al personale di cui alla lettera c), euro 90,00 nell'anno 2020.

@@ -1,4 +1,4 @@
-## Art. 1826-bis. · (Fondo).
+## Art. 1826-bis. · (Fondo)
 
 1. Al fine di fronteggiare specifiche esigenze di carattere operativo ovvero di valorizzare l'attuazione di specifici programmi o raggiungimento di qualificati obiettivi per gli ufficiali superiori e gli ufficiali generali e' istituito apposito fondo per attribuire misure alternative al compenso per lavoro straordinario nonche' per riconoscere, solo a maggiori e tenenti colonnelli e gradi corrispondenti, specifici compensi.
 

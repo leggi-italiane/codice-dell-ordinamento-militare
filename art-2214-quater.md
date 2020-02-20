@@ -4,7 +4,11 @@
 
 2. Il personale del Corpo forestale dello Stato transitato nell'Arma dei carabinieri assume lo stato giuridico di militare.
 
-3. Al personale del Corpo forestale dello Stato transitato nell'Arma dei carabinieri si applicano i limiti d'eta' per la cessazione dal servizio previsti, alla data di entrata in vigore del presente decreto, per i corrispondenti ruoli e qualifiche del Corpo forestale dello Stato dagli articoli 4 del decreto del Presidente della Repubblica 29 dicembre 1973, n. 1092, e 2 del decreto legislativo 30 aprile 1997, n. 165.
+3. Fino al 31 dicembre 2020, al personale del Corpo forestale dello Stato transitato nell'Arma dei carabinieri si applicano i limiti d'eta' per la cessazione dal servizio previsti, alla data di entrata in vigore del presente decreto, per i corrispondenti ruoli e qualifiche del Corpo forestale dello Stato dagli articoli 4 del decreto del Presidente della Repubblica 29 dicembre 1973, n. 1092, e 2 del decreto legislativo 30 aprile 1997, n. 165.
+
+3-bis. Dal 1° gennaio 2021, al personale dei ruoli forestali dell'Arma dei carabinieri che ne fa richiesta entro il 31 dicembre 2020, si applicano i limiti per la cessazione dal servizio previsti dagli articoli 924 e 928. Ai colonnelli del ruolo forestale iniziale si applica il limite fissato dall'articolo 928, comma 1, lettera d).
+
+3-ter. Per il personale che, per effetto dell'applicazione del comma 3-bis, raggiunge il limite di eta' per la cessazione dal servizio nell'anno 2021, la domanda e' presentata entro il 31 marzo 2020.
 
 4. Al personale del Corpo forestale dello Stato transitato nell'Arma dei carabinieri si applicano le disposizioni in materia di ausiliaria di cui all'articolo 886 e al Titolo V, Capo VII, Sezione III. In deroga all'articolo 992, il predetto personale permane in ausiliaria per un periodo non superiore a 5 anni e comunque non oltre i 65 anni di eta'.
 
@@ -32,7 +36,7 @@
 
 15. Al fine di soddisfare le esigenze in materia di sicurezza e tutela ambientale, forestale e agroalimentare, garantendo l'armonico sviluppo dei ruoli forestali dell'Arma dei carabinieri, le riserve di posti di cui agli articoli 683, comma 7, lettera b), e 692 comma 7-bis, sono ripartite tra il personale in possesso della specializzazione ed il personale dei corrispondenti ruoli forestali dell'Arma dei carabinieri dei sovrintendenti, revisori, appuntati e carabinieri e operatori e collaboratori fino al loro completo esaurimento.
 
-16. La ripartizione dei posti di cui al comma precedente e' stabilita in misura proporzionale, nei relativi bandi, tenuto conto delle rispettive consistenze effettive registrate al 1° gennaio.
+16. La ripartizione dei posti di cui al comma 15 e' stabilita in misura proporzionale, nei relativi bandi, tenuto conto delle rispettive consistenze effettive registrate al 1° gennaio, garantendo in ogni caso la devoluzione di almeno un posto per ciascuna categoria riservataria.
 
 17. Per il personale dei ruoli forestali, i requisiti richiesti per la partecipazione ai concorsi di cui al comma 16 sono i medesimi previsti per i corrispondenti ruoli dell'Arma dei carabinieri, ad eccezione di quello di cui all'articolo 692, comma 6 lettera e-bis).
 
