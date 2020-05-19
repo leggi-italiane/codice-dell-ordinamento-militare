@@ -1,0 +1,5 @@
+## Art. 2204-ter. · (Prolungamento della ferma dei volontari in ferma prefissata)
+
+1. I volontari in ferma prefissata di un anno, che negli anni 2020, 2021 e 2022 terminano il periodo di rafferma ovvero di prolungamento della ferma, di cui agli articoli 954, comma 1, e 2204, comma 1, possono essere ammessi, nei limiti delle consistenze organiche previste a legislazione vigente, su proposta della Forza armata di appartenenza e previo consenso degli interessati, al prolungamento della ferma per un periodo massimo di sei mesi, eventualmente rinnovabile solo per una volta.
+
+2. I volontari al termine del secondo periodo di rafferma biennale, di cui all'articolo 954, comma 2, che negli anni 2020, 2021 e 2022 partecipano alle procedure per il transito in servizio permanente, possono essere ammessi, nei limiti delle consistenze organiche previste a legislazione vigente e previo consenso degli interessati, al prolungamento della rafferma per il tempo strettamente necessario al completamento dell'iter concorsuale.
