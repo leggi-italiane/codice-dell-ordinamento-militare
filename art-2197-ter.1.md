@@ -4,7 +4,7 @@
 
 2. Il concorso di cui al comma 1 e' riservato al personale in servizio appartenente ai ruoli dei sergenti e dei volontari in servizio permanente, anche in deroga ai vigenti limiti di eta', in possesso dei seguenti requisiti:
 
-a) laurea per la professione sanitaria infermieristica e relativa abilitazione professionale;
+a) laurea per le professioni sanitarie di cui all'articolo 212, comma 1, e relativa abilitazione professionale;
 
 b) non aver riportato nell'ultimo biennio sanzioni disciplinari piu' gravi della consegna.
 
