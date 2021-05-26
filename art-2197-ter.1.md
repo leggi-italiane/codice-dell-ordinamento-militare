@@ -9,3 +9,5 @@ a) laurea per le professioni sanitarie di cui all'articolo 212, comma 1, e relat
 b) non aver riportato nell'ultimo biennio sanzioni disciplinari piu' gravi della consegna.
 
 3. Le modalita' di svolgimento del concorso, compresi la tipologia e i criteri di valutazione dei titoli di merito ai fini della formazione della graduatoria, sono stabiliti dal bando di concorso.
+
+3-bis. Per i posti eventualmente non coperti con il concorso di cui al comma 1, nell'anno 2021 puo' essere bandito un ulteriore concorso per titoli riservato al medesimo personale di cui al comma 2 e secondo le modalita' di cui al comma 3. Con determinazione del Capo di stato maggiore della difesa, i posti di cui al primo periodo sono ripartiti per Forza armata, nell'ambito delle relative consistenze di personale, come determinate per l'anno 2021 ai sensi dell'articolo 2207
