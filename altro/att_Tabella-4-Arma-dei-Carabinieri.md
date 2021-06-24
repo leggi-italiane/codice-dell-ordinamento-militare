@@ -70,59 +70,51 @@ Quadro VI
 
 RUOLO FORESTALE DEGLI ISPETTORI DELL'ARMA DEI CARABINIERI¹
 
-\+=======================+=====================+=====================+====
+Grado
 
-| | | Anni di anzianita' |
+Forma di avanzamento al grado superiore
 
-| | | minima di grado |
+Anni di anzianita' minima di grado richiesti per avanzamento
 
-| |Forma di avanzamento | richiesti per |
+1
 
-| Grado | al grado superiore | avanzamento |
+2
 
-\+=======================+=====================+=====================+
+3
 
-| 1 | 2 | 3 |
+Luogotenente
 
-\+-----------------------+---------------------+---------------------+
+\-
 
-|Luogotenente | - | - |
+\-
 
-\+-----------------------+---------------------+---------------------+
+Maresciallo Maggiore
 
-|Maresciallo Maggiore | Scelta (a) | 8 |
+Scelta (a)
 
-\+-----------------------+---------------------+---------------------+
+8
 
-|Maresciallo Capo | Scelta (b) | 7 |
+Maresciallo Capo
 
-\+-----------------------+---------------------+---------------------+
+Scelta (b)
 
-|Maresciallo Ordinario | Anzianita' | 6 |
+7
 
-\+-----------------------+---------------------+---------------------+
+Maresciallo Ordinario
 
-|Maresciallo | Anzianita' | 2 |
+Anzianita'
 
-\+-----------------------+---------------------+---------------------+
+6
 
-\+-------------------------------------------------------------------+
+Maresciallo
 
-|(a) secondo le modalita' previste dall'articolo 2247-decies. |
+Anzianita'
 
-|(b) secondo le modalita' previste dall'articolo 1295. |
+2
 
-\+-------------------------------------------------------------------+
+(a) secondo le modalita' previste dall'articolo 2247-decies. (b) secondo le modalita' previste dall'articolo 1295.
 
-|¹ In ragione della progressiva devoluzione di posizioni organiche |
-
-|ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi |
-
-|della dotazione organica il presente ruolo e' da ritenersi |
-
-|soppresso |
-
-\+-------------------------------------------------------------------+\]
+¹ In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della dotazione organica il presente ruolo e' da ritenersi soppresso
 
 Tabella 4
 
@@ -132,45 +124,37 @@ Quadro VII
 
 RUOLO FORESTALE DEI SOVRINTENDENTI DELL'ARMA DEI CARABINIERI¹
 
-\+=======================+=====================+=====================+
+Grado
 
-| | | Anni di anzianita' |
+Forma di avanzamento al grado superiore
 
-| | | minima di grado |
+Anni di anzianita' minima di grado richiesti per avanzamento
 
-| |Forma di avanzamento | richiesti per |
+1
 
-| Grado | al grado superiore | avanzamento |
+2
 
-\+=======================+=====================+=====================+
+3
 
-| 1 | 2 | 3 |
+Brigadiere Capo
 
-\+-----------------------+---------------------+---------------------+
+\-
 
-|Brigadiere Capo | - | - |
+\-
 
-\+-----------------------+---------------------+---------------------+
+Brigadiere
 
-|Brigadiere | Anzianita' | 5 |
+Anzianita'
 
-\+-----------------------+---------------------+---------------------+
+5
 
-|Vice Brigadiere | Anzianita' | 4 |
+Vice Brigadiere
 
-\+-----------------------+---------------------+---------------------+
+Anzianita'
 
-\+-------------------------------------------------------------------+
+4
 
-|¹ In ragione della progressiva devoluzione di posizioni organiche |
-
-|ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi |
-
-|della dotazione organica il presente ruolo e' da ritenersi |
-
-|soppresso. |
-
-\+-------------------------------------------------------------------+
+¹ In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della dotazione organica il presente ruolo e' da ritenersi soppresso.
 
 Tabella 4
 
@@ -230,59 +214,51 @@ Quadro IX
 
 RUOLO FORESTALE DEI PERITI DELL'ARMA DEI CARABINIERI¹
 
-\+=======================+=====================+======================
+Grado
 
-| | | Anni di anzianita' |
+Forma di avanzamento al grado superiore
 
-| | | minima di grado |
+Anni di anzianita' minima di grado richiesti per avanzamento
 
-| |Forma di avanzamento | richiesti per |
+1
 
-| Grado | al grado superiore | avanzamento |
+2
 
-\+=======================+=====================+=====================+
+3
 
-| 1 | 2 | 3 |
+Luogotenente
 
-\+-----------------------+---------------------+---------------------+
+\-
 
-|Luogotenente | - | - |
+\-
 
-\+-----------------------+---------------------+---------------------+
+Maresciallo Maggiore
 
-|Maresciallo Maggiore | Scelta (a) | 8 |
+Scelta (a)
 
-\+-----------------------+---------------------+---------------------+
+8
 
-|Maresciallo Capo | Scelta (b) | 7 |
+Maresciallo Capo
 
-\+-----------------------+---------------------+---------------------+
+Scelta (b)
 
-|Maresciallo Ordinario | Anzianita' | 6 |
+7
 
-\+-----------------------+---------------------+---------------------+
+Maresciallo Ordinario
 
-|Maresciallo | Anzianita' | 2 |
+Anzianita'
 
-\+-----------------------+---------------------+---------------------+
+6
 
-\+-------------------------------------------------------------------+
+Maresciallo
 
-|(a) secondo le modalita' previste dall'articolo 2247-undecies. |
+Anzianita'
 
-|(b) secondo le modalita' previste dall'articolo 2247-duodecies. |
+2
 
-|-------------------------------------------------------------------+
+(a) secondo le modalita' previste dall'articolo 2247-undecies. (b) secondo le modalita' previste dall'articolo 2247-duodecies.
 
-|¹ In ragione della progressiva devoluzione di posizioni organiche |
-
-|ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi |
-
-|della dotazione organica il presente ruolo e' da ritenersi |
-
-|soppresso |
-
-\+-------------------------------------------------------------------+
+¹ In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della dotazione organica il presente ruolo e' da ritenersi soppresso
 
 Tabella 4
 
@@ -292,45 +268,37 @@ Quadro X
 
 RUOLO FORESTALE DEI REVISORI DELL'ARMA DEI CARABINIERI¹
 
-\+=======================+=====================+=====================+
+Grado
 
-| | | Anni di anzianita' |
+Forma di avanzamento al grado superiore
 
-| | | minima di grado |
+Anni di anzianita' minima di grado richiesti per avanzamento
 
-| |Forma di avanzamento | richiesti per |
+1
 
-| Grado | al grado superiore | avanzamento |
+2
 
-\+=======================+=====================+=====================+
+3
 
-| 1 | 2 | 3 |
+Brigadiere Capo
 
-\+-----------------------+---------------------+---------------------+
+\-
 
-|Brigadiere Capo | - | - |
+\-
 
-\+-----------------------+---------------------+---------------------+
+Brigadiere
 
-|Brigadiere | Anzianita' | 5 |
+Anzianita'
 
-\+-----------------------+---------------------+---------------------+
+5
 
-|Vice Brigadiere | Anzianita' | 4 |
+Vice Brigadiere
 
-\+-----------------------+---------------------+---------------------+
+Anzianita'
 
-\+-------------------------------------------------------------------+
+4
 
-|¹ In ragione della progressiva devoluzione di posizioni organiche |
-
-|ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi |
-
-|della dotazione organica il presente ruolo e' da ritenersi |
-
-|soppresso. |
-
-\+-------------------------------------------------------------------+
+¹ In ragione della progressiva devoluzione di posizioni organiche ai corrispettivi ruoli dell'Arma dei carabinieri, all'esaurirsi della dotazione organica il presente ruolo e' da ritenersi soppresso.
 
 Tabella 4
 
