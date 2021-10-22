@@ -1812,7 +1812,7 @@
 - [Art. 1609. · (Promozioni dei cappellani militari).](art-1609.md)
 - [Art. 1610. · Valutazioni, impedimenti e sospensioni](art-1610.md)
 - [SEZIONE XII PROFILO DI CARRIERA DEI CAPPELLANI MILITARI IN SERVIZIO PERMANENTE](altro/chp_CCCXXVIII.md)
-- [Art. 1611. · (Forme di avanzamento).](art-1611.md)
+- [Art. 1611. · (Forme di avanzamento)](art-1611.md)
 - [Art. 1612. · (Periodi di permanenza minima nel grado).](art-1612.md)
 - [Art. 1616. · Modalita' per lo scrutinio](art-1616.md)
 - [SEZIONE XIII AVANZAMENTO DEI CAPPELLANI MILITARI IN CONGEDO](altro/chp_CCCXXIX.md)
