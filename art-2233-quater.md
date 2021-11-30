@@ -12,4 +12,6 @@ b) agli ufficiali che per effetto delle disposizioni di cui al comma 1 hanno ben
 
 3-bis. Fino all'avanzamento al grado di colonnello e gradi corrispondenti degli ufficiali di cui ai commi 1 e 2, lettera b), le aliquote di valutazione sono stabilite con decreto del Ministro della difesa. Per l'avanzamento al grado di maggiore e gradi corrispondenti, possono essere previste distinte aliquote sulla base delle diverse anzianita' possedute al 31 dicembre 2016.
 
-3-ter. Per gli anni 2021 e 2022, le aliquote di valutazione degli ufficiali sono formate alla data del 15 ottobre
+3-ter. Per gli anni 2021 e 2022, le aliquote di valutazione degli ufficiali sono formate alla data del 15 ottobre.
+
+3-quater. Per gli anni 2021, 2022 e 2023 i periodi minimi di comando, di attribuzioni specifiche, di servizio e di imbarco, previsti dal presente codice ai fini dell'inserimento degli ufficiali nelle aliquote di valutazione per l'avanzamento, sono ridotti di trenta giorni
