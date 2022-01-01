@@ -729,6 +729,7 @@
 - [Art. 618.](art-0618.md)
 - [art. 619](art-0619.md)
 - [Art. 620. · Fondo per esigenze prioritarie della difesa](art-0620.md)
+- [Art. 620-bis. · (Fondo per gli assetti ad alta e altissima prontezza operativa).](art-0620-bis.md)
 - [LIBRO QUARTO PERSONALE MILITARE TITOLO I DISPOSIZIONI GENERALI CAPO I DEI MILITARI](altro/chp_CX.md)
 - [Art. 621. · Acquisto dello stato di militare](art-0621.md)
 - [Art. 622. · Perdita dello stato di militare](art-0622.md)
