@@ -14,6 +14,10 @@ Quadro I (specchio B - anno 2022)
 
 Parte di provvedimento in formato grafico
 
+Quadro I (specchio B-bis - Anno 2024
+
+Parte di provvedimento in formato grafico
+
 Quadro I (specchio C - anno 2027)
 
 Parte di provvedimento in formato grafico
@@ -23,6 +27,10 @@ TABELLA 4: ARMA DEI CARABINIERI
 (art. 1226-bis, comma 1)
 
 Quadro II (specchio A)
+
+Parte di provvedimento in formato grafico
+
+Quadro II (specchio A-bis - Anno 2022)
 
 Parte di provvedimento in formato grafico
 
@@ -40,7 +48,7 @@ Parte di provvedimento in formato grafico
 
 Quadro III (specchio B - anno 2022)
 
-Parte di provvedimento in formato grafico
+Parte di provvedimento in formato grafico)
 
 Quadro III (specchio C - anno 2027)
 
