@@ -1,6 +1,8 @@
-## Art. 1307-bis. · (Attribuzione della qualifica speciale ai caporal maggiori capi scelti e gradi corrispondenti dell'Esercito italiano, della Marina militare e dell'Aeronautica militare)
+## Art. 1307-bis.
 
-1.Per l'attribuzione della qualifica speciale sono inseriti in un'aliquota determinata con decreto dirigenziale al 31 dicembre di ogni anno i caporal maggiori capi scelti in possesso dei seguenti requisiti:
+(Attribuzione della qualifica di graduato aiutante e di sottocapo aiutante ai primi graduati e gradi corrispondenti dell'Esercito italiano, della Marina militare e dell'Aeronautica militare).
+
+1.Per l'attribuzione della qualifica di graduato aiutante e di sottocapo aiutante sono inseriti in un'aliquota determinata con decreto dirigenziale al 31 dicembre di ogni anno i primi graduati e gradi corrispondenti in possesso dei seguenti requisiti:
 
 a) cinque anni di anzianita' di grado;
 
@@ -16,4 +18,4 @@ d) non aver riportato nel biennio precedente alla data di formazione dell'aliquo
 
 4. Al personale escluso dalle aliquote di cui al comma 1 per i motivi di cui all'articolo 1051, si applicano, in quanto compatibili, le disposizioni di cui al capo V del titolo VII, in materia di rinnovazione dei giudizi di avanzamento.
 
-4-bis. I caporal maggiori capi scelti esclusi dalle aliquote per mancanza dei requisiti di cui al comma 1, lettere c) e d), sono inseriti nella prima aliquota successiva alla data di maturazione di tali requisiti e la qualifica speciale e' conferita a decorrere dal giorno successivo a tale data.
+4-bis. I primi graduati e gradi corrispondenti esclusi dalle aliquote per mancanza dei requisiti di cui al comma 1, lettere c) e d), sono inseriti nella prima aliquota successiva alla data di maturazione di tali requisiti e la qualifica di graduato aiutante e di sottocapo aiutante e' conferita a decorrere dal giorno successivo a tale data.

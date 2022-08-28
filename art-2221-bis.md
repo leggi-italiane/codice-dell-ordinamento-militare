@@ -1,6 +1,6 @@
-## Art. 2221-bis. · (Aspettativa per riduzione quadri).
+## Art. 2221-bis. · (Aspettativa per riduzione quadri)
 
-1. A decorrere dal 1° gennaio 2017 e fino al 31 dicembre 2024, ovvero al diverso termine previsto all'articolo 5, comma 2, della legge 31 dicembre 2012, n. 244, agli ufficiali del Corpo del genio della Marina:
+1. A decorrere dal 1° gennaio 2017 e fino al 31 dicembre , agli ufficiali del Corpo del genio della Marina:
 
 a) fino al grado di contrammiraglio, si applica quanto previsto dall'articolo 906, con riferimento all'organico della specialita' di assegnazione;
 

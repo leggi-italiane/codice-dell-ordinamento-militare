@@ -12,19 +12,19 @@ a) ufficiali:
 
 b) sottufficiali:
 
-1) 16.170 dell'Esercito italiano, di cui 6.100 marescialli e 10.070 sergenti;
+1) 17.400 dell'Esercito italiano, di cui 6.500 marescialli e 10.900 sergenti;
 
-2) 9.250 della Marina militare, di cui 5.300 marescialli e 3.950 sergenti;
+2) 10.250 della Marina militare, di cui 5.800 marescialli e 4.450 sergenti;
 
-3) 15.250 dell'Aeronautica militare, di cui 7.100 marescialli e 8.150 sergenti;
+3) 16.350 dell'Aeronautica militare, di cui 7.500 marescialli e 8.850 sergenti;
 
 c) volontari:
 
-1) 64.230 dell'Esercito italiano, di cui 42.080 in servizio permanente e 22.150 in ferma prefissata;
+1) 63.000 dell'Esercito italiano, di cui 40.000 in servizio permanente e 23.000 in ferma prefissata;
 
-2) 13.550 della Marina militare, di cui 8.325 in servizio permanente e 5.225 in ferma prefissata;
+2) 12.550 della Marina militare, di cui 9.350 in servizio permanente e 3.200 in ferma prefissata;
 
-3) 13.250 dell'Aeronautica militare, di cui 7.425 in servizio permanente e 5.825 in ferma prefissata.
+3) 12.150 dell'Aeronautica militare, di cui 8.550 in servizio permanente e 3.600 in ferma prefissata.
 
 2. Il totale generale degli organici delle Forze armate e' il seguente:
 

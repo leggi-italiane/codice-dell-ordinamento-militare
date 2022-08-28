@@ -1,8 +1,8 @@
-## Art. 2197-sexies. · (Concorso straordinario per il ruolo dei sergenti).
+## Art. 2197-sexies. · (Concorso straordinario per il ruolo dei sergenti)
 
 1. In deroga a quanto previsto dall'articolo 690, per gli anni dal 2021 al 2023 sono banditi concorsi straordinari per titoli ed esami per un numero complessivo di mille posti, per il reclutamento nei ruoli dei Sergenti dell'Esercito italiano, della Marina militare, compreso il Corpo delle Capitanerie di porto e dell'Aeronautica militare.
 
-2. I concorsi di cui al comma 1 sono riservati ai caporal maggiori capi scelti qualifica speciale e gradi corrispondenti, in possesso dei seguenti requisiti:
+2. I concorsi di cui al comma 1 sono riservati ai graduati aiutanti e qualifiche corrispondenti, in possesso dei seguenti requisiti:
 
 a) diploma quinquennale di istruzione secondaria di secondo grado;
 
