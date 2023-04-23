@@ -4,7 +4,7 @@
 
 2. Fino all'anno 2037 compreso, per esprimere i giudizi sull'avanzamento degli ufficiali del ruolo forestale iniziale e del ruolo forestale dell'Arma dei carabinieri:
 
-a) la Commissione superiore d'avanzamento dell'Arma dei carabinieri di cui all'articolo 1040, e' integrata dal generale di divisione del ruolo forestale iniziale dell'Arma dei carabinieri ...;
+a) la Commissione superiore d'avanzamento dell'Arma dei carabinieri di cui all'articolo 1040, e' integrata dall'ufficiale generale piu' elevato in grado o piu' anziano del ruolo forestale iniziale dell'Arma dei carabinieri;
 
 b) la Commissione ordinaria d'avanzamento dell'Arma dei carabinieri di cui all'articolo 1045, e' integrata da un generale di brigata del ruolo forestale iniziale dell'Arma dei carabinieri.
 
@@ -30,6 +30,8 @@ c) nel triennio precedente hanno ottenuto, in sede di valutazione caratteristica
 
 d) nell'ultimo biennio non abbiano riportato alcuna sanzione disciplinare piu' grave del "rimprovero";
 
+d-bis) nell'ultimo triennio non abbiano riportato una condanna definitiva per delitto non colposo.
+
 8-ter. La qualifica e' conferita dal giorno successivo a quello del compimento del periodo minimo di anzianita' di grado di permanenza previsto al precedente comma.
 
 9. Le progressioni di carriera dei revisori transitati nel ruolo forestale dei revisori dell'Arma dei carabinieri sono stabilite nella tabella 4, quadro X, allegata al presente codice.
@@ -44,6 +46,8 @@ c) nel triennio precedente hanno ottenuto, in sede di valutazione caratteristica
 
 d) nell'ultimo biennio non abbiano riportato alcuna sanzione disciplinare piu' grave del "rimprovero";
 
+d-bis) nell'ultimo triennio non abbiano riportato una condanna definitiva per delitto non colposo.
+
 9-ter. La qualifica e' conferita dal giorno successivo a quello del compimento del periodo minimo di anzianita' di grado di permanenza previsto al precedente comma.
 
 10. Le progressioni di carriera degli operatori e collaboratori transitati nel ruolo forestale degli operatori e collaboratori dell'Arma dei carabinieri sono stabilite nella tabella 4, quadro XI, allegata al presente codice.
@@ -57,6 +61,8 @@ b) non si trovano nelle condizioni di cui all'articolo 1051;
 c) nel triennio precedente hanno ottenuto, in sede di valutazione caratteristica, la qualifica di almeno "superiore alla media" o giudizio equivalente;
 
 d) nell'ultimo biennio non abbiano riportato alcuna sanzione disciplinare piu' grave del "rimprovero";
+
+d-bis) nell'ultimo triennio non abbiano riportato una condanna definitiva per delitto non colposo.
 
 10-ter. La qualifica e' conferita dal giorno successivo a quello del compimento del periodo minimo di anzianita' di grado di permanenza previsto al precedente comma.
 

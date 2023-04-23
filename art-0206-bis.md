@@ -1,4 +1,4 @@
-## Art. 206-bis. · (Profilassi vaccinale del personale militare).
+## Art. 206-bis. · (Profilassi vaccinale del personale militare)
 
 1. La Sanita' militare puo' dichiarare indispensabile la somministrazione, secondo appositi protocolli, di specifiche profilassi vaccinali al personale militare per poterlo impiegare in particolari e individuate condizioni operative o di servizio, al fine di garantire la salute dei singoli e della collettivita'.
 
