@@ -8,7 +8,7 @@ a) Comando unita' forestali, ambientali e agroalimentari, che, ferme restando la
 
 b) Comandi, retti da generale di divisione o di brigata, che esercitano funzioni di direzione, di coordinamento e di controllo dei reparti dipendenti.
 
-2-bis. I reparti istituiti con decreto del Ministro dell'ambiente dell'11 novembre 1986, registrato alla Corte dei conti in data 24 novembre 1986, registro n. 1, foglio n. 1, e con decreto del Ministro della difesa dell'8 giugno 2001, pubblicato nella Gazzetta Ufficiale 11 settembre 2001, n. 211, Supplemento ordinario, sono posti alle dipendenze del Comando di cui al comma 2, lettera a). I medesimi reparti assumono rispettivamente la denominazione di Comando carabinieri per la tutela ambientale e la transizione ecologica e Comando carabinieri per la tutela agroalimentare.
+2-bis. I reparti istituiti con decreto del Ministro dell'ambiente dell'11 novembre 1986, registrato alla Corte dei conti in data 24 novembre 1986, registro n. 1, foglio n. 1, e con decreto del Ministro della difesa dell'8 giugno 2001, pubblicato nella Gazzetta Ufficiale 11 settembre 2001, n. 211, Supplemento ordinario, sono posti alle dipendenze del Comando di cui al comma 2, lettera a). I medesimi reparti assumono rispettivamente la denominazione di Comando carabinieri per la tutela ambientale e la sicurezza energetica e Comando carabinieri per la tutela agroalimentare.
 
 2-ter. Dal Comando di cui al comma 2, lettera a), dipendono anche il Comando carabinieri per la tutela forestale e dei parchi e il Comando carabinieri per la tutela della biodiversita'.
 
