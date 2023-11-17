@@ -283,7 +283,7 @@
 - [Art. 230. · Categorie dei beni della Difesa - Rinvio ad altre fonti](art-0230.md)
 - [Art. 231. · Demanio militare e demanio culturale in consegna alla Difesa](art-0231.md)
 - [Art. 232. · Patrimonio indisponibile della Difesa](art-0232.md)
-- [Art. 233. · Individuazione delle opere destinate alla difesa nazionale a fini determinati](art-0233.md)
+- [Art. 233.](art-0233.md)
 - [Art. 234. · Registri e inventari](art-0234.md)
 - [Art. 235. · Disciplina del segreto su beni e attivita' militari. Rinvio](art-0235.md)
 - [TITOLO II SINGOLE CATEGORIE DI BENI MILITARI CAPO I OPERE PERMANENTI DI PROTEZIONE ANTIAEREA](altro/chp_XLI.md)
