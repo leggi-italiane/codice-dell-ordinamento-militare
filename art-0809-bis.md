@@ -2,10 +2,10 @@
 
 1. Le dotazioni organiche complessive per i gradi di generale e colonnello sono le seguenti:
 
-a) generali di corpo d'armata e corrispondenti: 17;
+a) generali di corpo d'armata e corrispondenti: ;
 
-b) generali di divisione e corrispondenti: 44;
+b) generali di divisione e corrispondenti: ;
 
-c) generali di brigata e corrispondenti: 109;
+c) generali di brigata e corrispondenti: ;
 
-d) colonnelli: 820.
+d) colonnelli: .

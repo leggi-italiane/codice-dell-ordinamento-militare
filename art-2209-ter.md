@@ -1,6 +1,8 @@
-## Art. 2209-ter. · Disposizioni transitorie per la graduale riduzione dell'entita' complessiva delle dotazioni organiche dell'Esercito italiano, della Marina militare, escluso il Corpo delle capitanerie di porto, e dell'Aeronautica militare a 150.000 unita').
+## Art. 2209-ter.
 
-1. Ai fini del conseguimento, entro l'anno , dell'entita' complessiva delle dotazioni organiche dell'Esercito italiano, della Marina militare, escluso il Corpo delle capitanerie di porto, e dell'Aeronautica militare fissata a 150.000 unita' dall'articolo 798 e della relativa ripartizione, di cui agli articoli 798-bis, 809-bis, 812-bis e 818-bis:
+(Disposizioni transitorie per la graduale riduzione dell'entita' complessiva delle dotazioni organiche dell'Esercito italiano, della Marina militare, escluso il Corpo delle capitanerie di porto, e dell'Aeronautica militare a 160.000 unita' ).
+
+1. Ai fini del conseguimento, entro l'anno 2033, dell'entita' complessiva delle dotazioni organiche dell'Esercito italiano, della Marina militare, escluso il Corpo delle capitanerie di porto, e dell'Aeronautica militare fissata a 160.000 unita' dall'articolo 798 e della relativa ripartizione, di cui agli articoli 798-bis, 809-bis, 812-bis e 818-bis:
 
 a) le dotazioni organiche degli ufficiali, suddivise per ruolo e grado, sono determinate per gli anni dal 2017 e seguenti, con decreto adottato dal Ministro della difesa, di concerto con il Ministro dell'economia e delle finanze e con il Ministro per la pubblica amministrazione e la semplificazione;
 
