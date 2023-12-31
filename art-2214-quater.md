@@ -56,11 +56,11 @@ a) frequenta uno specifico corso di formazione militare, definito con determinaz
 
 b) all'atto del transito, compatibilmente con il nuovo assetto organizzativo, viene confermato nella stessa sede di servizio, in relazione alle esigenze di mantenimento della specialita' e dell'unitarieta' delle funzioni di presidio dell'ambiente, del territorio e delle acque e della sicurezza agroalimentare.
 
-21. Nelle more del rinnovo degli organi della rappresentanza militare ai sensi dell'articolo 2257, il personale del Corpo forestale dello Stato transitato nell'Arma dei carabinieri e' chiamato a eleggere, con procedura straordinaria e nel rispetto dei criteri di cui all'articolo 935 del decreto del Presidente della Repubblica 15 marzo 2010, n. 90, delegati per la composizione dei consigli di base di rappresentanza di cui all'articolo 875 del medesimo decreto, istituiti presso il Comando di cui all'articolo 174-bis, comma 2, lettera a), nonche' presso il Servizio centrale della Scuola del Corpo forestale e presso i Comandi regionali confluiti nell'Arma dei carabinieri, questi ultimi accorpati, ai soli fini elettorali, in tre unita' di base per aree geografiche.
+21. COMMA ABROGATO DAL D.LGS. 24 NOVEMBRE 2023, N. 192.
 
-22. Nelle more del rinnovo degli organi della rappresentanza militare ai sensi dell'articolo 2257, i delegati dei consigli di base eletti secondo la procedura di cui al comma 21, eleggono otto rappresentanti, due per ciascuna delle categorie di cui all'articolo 872 del decreto del Presidente della Repubblica 15 marzo 2010, n. 90, che costituiscono il consiglio intermedio di rappresentanza istituito presso il Comando di cui all'articolo 174-bis, comma 2, lettera a).
+22. COMMA ABROGATO DAL D.LGS. 24 NOVEMBRE 2023, N. 192.
 
-23. Nelle more del rinnovo degli organi della rappresentanza militare ai sensi dell'articolo 2257, i delegati del consiglio intermedio eletti ai sensi del comma 22 eleggono un rappresentante, il quale partecipa, con diritto di voto, alle riunioni della sezione Carabinieri del consiglio centrale di rappresentanza e alle commissioni interforze di tutte le categorie. Risulta eletto il delegato che ha ottenuto il maggior numero di preferenze dei votanti, il quale e' chiamato a rappresentare unitariamente le categorie del ruolo forestale.
+23. COMMA ABROGATO DAL D.LGS. 24 NOVEMBRE 2023, N. 192.
 
 24. Per l'anno 2019, il personale dei ruoli forestali dei periti, dei revisori e degli operatori e collaboratori dell'Arma dei carabinieri puo' transitare nei corrispondenti ruoli forestali degli ispettori, dei sovrintendenti e degli appuntati e carabinieri, a domanda e secondo le modalita' stabilite con decreto del Ministro della difesa.
 
