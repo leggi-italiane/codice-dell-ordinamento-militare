@@ -1340,7 +1340,6 @@
 - [Art. 1099. · Promozione dei tenenti colonnelli a disposizione](art-1099.md)
 - [CAPO VII AVANZAMENTO DEGLI UFFICIALI DELL'ESERCITO ITALIANO ...](altro/chp_CCXXIII.md)
 - [Art. 1099-bis. · (Dotazioni organiche e profili di carriera degli ufficiali dell'Esercito italiano).](art-1099-bis.md)
-- [Art. 1100. · Mancato conseguimento del diploma di laurea](art-1100.md)
 - [](altro/chp_CCXXIV.md)
 - [](altro/chp_CCXXV.md)
 - [](altro/chp_CCXXVI.md)
