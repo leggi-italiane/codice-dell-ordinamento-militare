@@ -2708,7 +2708,7 @@
 - [Parte VII Disciplina militare ed esercizio dei diritti](altro/chp_CDLIII.md)
 - [Art. 2257. · (Durata del mandato degli organi della rappresentanza militare).](art-2257.md)
 - [Art. 2257-bis. · (Disposizioni transitorie in materia di rappresentanza militare).](art-2257-bis.md)
-- [Art. 2257-ter. · (Disposizioni transitorie in materia di associazioni professionali a carattere sindacale tra militari).](art-2257-ter.md)
+- [Art. 2257-ter. · (Disposizioni transitorie in materia di associazioni professionali a carattere sindacale tra militari)](art-2257-ter.md)
 - [Art. 2258. · Ordine militare di Savoia](art-2258.md)
 - [SEZIONE V PERSONALE AUSILIARIO DELLE FORZE ARMATE](altro/chp_CDLIV.md)
 - [Art. 2259. · Disposizioni provvisorie per i cappellani militari](art-2259.md)
