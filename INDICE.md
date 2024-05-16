@@ -191,6 +191,7 @@
 - [Art. 160. · Speciali compiti dell'Arma dei carabinieri](art-0160.md)
 - [art. 161](art-0161.md)
 - [Art. 161-bis. · Personale ispettivo con compiti di polizia ambientale](art-0161-bis.md)
+- [Art. 161-ter. · (Personale ispettivo con compiti di polizia agroalimentare).](art-0161-ter.md)
 - [SEZIONE II ORDINAMENTO](altro/chp_XXV.md)
 - [Art. 162. · Dipendenze dell'Arma dei carabinieri](art-0162.md)
 - [Art. 163. · Comandante generale dell'Arma dei carabinieri](art-0163.md)
