@@ -2,7 +2,7 @@
 
 1. Le dotazioni organiche complessive per i gradi di ammiraglio e capitano di vascello sono le seguenti:
 
-a) ammiragli di squadra e corrispondenti: ;
+a) ammiragli di squadra e corrispondenti: 10;
 
 b) ammiragli di divisione e corrispondenti: ;
 
