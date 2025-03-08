@@ -1,1 +1,1 @@
-## SEZIONE V PERSONALE AUSILIARIO DELLE FORZE ARMATE
+## Parte VII Disciplina militare ed esercizio dei diritti
