@@ -156,7 +156,7 @@
 - [Art. 129. · Studi e approvvigionamento della Marina militare](art-0129.md)
 - [Art. 130.](art-0130.md)
 - [Art. 131. · Direzione di amministrazione della Marina militare](art-0131.md)
-- [Art. 131-bis. · (Ente circoli della Marina militare).](art-0131-bis.md)
+- [Art. 131-bis. · (Ente circoli della Marina militare)](art-0131-bis.md)
 - [SEZIONE II CORPO DELLE CAPITANERIE DI PORTO](altro/chp_XXII.md)
 - [Art. 132. · Istituzione e funzioni militari del Corpo delle capitanerie di porto](art-0132.md)
 - [Art. 133. · (Comandante generale del Corpo delle capitanerie di porto).](art-0133.md)
