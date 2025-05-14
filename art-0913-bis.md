@@ -1,4 +1,4 @@
-## Art. 913-bis. · (Distacco sindacale).
+## Art. 913-bis. · (Distacco sindacale)
 
 1. Il distacco sindacale e' disposto, a domanda dell'associazione professionale a carattere sindacale tra militari riconosciuta rappresentativa ai sensi dell'articolo 1478, secondo la procedura di cui all'articolo 1480, comma 6.
 
@@ -9,3 +9,5 @@ a) e' valido ai fini dell'anzianita' di servizio, salva la necessita' dell'effet
 b) da' diritto all'intera retribuzione spettante nel momento del collocamento in distacco sindacale, con esclusione dei compensi e delle indennita' per il lavoro straordinario e di quelli collegati all'effettivo svolgimento delle prestazioni;
 
 c) non e' valido ai fini della maturazione della licenza.
+
+2-bis. Salvo che sia diversamente disposto, la posizione di stato giuridico del distacco sindacale e' equiparata, quanto agli effetti, a quella dell'aspettativa.

@@ -1104,7 +1104,7 @@
 - [Art. 912. · (Durata dell'aspettativa).](art-0912.md)
 - [Art. 913. · Norme comuni in materia di aspettativa](art-0913.md)
 - [SEZIONE IIIBIS DISTACCO SINDACALE](altro/chp_CLXXVIII.md)
-- [Art. 913-bis. · (Distacco sindacale).](art-0913-bis.md)
+- [Art. 913-bis. · (Distacco sindacale)](art-0913-bis.md)
 - [SEZIONE IV SOSPENSIONE DALL'IMPIEGO](altro/chp_CLXXIX.md)
 - [Art. 914. · Sospensione a seguito di condanna penale](art-0914.md)
 - [Art. 915. · Sospensione precauzionale obbligatoria](art-0915.md)
