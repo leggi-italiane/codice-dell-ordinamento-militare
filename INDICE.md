@@ -2562,6 +2562,7 @@
 - [Art. 2197-quater. · (Concorso straordinario per il ruolo dei marescialli)](art-2197-quater.md)
 - [art. 2197-quinquies](art-2197-quinquies.md)
 - [Art. 2197-sexies. · (Concorso straordinario per il ruolo dei sergenti)](art-2197-sexies.md)
+- [art. 2197-septies](art-2197-septies.md)
 - [art. 2198](art-2198.md)
 - [art. 2198-bis](art-2198-bis.md)
 - [art. 2198-ter](art-2198-ter.md)
