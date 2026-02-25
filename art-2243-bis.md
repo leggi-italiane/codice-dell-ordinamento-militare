@@ -6,4 +6,6 @@
 
 3. Per gli ufficiali del ruolo tecnico aventi anzianita' di nomina a ufficiale in servizio permanente nell'Arma dei carabinieri uguale o antecedente al 31 dicembre il corso d'istituto di cui all'articolo 755 e' considerato assolto.
 
+3-bis. Gli ufficiali del ruolo tecnico aventi anzianita' di nomina a ufficiale in servizio permanente nell'Arma dei carabinieri tra il 1° gennaio 2013 e il 31 dicembre 2016 frequentano, in luogo del corso d'istituto di cui all'articolo 755, un corso d'aggiornamento tecnico-professionale.
+
 4. Gli ufficiali dei ruoli forestale iniziale e speciale a esaurimento non frequentano il corso d'istituto di cui all'articolo 755.
