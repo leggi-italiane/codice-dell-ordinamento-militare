@@ -18,7 +18,7 @@ Quadro I (specchio B-bis - Anno 2024
 
 Parte di provvedimento in formato grafico
 
-Tabella 4 - Quadro I (specchio C - anno 2027) Codice dell'Ordinamento Militare di cui al decreto legislativo 15 marzo 2010, n. 66
+Tabella 4 - Quadro I (specchio C - anno 2027) (art. 1226-bis, comma 1)
 
 Parte di provvedimento in formato grafico
 

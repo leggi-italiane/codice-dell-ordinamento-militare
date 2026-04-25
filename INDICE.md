@@ -923,7 +923,7 @@
 - [Art. 765-bis.](art-0765-bis.md)
 - [Art. 766. · Svolgimento del corso biennale](art-0766.md)
 - [Art. 767. · Svolgimento del corso superiore di qualificazione](art-0767.md)
-- [Art. 767-bis. · (Svolgimento del corso formativo straordinario per marescialli).](art-0767-bis.md)
+- [Art. 767-bis. · (Svolgimento del corso formativo straordinario per marescialli)](art-0767-bis.md)
 - [Art. 768. · Stato giuridico dei frequentatori](art-0768.md)
 - [Art. 769. · Ferma quadriennale](art-0769.md)
 - [Art. 770. · Dimissioni dai corsi](art-0770.md)
