@@ -28,6 +28,7 @@
 - [Art. 20. · Enti vigilati](art-0020.md)
 - [Art. 21. · Servizio di assistenza al volo](art-0021.md)
 - [Art. 22.](art-0022.md)
+- [Art. 22-bis. · (Servizio di rifornimento idrico delle isole minori della Sicilia)](art-0022-bis.md)
 - [SEZIONE II ORGANI CONSULTIVI E COMMISSIONI DI ELEVATA SPECIALIZZAZIONE TECNICA](altro/chp_V.md)
 - [Art. 24. · Organi consultivi](art-0024.md)
 - [art. 24-bis](art-0024-bis.md)
