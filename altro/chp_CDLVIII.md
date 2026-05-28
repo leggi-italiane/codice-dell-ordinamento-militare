@@ -1,1 +1,1 @@
-## SEZIONE VII TRATTAMENTO PREVIDENZIALE E PER LE INVALIDITA' DI SERVIZIO
+## Parte VII Disciplina militare ed esercizio dei diritti

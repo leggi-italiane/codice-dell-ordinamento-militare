@@ -1,4 +1,6 @@
-## Art. 2251-quater. · (Disposizioni transitorie per l'attribuzione della qualifica di primo luogotenente ai luogotenenti dell'Esercito italiano, della Marina militare e dell'Aeronautica militare)
+## Art. 2251-quater.
+
+( Disposizioni transitorie per l'attribuzione della qualifica di primo luogotenente ai luogotenenti dell'Esercito italiano, della Marina militare , dell'Aeronautica militare e della Sanita' militare ).
 
 1. Il personale che ha assunto il grado di luogotenente, ai sensi dell'articolo 2251-ter, comma 1, e non si trovi nelle condizioni di cui all'articolo 1051 e' inserito in una aliquota straordinaria al 1° ottobre 2017. L'attribuzione della qualifica di primo luogotenente ha decorrenza 1° ottobre 2017.
 

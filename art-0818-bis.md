@@ -2,7 +2,7 @@
 
 1. Le dotazioni organiche complessive per i gradi di generale e colonnello sono le seguenti:
 
-a) generali di squadra aerea e corrispondenti: ;
+a) generali di squadra aerea e corrispondenti: 10;
 
 b) generali di divisione aerea e corrispondenti: ;
 

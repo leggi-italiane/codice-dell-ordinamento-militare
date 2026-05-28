@@ -1,6 +1,6 @@
 ## Art. 2251-ter.
 
-(Disposizioni transitorie per l'attribuzione del grado di luogotenente dell'Esercito italiano, della Marina militare e dell'Aeronautica militare).
+( Disposizioni transitorie per l'attribuzione del grado di luogotenente dell'Esercito italiano, della Marina militare , dell'Aeronautica militare e della Sanita' militare ).
 
 1. Dal 1° gennaio 2017, i primi marescialli in servizio permanente, ovvero iscritti nel ruolo d'onore e richiamati in servizio, in possesso della qualifica di luogotenente assumono il grado di luogotenente in ordine di ruolo e con anzianita' di grado corrispondente all'anzianita' nella qualifica.
 

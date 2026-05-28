@@ -1,4 +1,6 @@
-## Art. 1072-ter. · (Ricostruzione della carriera in determinate situazioni per il personale dell'Esercito italiano, della Marina militare, dell'Aeronautica militare e dell'Arma dei Carabinieri).
+## Art. 1072-ter.
+
+( Ricostruzione della carriera in determinate situazioni per il personale dell'Esercito italiano, della Marina militare, dell'Aeronautica militare , dell'Arma dei carabinieri e della Sanita' militare ).
 
 1. Al personale militare, che ha ricoperto o ricopre incarichi non a termine presso altre pubbliche amministrazioni, per i quali e' prevista dalla legge o da altra fonte normativa la ricostruzione della carriera all'atto del rientro nell'amministrazione di appartenenza, salvo sussistano motivi ostativi previsti dalla legislazione vigente, e' conferita la promozione:
 

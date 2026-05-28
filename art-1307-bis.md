@@ -1,6 +1,6 @@
 ## Art. 1307-bis.
 
-(Attribuzione della qualifica di graduato aiutante e di sottocapo aiutante ai primi graduati e gradi corrispondenti dell'Esercito italiano, della Marina militare e dell'Aeronautica militare).
+(Attribuzione della qualifica di graduato aiutante e di sottocapo aiutante ai primi graduati e gradi corrispondenti dell'Esercito italiano, della Marina militare , dell'Aeronautica militare e della Sanita' militare ).
 
 1.Per l'attribuzione della qualifica di graduato aiutante e di sottocapo aiutante sono inseriti in un'aliquota determinata con decreto dirigenziale al 31 dicembre di ogni anno i primi graduati e gradi corrispondenti in possesso dei seguenti requisiti:
 

@@ -1,6 +1,6 @@
-## Art. 2251-bis. · Disposizioni transitorie per l'avanzamento al grado di primo maresciallo dell'Esercito italiano, della Marina militare e dell'Aeronautica militare
+## Art. 2251-bis.
 
-...
+( Disposizioni transitorie per l'avanzamento al grado di primo maresciallo dell'Esercito italiano, della Marina militare , dell'Aeronautica militare e della Sanita' militare ).
 
 1. Fermo quanto previsto dall'articolo 2251, fino al conferimento delle promozioni relative all'anno 2021, l'avanzamento al grado di primo maresciallo avviene:
 

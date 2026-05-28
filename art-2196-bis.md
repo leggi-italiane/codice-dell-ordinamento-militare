@@ -1,6 +1,8 @@
-## Art. 2196-bis. · Regime transitorio dei reclutamenti degli ufficiali dei ruoli speciali dell'Esercito italiano, della Marina militare e dell'Aeronautica militare).
+## Art. 2196-bis.
 
-1. Sino all'anno , per la partecipazione ai concorsi per il reclutamento degli ufficiali dei ruoli speciali, di cui all'articolo 655, riservati al personale dell'Esercito italiano, della Marina militare e dell'Aeronautica militare, con decreti del Ministro della difesa, di concerto con il Ministro delle infrastrutture e dei trasporti se riguardano anche il Corpo delle capitanerie di Porto, possono essere stabiliti per ciascuna Forza armata:
+(Regime transitorio dei reclutamenti degli ufficiali dei ruoli speciali dell'Esercito italiano, della Marina militare , dell'Aeronautica militare e della Sanita' militare ).
+
+1. Sino all'anno 2033, per la partecipazione ai concorsi per il reclutamento degli ufficiali dei ruoli speciali, di cui all'articolo 655, riservati al personale dell'Esercito italiano, della Marina militare , dell'Aeronautica militare e della Sanita' militare, con decreti del Ministro della difesa, di concerto con il Ministro delle infrastrutture e dei trasporti se riguardano anche il Corpo delle capitanerie di Porto, possono essere stabiliti per ciascuna Forza armata e per la Sanita' militare:
 
 a) limiti di eta', comunque non superiori a 52 anni;
 
@@ -12,7 +14,7 @@ d) permanenza minima nel ruolo di provenienza, sino a un massimo di 5 anni.
 
 1-bis. Sino ai concorsi banditi per le immissioni dell'anno 2022, in deroga a quanto previsto dall'articolo 655-bis, il concorso per l'accesso al ruolo speciale degli ufficiali dell'Esercito italiano, della Marina militare e dell'Aeronautica militare riservato ai luogotenenti in servizio e' svolto per soli titoli e con il possesso del diploma di istruzione secondaria di secondo grado.
 
-1-ter. Le commissioni esaminatrici, istituite presso ciascuna Forza armata secondo le modalita' definite dall'articolo 668, comma 1, lettere a), b) e c), valutano:
+1-ter. Le commissioni esaminatrici, istituite presso ciascuna Forza armata e per la Sanita' militare secondo le modalita' definite dall'articolo 668, comma 1, lettere a), b) e c), valutano:
 
 a) i titoli relativi alle qualita' militari e professionali;
 

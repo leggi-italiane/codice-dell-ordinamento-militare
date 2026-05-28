@@ -1,6 +1,6 @@
 ## Art. 1323-bis.
 
-(Attribuzione della qualifica di sergente maggiore aiutante o di secondo capo aiutante ai sergenti maggiori capi e gradi corrispondenti dell'Esercito italiano, della Marina militare e dell'Aeronautica militare).
+(Attribuzione della qualifica di sergente maggiore aiutante o di secondo capo aiutante ai sergenti maggiori capi e gradi corrispondenti dell'Esercito italiano, della Marina militare , dell'Aeronautica militare e della Sanita' militare ).
 
 1. Per l'attribuzione della qualifica di sergente maggiore aiutante o di secondo capo aiutante sono inseriti in un'aliquota determinata con decreto dirigenziale al 31 dicembre di ogni anno i sergenti maggiori capi e gradi corrispondenti in possesso dei seguenti requisiti:
 
