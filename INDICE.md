@@ -361,6 +361,7 @@
 - [SEZIONE II CRITERI DI CLASSIFICAZIONE E DI ASSEGNAZIONE DEGLI ALLOGGI DI SERVIZIO AI MILITARI DELL'ARMA DEI CARABINIERI](altro/chp_LIV.md)
 - [Art. 295. · Criteri di classificazione degli alloggi](art-0295.md)
 - [Art. 296. · Criteri di assegnazione degli alloggi e di determinazione del canone](art-0296.md)
+- [art. 296-bis](art-0296-bis.md)
 - [SEZIONE III ALLOGGI DI SERVIZIO CONNESSI AL NUOVO MODELLO DELLE FORZE ARMATE](altro/chp_LV.md)
 - [art. 297](art-0297.md)
 - [SEZIONE IV PROVVIDENZE IN FAVORE DEI MILITARI DI CARRIERA AL FINE DELL'ACQUISTO O LOCAZIONE DI ALLOGGI](altro/chp_LVI.md)
