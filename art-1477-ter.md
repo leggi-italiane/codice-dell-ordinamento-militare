@@ -1,4 +1,4 @@
-## Art. 1477-ter. · (Cariche direttive).
+## Art. 1477-ter. · (Cariche direttive)
 
 1. Le cariche direttive delle APCSM sono elettive, rispettano il principio di parita' di genere, e possono essere ricoperte solo da militari in servizio effettivo, che abbiano compiuto almeno cinque anni di servizio nelle Forze armate o nelle Forze di polizia a ordinamento militare e da militari in ausiliaria iscritti all'associazione stessa.
 
@@ -12,6 +12,6 @@ c) i militari che si trovano in stato di sospensione dall'impiego o di aspettati
 
 d) gli ufficiali che rivestono l'incarico di comandante di Corpo.
 
-3. La durata delle cariche direttive e' di quattro anni e non puo' essere frazionata. Non e' consentita la rielezione per piu' di due mandati consecutivi. Coloro che hanno ricoperto per due mandati consecutivi le cariche di cui al comma 1 sono nuovamente rieleggibili trascorsi tre anni dalla scadenza del secondo mandato.
+3. La durata delle cariche direttive e' di quattro anni e non puo' essere frazionata. Non e' consentita la rielezione per piu' di tre mandati consecutivi. Coloro che hanno ricoperto per tre mandati consecutivi le cariche di cui al comma 1 sono nuovamente rieleggibili trascorsi tre anni dalla scadenza del terzo mandato.
 
-4. Nessun militare puo' essere posto in distacco sindacale per piu' di cinque volte.
+4. Nessun militare puo' essere posto in distacco sindacale per piu' di quattro volte.
